@@ -50,4 +50,11 @@ Use the [v0.3.3 main-search snapshot](03_versions/cpu/v0.3.3/) and [v0.3.5 sensi
 
 The independent v0.3.1 tuning source snapshot was unavailable. All 108 tuning results and their summaries are included. No later snapshot is presented as the exact tuning code. The CPU transfer tar and redundant archive containers are omitted. The individual compressed data files are preserved. The current manuscript uses references.tex directly.
 
-The Quantum class retains its own license notice. All other files in this repository are released under the [MIT License](LICENSE).
+
+## License
+
+- **Code** (all source files, including `*.py`, `*.sh`, `*.cmd`, CUDA sources and configuration scripts): [MIT License](LICENSE).
+- **Data, figures, tables and manuscript text** (including `02_raw/`, `results/`, `measurement_noise/results_gpu_ds/`, `artifacts/` and the figure, CSV, JSON/JSONL and PDF files elsewhere in the repository): [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CC-BY-4.0).
+- The Quantum journal LaTeX class in `manuscript/` retains its own license notice.
+
+Copyright (c) 2026 Jiapei Zhuang, Xingyao Wu, Yaocheng Chen. When reusing the data or figures, please cite the accompanying paper.
