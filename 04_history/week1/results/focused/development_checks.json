@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "evidence_class": "development_verification_not_scientific_evidence",
+  "created_at_utc": "2026-10-14T07:49:33.698Z",
+  "sources": [
+    "tests/test_focused_analysis.py",
+    "scripts/analyze_focused.py",
+    "configs/focused_analysis.json"
+  ],
+  "limitations": [
+    "This development ledger records observed commands; timing of the first failed integration attempt was not captured.",
+    "Synthetic fixtures are program tests, not quantum-code evidence."
+  ],
+  "software": {
+    "python": "3.13.9",
+    "numpy": "2.3.5"
+  },
+  "checks": [
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -B -m unittest tests.test_focused_analysis -v",
+      "phase": "RED",
+      "outcome": "Expected ImportError because scripts/analyze_focused.py did not yet exist."
+    },
+    {
+      "phase": "integration_attempt_1",
+      "outcome": "Failed after re-evaluation because candidate IDs did not match the historical compact JSON hash convention; no scientific output written.",
+      "resolution": "Read scripts/classify_v1_candidates.py; add failing historical_identifier regression test, implement exact matching JSON serialization, then rerun successfully."
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -B -m unittest tests.test_focused_analysis tests.test_focused_decision -v",
+      "phase": "GREEN",
+      "tests": 20,
+      "outcome": "passed",
+      "test_elapsed_seconds": 0.031
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -B -m unittest discover -s tests -q",
+      "phase": "full_suite",
+      "tests": 53,
+      "outcome": "passed",
+      "test_elapsed_seconds": 3.122
+    },
+    {
+      "phase": "first_successful_analysis",
+      "outcome": "completed",
+      "elapsed_seconds": 101.56233310000243
+    },
+    {
+      "phase": "visual_QA",
+      "outcome": "All three PNG figures inspected; representative markers and staircase zooms added before final generation."
+    },
+    {
+      "phase": "quality_strengthening_RED",
+      "outcome": "Three added regression tests failed as expected before implementation: missing archive HV recomputation result, missing trace validation function, and no explicit nonpositive resample rejection."
+    },
+    {
+      "phase": "quality_strengthening_GREEN",
+      "command": ".\\.venv\\Scripts\\python.exe -B -m unittest tests.test_focused_analysis -v",
+      "tests": 13,
+      "outcome": "passed",
+      "test_elapsed_seconds": 0.048
+    },
+    {
+      "phase": "quality_strengthening_full_suite",
+      "command": ".\\.venv\\Scripts\\python.exe -B -m unittest discover -s tests -q",
+      "tests": 56,
+      "outcome": "passed",
+      "test_elapsed_seconds": 2.749
+    }
+  ]
+}

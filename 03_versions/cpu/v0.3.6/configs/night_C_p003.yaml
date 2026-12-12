@@ -1,0 +1,14 @@
+# Night run C: physical error rate p = 0.03 in the objective and its normalisation (frozen protocol uses 0.01).
+name: night_C_p003
+out: results/night_C_p003
+evidence_class: sensitivity
+truncation_weight: 4
+penalty_weight: 1.0
+decoder_p: 0.03
+budget: 20000
+cases:
+  - {n: 20, k: 2}
+  - {n: 30, k: 2}
+arms: [truncated, distance, perlin]
+inits: [uniform]
+seeds: [1009, 1046, 1083, 1120, 1157, 1194, 1231, 1268, 1305, 1342, 1379, 1416, 1453, 1490, 1527, 1564, 1601, 1638, 1675, 1712, 1749, 1786, 1823, 1860, 1897, 1934, 1971, 2008, 2045, 2082]

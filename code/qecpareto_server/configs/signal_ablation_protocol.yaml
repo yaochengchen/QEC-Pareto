@@ -1,0 +1,41 @@
+# FROZEN main protocol for Paper 1: single-kernel signal ablation.
+# Frozen after phase A (results/week2_phaseA, 108 tuning runs, 2 seeds per cell):
+#   - initialisation: uniform (walk:n / walk:2n gave the same final HV within seed noise and
+#     only delayed feasibility by 500-1600 queries);
+#   - budget: 20 000 for n = 20, 30 (HV gain in the last 5 000 queries <= 0.008 for every arm);
+#     40 000 for n = 40 (still gaining ~0.01 per 5 000 at 20 000); 5 000 for n = 14 (pilot setting);
+#   - all 8 cells kept, including n = 40, k = 4.
+# Nothing in this file may change after frozen_at; re-runs only add missing result files.
+name: signal_ablation_main
+out: results/signal_ablation_main
+evidence_class: confirmatory
+frozen_at: "2026-10-15T19:56:42Z"
+frozen_from: "results/week2_phaseA (qecpareto 0.3.1 runs; summary 0.3.2)"
+code_version: "qecpareto 0.3.3"
+truncation_weight: 4          # evaluator P_hat_W during search; fronts certified afterwards with W = 6 (exact DML for n <= 20)
+penalty_weight: 1.0           # same constraint penalty (d >= 3, every component k_c >= 1) for every arm
+budget: 20000
+cases:
+  - {n: 14, k: 2, budget: 5000}
+  - {n: 14, k: 4, budget: 5000}
+  - {n: 20, k: 2}
+  - {n: 20, k: 4}
+  - {n: 30, k: 2}
+  - {n: 30, k: 4}
+  - {n: 40, k: 2, budget: 40000}
+  - {n: 40, k: 4, budget: 40000}
+arms: [truncated, distance, perlin, distance_sa, perlin_sa]
+inits: [uniform]
+seeds: [1009, 1046, 1083, 1120, 1157, 1194, 1231, 1268, 1305, 1342, 1379, 1416, 1453, 1490, 1527,
+        1564, 1601, 1638, 1675, 1712, 1749, 1786, 1823, 1860, 1897, 1934, 1971, 2008, 2045, 2082]
+seed_rule: "1009 + 37 i, i = 0..29 (the confirmatory seeds of protocol 2.0.0; none overlap the phase-A seeds beyond 1009, 1046, which are re-run here under the frozen budget)"
+run_count: 1200
+primary_metric: "constrained application HV in (normalised P_hat_4, normalised B_*), reference (1.01, 1.01); zero when no feasible code"
+primary_family: "per cell, paired truncated minus distance and truncated minus perlin (same kernel, same cost objective, only the reliability signal differs); two-sided sign-flip test, 100000 draws, seed 20261015; Holm over the 16 tests"
+secondary_family: "per cell, paired truncated minus distance_sa and truncated minus perlin_sa (legacy single-objective workflows); Holm over the 16 tests"
+secondary_metrics:
+  - "feasibility rate per arm"
+  - "min B_* among archive points with P_hat_4 <= threshold (0.008 at n=14, 0.004 at n=20, 0.002 at n=30, 0.001 at n=40), per seed"
+  - "HV at 25/50/75/100 % of budget (ordering stability)"
+  - "certified pooled fronts per cell (exact DML for n <= 20, W = 6 bracket otherwise) with the arms that found each point"
+exclusions: "none after a completed valid run"

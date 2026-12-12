@@ -1,0 +1,10 @@
+n,method,budget,runs,feasible_runs,mean_hv,sd_hv,historical_mean_difference,source_directory,source_label,evidence_class
+10,paper_aligned_truncated,5000,30,30,0.2740074422789553,1.1222648929626112e-15,0.0,results/algorithm_comparison_v2,paper_aligned_truncated,exploratory_posthoc
+10,weighted_sum_sa,5000,30,29,0.2640701553916108,0.04996259534264893,0.0,results/confirmatory_v2,weighted_sum_sa,exploratory_posthoc
+10,feasible_first_nsga2,5000,30,20,0.18267162818597005,0.13137651290663363,0.0,results/confirmatory_v2,nsga2_feasible,exploratory_posthoc
+12,paper_aligned_truncated,5000,30,30,0.3124423221432232,0.0039180506767675,0.0,results/algorithm_comparison_v2,paper_aligned_truncated,exploratory_posthoc
+12,weighted_sum_sa,5000,30,30,0.33233837274900185,0.0032910082710445464,0.0,results/confirmatory_v2,weighted_sum_sa,exploratory_posthoc
+12,feasible_first_nsga2,5000,30,30,0.3310102445673751,0.0037680916974190243,0.0,results/confirmatory_v2,nsga2_feasible,exploratory_posthoc
+14,paper_aligned_truncated,5000,30,30,0.3401601758816353,0.005694953815875741,0.0,results/algorithm_comparison_v2,paper_aligned_truncated,exploratory_posthoc
+14,weighted_sum_sa,5000,30,30,0.37721177612093104,0.002552526971293775,0.0,results/confirmatory_v2,weighted_sum_sa,exploratory_posthoc
+14,feasible_first_nsga2,5000,30,30,0.3785914100046734,0.003671625395407259,0.0,results/confirmatory_v2,nsga2_feasible,exploratory_posthoc

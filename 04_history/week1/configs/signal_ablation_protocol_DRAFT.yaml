@@ -1,0 +1,27 @@
+# DRAFT main protocol for Paper 1 (signal ablation).  Budget and init per
+# case will be fixed from week2_phaseA before this file is frozen; do not run
+# until the DRAFT marker is removed and frozen_at is set.
+name: signal_ablation_main
+out: results/signal_ablation_main
+evidence_class: confirmatory
+frozen_at: null
+truncation_weight: 4
+penalty_weight: 1.0
+budget: 20000
+cases:
+  - {n: 14, k: 2, budget: 5000}
+  - {n: 14, k: 4, budget: 5000}
+  - {n: 20, k: 2}
+  - {n: 20, k: 4}
+  - {n: 30, k: 2}
+  - {n: 30, k: 4}
+  - {n: 40, k: 2}
+  - {n: 40, k: 4}
+arms: [truncated, distance, perlin, distance_sa, perlin_sa]
+inits: [uniform]            # to be fixed from phase A
+seeds: [1009, 1046, 1083, 1120, 1157, 1194, 1231, 1268, 1305, 1342, 1379, 1416, 1453, 1490, 1527,
+        1564, 1601, 1638, 1675, 1712, 1749, 1786, 1823, 1860, 1897, 1934, 1971, 2008, 2045, 2082]
+primary_metric: "constrained application HV in (normalised P_hat_4, normalised B_*), reference (1.01, 1.01); zero when no feasible code"
+primary_family: "paired truncated minus distance and truncated minus perlin, per case; two-sided sign-flip test, 100000 draws, seed 20261015; Holm over the family"
+secondary_family: "truncated minus distance_sa and minus perlin_sa (legacy single-objective workflows)"
+secondary_metrics: ["feasibility rate", "min B_* at P_hat_4 <= threshold per n", "certified pooled fronts (W=6 or exact for n<=20)"]

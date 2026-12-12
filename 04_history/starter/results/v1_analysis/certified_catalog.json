@@ -1,0 +1,8077 @@
+[
+  {
+    "code": {
+      "n": 10,
+      "k": 2,
+      "hx_int": [
+        593,
+        994,
+        308,
+        680
+      ],
+      "hz_int": [
+        201,
+        474,
+        660,
+        864
+      ],
+      "HX": [
+        "1000101001",
+        "0100011111",
+        "0010110010",
+        "0001010101"
+      ],
+      "HZ": [
+        "1001001100",
+        "0101101110",
+        "0010100101",
+        "0000011011"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        10,
+        10,
+        12,
+        5,
+        10,
+        0,
+        0,
+        1
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        10,
+        10,
+        12,
+        5,
+        10,
+        0,
+        0,
+        1
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 20,
+      "check_total": 32,
+      "check_max": 4,
+      "check_mean": 4.0,
+      "raw_rref_total": 36,
+      "raw_rref_max": 6,
+      "f_protect": 0.560807471673848,
+      "f_check": 0.4,
+      "spectrum_score": 400.0,
+      "perlin_energy": -2.566323334778673,
+      "gx": [
+        135,
+        308,
+        330,
+        593
+      ],
+      "gz": [
+        46,
+        201,
+        275,
+        660
+      ],
+      "p_L_reference": 0.006637993925702301
+    },
+    "origins": [
+      "v1_query:perlin_sa",
+      "v1_wallclock:perlin_sa"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          10,
+          10
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          10,
+          10
+        ]
+      },
+      "basis_X": {
+        "rank": 4,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "certified_minimum_sum": 16,
+        "certified_minimum_max": 4
+      },
+      "basis_Z": {
+        "rank": 4,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "certified_minimum_sum": 16,
+        "certified_minimum_max": 4
+      },
+      "independent_decoder_absolute_difference": 2.220446049250313e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.0001385673351679273,
+        "p_L_Z": 0.0001385673351679273,
+        "p_L": 0.0002771154694294342,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0008527850842972029,
+        "p_L_Z": 0.0008527850842972029,
+        "p_L": 0.0017048429261944387,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0033245231900718153,
+        "p_L_Z": 0.0033245231900718153,
+        "p_L": 0.006637993925702301,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.007290207927848735,
+        "p_L_Z": 0.007290207927848735,
+        "p_L": 0.014527268724066178,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.012631173138269225,
+        "p_L_Z": 0.012631173138269225,
+        "p_L": 0.025102799741689497,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.026994402196131473,
+        "p_L_Z": 0.026994402196131473,
+        "p_L": 0.05326010664233649,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 12,
+      "k": 2,
+      "hx_int": [
+        657,
+        402,
+        996,
+        2120,
+        3072
+      ],
+      "hz_int": [
+        3553,
+        3810,
+        36,
+        4008,
+        176
+      ],
+      "HX": [
+        "100010010100",
+        "010010011000",
+        "001001111100",
+        "000100100001",
+        "000000000011"
+      ],
+      "HZ": [
+        "100001111011",
+        "010001110111",
+        "001001000000",
+        "000101011111",
+        "000011010000"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        11,
+        13,
+        12,
+        21,
+        20,
+        11,
+        4,
+        3,
+        1,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        11,
+        13,
+        12,
+        21,
+        20,
+        11,
+        4,
+        3,
+        1,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 22,
+      "check_total": 38,
+      "check_max": 6,
+      "check_mean": 3.8,
+      "raw_rref_total": 45,
+      "raw_rref_max": 7,
+      "f_protect": 0.5457891348778856,
+      "f_check": 0.31666666666666665,
+      "spectrum_score": 444.0,
+      "perlin_energy": -2.5525257730592648,
+      "gx": [
+        3072,
+        1096,
+        402,
+        657,
+        231
+      ],
+      "gz": [
+        36,
+        148,
+        330,
+        585,
+        3099
+      ],
+      "p_L_reference": 0.006479160130662409
+    },
+    "origins": [
+      "v1_query:weighted_sum_sa"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          11,
+          13
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          11,
+          13
+        ]
+      },
+      "basis_X": {
+        "rank": 5,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          1,
+          2,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "certified_minimum_sum": 19,
+        "certified_minimum_max": 6
+      },
+      "basis_Z": {
+        "rank": 5,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          1,
+          2,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "certified_minimum_sum": 19,
+        "certified_minimum_max": 6
+      },
+      "independent_decoder_absolute_difference": 3.3306690738754696e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00013474055847417787,
+        "p_L_Z": 0.00013474055847417787,
+        "p_L": 0.0002694629619303113,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.000830427968184555,
+        "p_L_Z": 0.000830427968184555,
+        "p_L": 0.0016601663257587163,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0032448445734842846,
+        "p_L_Z": 0.0032448445734841735,
+        "p_L": 0.006479160130662409,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.007131133888192087,
+        "p_L_Z": 0.007131133888192087,
+        "p_L": 0.014211414705852854,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.012381401120203916,
+        "p_L_Z": 0.012381401120203916,
+        "p_L": 0.0246095031467084,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.026563157068030474,
+        "p_L_Z": 0.026563157068030585,
+        "p_L": 0.05242071282264016,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 12,
+      "k": 2,
+      "hx_int": [
+        3849,
+        1548,
+        3984,
+        2720,
+        64
+      ],
+      "hz_int": [
+        3745,
+        2,
+        804,
+        2984,
+        1680
+      ],
+      "HX": [
+        "100100001111",
+        "001100000110",
+        "000010011111",
+        "000001010101",
+        "000000100000"
+      ],
+      "HZ": [
+        "100001010111",
+        "010000000000",
+        "001001001100",
+        "000101011101",
+        "000010010110"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        10,
+        20,
+        22,
+        17,
+        15,
+        10,
+        0,
+        1,
+        1,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        10,
+        20,
+        22,
+        17,
+        15,
+        10,
+        0,
+        1,
+        1,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 20,
+      "check_total": 34,
+      "check_max": 4,
+      "check_mean": 3.4,
+      "raw_rref_total": 42,
+      "raw_rref_max": 6,
+      "f_protect": 0.5488991083142973,
+      "f_check": 0.2833333333333333,
+      "spectrum_score": 420.0,
+      "perlin_energy": -2.566323334778673,
+      "gx": [
+        64,
+        153,
+        1328,
+        1548,
+        2309
+      ],
+      "gz": [
+        2,
+        804,
+        1289,
+        1680,
+        2097
+      ],
+      "p_L_reference": 0.006637993925702079
+    },
+    "origins": [
+      "v1_query:weighted_sum_sa"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          10,
+          20
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          10,
+          20
+        ]
+      },
+      "basis_X": {
+        "rank": 5,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          1,
+          1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "certified_minimum_sum": 17,
+        "certified_minimum_max": 4
+      },
+      "basis_Z": {
+        "rank": 5,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          1,
+          1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "certified_minimum_sum": 17,
+        "certified_minimum_max": 4
+      },
+      "independent_decoder_absolute_difference": 0.0
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00013856733516770525,
+        "p_L_Z": 0.00013856733516770525,
+        "p_L": 0.0002771154694289901,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0008527850842972029,
+        "p_L_Z": 0.0008527850842972029,
+        "p_L": 0.0017048429261944387,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0033245231900717043,
+        "p_L_Z": 0.0033245231900717043,
+        "p_L": 0.006637993925702079,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.007290207927848735,
+        "p_L_Z": 0.007290207927848624,
+        "p_L": 0.014527268724066067,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.012631173138269114,
+        "p_L_Z": 0.012631173138269114,
+        "p_L": 0.025102799741689275,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.026994402196131806,
+        "p_L_Z": 0.026994402196131695,
+        "p_L": 0.053260106642336935,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        11649,
+        6978,
+        7812,
+        9672,
+        2000,
+        2272
+      ],
+      "hz_int": [
+        4289,
+        16194,
+        8964,
+        9672,
+        1808,
+        2272
+      ],
+      "HX": [
+        "10000001101101",
+        "01000010110110",
+        "00100001011110",
+        "00010011101001",
+        "00001011111000",
+        "00000111000100"
+      ],
+      "HZ": [
+        "10000011000010",
+        "01000010111111",
+        "00100000110001",
+        "00010011101001",
+        "00001000111000",
+        "00000111000100"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        6,
+        8,
+        32,
+        25,
+        52,
+        24,
+        32,
+        6,
+        6,
+        0,
+        0,
+        1
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        6,
+        8,
+        32,
+        25,
+        52,
+        24,
+        32,
+        6,
+        6,
+        0,
+        0,
+        1
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 12,
+      "check_total": 56,
+      "check_max": 6,
+      "check_mean": 4.666666666666667,
+      "raw_rref_total": 64,
+      "raw_rref_max": 8,
+      "f_protect": 0.5174587517829962,
+      "f_check": 0.3333333333333333,
+      "spectrum_score": 244.0,
+      "perlin_energy": -2.640272917984125,
+      "gx": [
+        169,
+        534,
+        2121,
+        8206,
+        1478,
+        4381
+      ],
+      "gz": [
+        1808,
+        2272,
+        4289,
+        8964,
+        476,
+        683
+      ],
+      "p_L_reference": 0.005576786936166922
+    },
+    "origins": [
+      "v1_query:nsga2_feasible",
+      "v1_repair:nsga2_repair"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          6,
+          8
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          6,
+          8
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          4,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 28,
+        "certified_minimum_max": 6
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          4,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 28,
+        "certified_minimum_max": 6
+      },
+      "independent_decoder_absolute_difference": 0.0
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00011201236139335435,
+        "p_L_Z": 0.0001120122359318243,
+        "p_L": 0.00022401205057009932,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0006997472275385164,
+        "p_L_Z": 0.0006997424723481638,
+        "p_L": 0.0013990000570316408,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.002792328079363804,
+        "p_L_Z": 0.0027922557509412194,
+        "p_L": 0.005576786936166922,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.0062562318828383034,
+        "p_L_Z": 0.006255883934194406,
+        "p_L": 0.012472977556508225,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.01105656300239477,
+        "p_L_Z": 0.011055518455429514,
+        "p_L": 0.021989845421497733,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.024473282152368547,
+        "p_L_Z": 0.024468517343288143,
+        "p_L": 0.048342974566864316,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        6273,
+        10,
+        12,
+        13712,
+        1824,
+        15936
+      ],
+      "hz_int": [
+        12289,
+        8974,
+        15120,
+        1824,
+        6976,
+        13952
+      ],
+      "HX": [
+        "10000001000110",
+        "01010000000000",
+        "00110000000000",
+        "00001001101011",
+        "00000100111000",
+        "00000010011111"
+      ],
+      "HZ": [
+        "10000000000011",
+        "01110000110001",
+        "00001000110111",
+        "00000100111000",
+        "00000010110110",
+        "00000001011011"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        3,
+        9,
+        40,
+        24,
+        46,
+        22,
+        32,
+        8,
+        7,
+        1,
+        0,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        12,
+        22,
+        16,
+        25,
+        38,
+        30,
+        20,
+        18,
+        10,
+        0,
+        0,
+        1
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 15,
+      "check_total": 49,
+      "check_max": 6,
+      "check_mean": 4.083333333333333,
+      "raw_rref_total": 53,
+      "raw_rref_max": 6,
+      "f_protect": 0.5273535697649978,
+      "f_check": 0.2916666666666667,
+      "spectrum_score": 316.0,
+      "perlin_energy": -2.607969580314773,
+      "gx": [
+        6,
+        10,
+        1824,
+        6273,
+        3024,
+        8673
+      ],
+      "gz": [
+        8272,
+        12289,
+        417,
+        1665,
+        2736,
+        2127
+      ],
+      "p_L_reference": 0.006032597312751409
+    },
+    "origins": [
+      "v1_query:nsga2_unconstrained"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          3,
+          9
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          12,
+          22
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          2,
+          2,
+          4,
+          4,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 24,
+        "certified_minimum_max": 6
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          0,
+          2,
+          4,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 25,
+        "certified_minimum_max": 6
+      },
+      "independent_decoder_absolute_difference": 0.0
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 7.262617926584447e-05,
+        "p_L_Z": 0.00017415115530694525,
+        "p_L": 0.0002467646866397555,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0004592857356183755,
+        "p_L_Z": 0.0010712796763315824,
+        "p_L": 0.0015300733884757722,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0018679126259740775,
+        "p_L_Z": 0.004172478512071587,
+        "p_L": 0.006032597312751409,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.004258792326318428,
+        "p_L_Z": 0.009139685628701821,
+        "p_L": 0.013359553931999724,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.007649008422390802,
+        "p_L_Z": 0.015815722546351108,
+        "p_L": 0.023343756373778723,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.017429089419743082,
+        "p_L_Z": 0.033699102393435654,
+        "p_L": 0.050540847144198486,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        8001,
+        14114,
+        4676,
+        552,
+        4688,
+        10624
+      ],
+      "hz_int": [
+        5185,
+        4162,
+        5140,
+        15880,
+        14112,
+        10624
+      ],
+      "HX": [
+        "10000010111110",
+        "01000100111011",
+        "00100010010010",
+        "00010100010000",
+        "00001010010010",
+        "00000001100101"
+      ],
+      "HZ": [
+        "10000010001010",
+        "01000010000010",
+        "00101000001010",
+        "00010000011111",
+        "00000100111011",
+        "00000001100101"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        8,
+        9,
+        18,
+        45,
+        39,
+        29,
+        29,
+        11,
+        1,
+        2,
+        1,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        9,
+        12,
+        20,
+        34,
+        46,
+        34,
+        12,
+        14,
+        9,
+        2,
+        0,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 17,
+      "check_total": 48,
+      "check_max": 6,
+      "check_mean": 4.0,
+      "raw_rref_total": 56,
+      "raw_rref_max": 7,
+      "f_protect": 0.5284523073115331,
+      "f_check": 0.2857142857142857,
+      "spectrum_score": 344.0,
+      "perlin_energy": -2.5898503595405753,
+      "gx": [
+        20,
+        552,
+        4676,
+        10624,
+        3333,
+        483
+      ],
+      "gz": [
+        1027,
+        4162,
+        85,
+        2344,
+        8360,
+        924
+      ],
+      "p_L_reference": 0.006085417138050886
+    },
+    "origins": [
+      "v1_query:nsga2_feasible",
+      "v1_repair:nsga2_repair"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          8,
+          9
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          9,
+          12
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 24,
+        "certified_minimum_max": 6
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          0,
+          2,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 24,
+        "certified_minimum_max": 6
+      },
+      "independent_decoder_absolute_difference": 2.220446049250313e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00011150603246601332,
+        "p_L_Z": 0.00013887202091855677,
+        "p_L": 0.0002503625683164534,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0006921465409437388,
+        "p_L_Z": 0.000857378856164992,
+        "p_L": 0.0015489319652991496,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0027354657830676032,
+        "p_L_Z": 0.00335914016797334,
+        "p_L": 0.006085417138050886,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.0060768288484596145,
+        "p_L_Z": 0.007400216048120356,
+        "p_L": 0.013432075050213932,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.010659165196618803,
+        "p_L_Z": 0.012876605539026476,
+        "p_L": 0.023398516870033137,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.02330326388891879,
+        "p_L_Z": 0.027727332477622157,
+        "p_L": 0.05038445902087918,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        5513,
+        3074,
+        1540,
+        13968,
+        9248,
+        2240
+      ],
+      "hz_int": [
+        257,
+        6274,
+        8740,
+        264,
+        3760,
+        15936
+      ],
+      "HX": [
+        "10010001101010",
+        "01000000001100",
+        "00100000011000",
+        "00001001011011",
+        "00000100001001",
+        "00000011000100"
+      ],
+      "HZ": [
+        "10000000100000",
+        "01000001000110",
+        "00100100010001",
+        "00010000100000",
+        "00001101011100",
+        "00000010011111"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        10,
+        22,
+        20,
+        25,
+        38,
+        30,
+        16,
+        18,
+        12,
+        0,
+        0,
+        1
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        7,
+        9,
+        32,
+        24,
+        46,
+        22,
+        40,
+        8,
+        3,
+        1,
+        0,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 17,
+      "check_total": 47,
+      "check_max": 6,
+      "check_mean": 3.9166666666666665,
+      "raw_rref_total": 48,
+      "raw_rref_max": 6,
+      "f_protect": 0.528559923542951,
+      "f_check": 0.27976190476190477,
+      "spectrum_score": 354.0,
+      "perlin_energy": -2.5898503595405753,
+      "gx": [
+        1540,
+        2240,
+        3074,
+        9248,
+        4784,
+        317
+      ],
+      "gz": [
+        9,
+        257,
+        6274,
+        8740,
+        1254,
+        2646
+      ],
+      "p_L_reference": 0.006090614992684373
+    },
+    "origins": [
+      "v1_query:nsga2_feasible",
+      "v1_repair:nsga2_repair"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          10,
+          22
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          7,
+          9
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          0,
+          4,
+          4,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 23,
+        "certified_minimum_max": 6
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          2,
+          2,
+          4,
+          4,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 24,
+        "certified_minimum_max": 6
+      },
+      "independent_decoder_absolute_difference": 2.220446049250313e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00015053301351475312,
+        "p_L_Z": 9.989130851772998e-05,
+        "p_L": 0.0002504092850927897,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0009271961465908696,
+        "p_L_Z": 0.0006230132578614045,
+        "p_L": 0.0015496317489602784,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0036191458013961064,
+        "p_L_Z": 0.0024804462880573253,
+        "p_L": 0.006090614992684373,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.007944959008065355,
+        "p_L_Z": 0.0055474058335946985,
+        "p_L": 0.013448290929711004,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.013778530549721335,
+        "p_L_Z": 0.009790268715085815,
+        "p_L": 0.023433903748226403,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.029488550989356654,
+        "p_L_Z": 0.021633994647037413,
+        "p_L": 0.05048459048214149,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        8657,
+        8466,
+        13076,
+        6552,
+        2400,
+        5120
+      ],
+      "hz_int": [
+        16257,
+        10914,
+        516,
+        5640,
+        10288,
+        8640
+      ],
+      "HX": [
+        "10001011100001",
+        "01001000100001",
+        "00101000110011",
+        "00011001100110",
+        "00000110100100",
+        "00000000001010"
+      ],
+      "HZ": [
+        "10000001111111",
+        "01000101010101",
+        "00100000010000",
+        "00010000011010",
+        "00001100000101",
+        "00000011100001"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        9,
+        10,
+        28,
+        22,
+        54,
+        25,
+        28,
+        5,
+        9,
+        1,
+        0,
+        1
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        7,
+        8,
+        36,
+        28,
+        42,
+        19,
+        36,
+        7,
+        7,
+        1,
+        0,
+        1
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 16,
+      "check_total": 46,
+      "check_max": 6,
+      "check_mean": 3.8333333333333335,
+      "raw_rref_total": 56,
+      "raw_rref_max": 8,
+      "f_protect": 0.5290795109222488,
+      "f_check": 0.27380952380952384,
+      "spectrum_score": 322.0,
+      "perlin_energy": -2.598626672448025,
+      "gx": [
+        5120,
+        195,
+        1542,
+        2400,
+        8466,
+        573
+      ],
+      "gz": [
+        516,
+        150,
+        2121,
+        5132,
+        8640,
+        10288
+      ],
+      "p_L_reference": 0.006115772539443065
+    },
+    "origins": [
+      "v1_query:nsga2_feasible",
+      "v1_repair:nsga2_repair"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          9,
+          10
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          7,
+          8
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          1,
+          1,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 24,
+        "certified_minimum_max": 6
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          1,
+          1,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 22,
+        "certified_minimum_max": 4
+      },
+      "independent_decoder_absolute_difference": 1.1102230246251565e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00013898123823241626,
+        "p_L_Z": 0.0001116691542978332,
+        "p_L": 0.0002506348726128982,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0008590220727557885,
+        "p_L_Z": 0.0006945847673133221,
+        "p_L": 0.00155301017642262,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.00337148118254027,
+        "p_L_Z": 0.0027535749831432144,
+        "p_L": 0.006115772539443065,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.007439308963693825,
+        "p_L_Z": 0.006133543520800755,
+        "p_L": 0.013527223159201074,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.01296356022061651,
+        "p_L_Z": 0.010783851177710524,
+        "p_L": 0.023607614294174573,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.02798557695048076,
+        "p_L_Z": 0.023664706667371416,
+        "p_L": 0.050988013148401845,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        3905,
+        14114,
+        4100,
+        552,
+        4112,
+        10624
+      ],
+      "hz_int": [
+        65,
+        1090,
+        5204,
+        10760,
+        8992,
+        10624
+      ],
+      "HX": [
+        "10000010111100",
+        "01000100111011",
+        "00100000000010",
+        "00010100010000",
+        "00001000000010",
+        "00000001100101"
+      ],
+      "HZ": [
+        "10000010000000",
+        "01000010001000",
+        "00101010001010",
+        "00010000010101",
+        "00000100110001",
+        "00000001100101"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        10,
+        9,
+        22,
+        39,
+        35,
+        35,
+        25,
+        9,
+        3,
+        4,
+        1,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        12,
+        15,
+        25,
+        32,
+        28,
+        30,
+        22,
+        16,
+        8,
+        3,
+        1,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 22,
+      "check_total": 44,
+      "check_max": 6,
+      "check_mean": 3.6666666666666665,
+      "raw_rref_total": 46,
+      "raw_rref_max": 7,
+      "f_protect": 0.5313197856736531,
+      "f_check": 0.2619047619047619,
+      "spectrum_score": 442.0,
+      "perlin_energy": -2.5525257730592648,
+      "gx": [
+        20,
+        4100,
+        552,
+        10624,
+        3214,
+        3905
+      ],
+      "gz": [
+        65,
+        1027,
+        904,
+        2344,
+        4118,
+        8360
+      ],
+      "p_L_reference": 0.006225418834323704
+    },
+    "origins": [
+      "v1_query:nsga2_feasible",
+      "v1_repair:nsga2_repair"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          10,
+          9
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          12,
+          15
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          2,
+          3,
+          4,
+          4,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 23,
+        "certified_minimum_max": 6
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          1,
+          2,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 21,
+        "certified_minimum_max": 4
+      },
+      "independent_decoder_absolute_difference": 3.3306690738754696e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00011921392710667611,
+        "p_L_Z": 0.0001386532142200192,
+        "p_L": 0.0002578506119325086,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0007376722012811809,
+        "p_L_Z": 0.0008540785640551718,
+        "p_L": 0.0015911207353219714,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.002900837543101109,
+        "p_L_Z": 0.0033342534187178474,
+        "p_L": 0.006225418834323704,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.006413767603635545,
+        "p_L_Z": 0.007321074123466165,
+        "p_L": 0.013687886059064791,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.011199901613764496,
+        "p_L_Z": 0.012699910793010916,
+        "p_L": 0.02375757465539008,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.024284308453835002,
+        "p_L_Z": 0.027198891696589733,
+        "p_L": 0.05082269387486227,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        1346,
+        4420,
+        2056,
+        13424,
+        128,
+        10752
+      ],
+      "hz_int": [
+        1,
+        1058,
+        12804,
+        7944,
+        48,
+        9024
+      ],
+      "HX": [
+        "01000010101000",
+        "00100010100010",
+        "00010000000100",
+        "00001110001011",
+        "00000001000000",
+        "00000000010101"
+      ],
+      "HZ": [
+        "10000000000000",
+        "01000100001000",
+        "00100000010011",
+        "00010000111110",
+        "00001100000000",
+        "00000010110001"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        11,
+        24,
+        25,
+        33,
+        41,
+        31,
+        15,
+        7,
+        4,
+        1,
+        0,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        11,
+        24,
+        25,
+        33,
+        41,
+        31,
+        15,
+        7,
+        4,
+        1,
+        0,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 22,
+      "check_total": 40,
+      "check_max": 6,
+      "check_mean": 3.3333333333333335,
+      "raw_rref_total": 40,
+      "raw_rref_max": 6,
+      "f_protect": 0.5363587159277762,
+      "f_check": 0.23809523809523808,
+      "spectrum_score": 466.0,
+      "perlin_energy": -2.5525257730592648,
+      "gx": [
+        128,
+        2056,
+        8712,
+        1346,
+        4420,
+        8310
+      ],
+      "gz": [
+        1,
+        48,
+        1042,
+        4420,
+        9024,
+        3660
+      ],
+      "p_L_reference": 0.006479160130662187
+    },
+    "origins": [
+      "v1_query:nsga2_feasible"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          11,
+          24
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          11,
+          24
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 20,
+        "certified_minimum_max": 6
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 20,
+        "certified_minimum_max": 6
+      },
+      "independent_decoder_absolute_difference": 3.3306690738754696e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00013474055847439992,
+        "p_L_Z": 0.00013474055847439992,
+        "p_L": 0.00026946296193075536,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.000830427968184555,
+        "p_L_Z": 0.000830427968184444,
+        "p_L": 0.0016601663257586052,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0032448445734840625,
+        "p_L_Z": 0.0032448445734841735,
+        "p_L": 0.006479160130662187,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.007131133888192087,
+        "p_L_Z": 0.007131133888192087,
+        "p_L": 0.014211414705852854,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.012381401120203916,
+        "p_L_Z": 0.012381401120203916,
+        "p_L": 0.0246095031467084,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.026563157068030696,
+        "p_L_Z": 0.026563157068030474,
+        "p_L": 0.05242071282264027,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        8657,
+        8466,
+        4,
+        10376,
+        2400,
+        5120
+      ],
+      "hz_int": [
+        10633,
+        10410,
+        10288,
+        8640,
+        512,
+        5120
+      ],
+      "HX": [
+        "10001011100001",
+        "01001000100001",
+        "00100000000000",
+        "00010001000101",
+        "00000110100100",
+        "00000000001010"
+      ],
+      "HZ": [
+        "10010001100101",
+        "01010101000101",
+        "00001100000101",
+        "00000011100001",
+        "00000000010000",
+        "00000000001010"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        10,
+        20,
+        32,
+        37,
+        37,
+        27,
+        15,
+        11,
+        1,
+        1,
+        1,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        10,
+        20,
+        32,
+        37,
+        37,
+        27,
+        15,
+        11,
+        1,
+        1,
+        1,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 20,
+      "check_total": 38,
+      "check_max": 4,
+      "check_mean": 3.1666666666666665,
+      "raw_rref_total": 44,
+      "raw_rref_max": 6,
+      "f_protect": 0.539414953680292,
+      "f_check": 0.2261904761904762,
+      "spectrum_score": 420.0,
+      "perlin_energy": -2.566323334778673,
+      "gx": [
+        4,
+        5120,
+        57,
+        195,
+        2400,
+        8466
+      ],
+      "gz": [
+        512,
+        5120,
+        154,
+        291,
+        2121,
+        8640
+      ],
+      "p_L_reference": 0.00663799392570219
+    },
+    "origins": [
+      "v1_query:nsga2_feasible",
+      "v1_repair:nsga2_repair"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          10,
+          20
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          10,
+          20
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          2,
+          2,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 19,
+        "certified_minimum_max": 4
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          2,
+          2,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 19,
+        "certified_minimum_max": 4
+      },
+      "independent_decoder_absolute_difference": 1.1102230246251565e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.0001385673351679273,
+        "p_L_Z": 0.00013856733516814934,
+        "p_L": 0.00027711546942965626,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0008527850842973139,
+        "p_L_Z": 0.0008527850842970919,
+        "p_L": 0.0017048429261944387,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0033245231900717043,
+        "p_L_Z": 0.0033245231900718153,
+        "p_L": 0.00663799392570219,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.007290207927848735,
+        "p_L_Z": 0.007290207927848846,
+        "p_L": 0.014527268724066289,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.012631173138268892,
+        "p_L_Z": 0.012631173138268892,
+        "p_L": 0.02510279974168883,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.026994402196131584,
+        "p_L_Z": 0.026994402196131917,
+        "p_L": 0.053260106642336935,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        2,
+        13700,
+        5384,
+        13776,
+        480,
+        4608
+      ],
+      "hz_int": [
+        1,
+        8292,
+        14120,
+        1360,
+        13184,
+        2048
+      ],
+      "HX": [
+        "01000000000000",
+        "00100001101011",
+        "00010000101010",
+        "00001011101011",
+        "00000111100000",
+        "00000000010010"
+      ],
+      "HZ": [
+        "10000000000000",
+        "00100110000001",
+        "00010100111011",
+        "00001010101000",
+        "00000001110011",
+        "00000000000100"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        12,
+        29,
+        36,
+        43,
+        38,
+        19,
+        8,
+        5,
+        2,
+        0,
+        0,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        8,
+        24,
+        32,
+        35,
+        36,
+        27,
+        16,
+        9,
+        4,
+        1,
+        0,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 20,
+      "check_total": 37,
+      "check_max": 5,
+      "check_mean": 3.0833333333333335,
+      "raw_rref_total": 46,
+      "raw_rref_max": 7,
+      "f_protect": 0.5460926177020992,
+      "f_check": 0.22023809523809523,
+      "spectrum_score": 433.0,
+      "perlin_energy": -2.566323334778673,
+      "gx": [
+        2,
+        4608,
+        84,
+        480,
+        1800,
+        8332
+      ],
+      "gz": [
+        1,
+        2048,
+        1192,
+        1360,
+        8292,
+        4636
+      ],
+      "p_L_reference": 0.006998503986453075
+    },
+    "origins": [
+      "v1_query:weighted_sum_sa"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          12,
+          29
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          8,
+          24
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 18,
+        "certified_minimum_max": 4
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          2,
+          2,
+          2,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 19,
+        "certified_minimum_max": 5
+      },
+      "independent_decoder_absolute_difference": 3.3306690738754696e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00016208350747903832,
+        "p_L_Z": 0.00013073379149086684,
+        "p_L": 0.00029279610917842813,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0009953219195852903,
+        "p_L_Z": 0.0008053502678847524,
+        "p_L": 0.0017998706046954416,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.003866082344944455,
+        "p_L_Z": 0.003144578842252943,
+        "p_L": 0.006998503986453075,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.008447137840695396,
+        "p_L_Z": 0.006906365427971184,
+        "p_L": 0.015295164247918325,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.014583172998153149,
+        "p_L_Z": 0.011984460004581865,
+        "p_L": 0.02639286154919873,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.03094524204915272,
+        "p_L_Z": 0.025688855423992796,
+        "p_L": 0.05583914962408432,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        1346,
+        4100,
+        2056,
+        14704,
+        128,
+        11776
+      ],
+      "hz_int": [
+        1,
+        9250,
+        12804,
+        12072,
+        48,
+        320
+      ],
+      "HX": [
+        "01000010101000",
+        "00100000000010",
+        "00010000000100",
+        "00001110100111",
+        "00000001000000",
+        "00000000011101"
+      ],
+      "HZ": [
+        "10000000000000",
+        "01000100001001",
+        "00100000010011",
+        "00010100111101",
+        "00001100000000",
+        "00000010100000"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        12,
+        24,
+        28,
+        36,
+        34,
+        26,
+        16,
+        8,
+        6,
+        2,
+        0,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        12,
+        24,
+        28,
+        36,
+        34,
+        26,
+        16,
+        8,
+        6,
+        2,
+        0,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 24,
+      "check_total": 36,
+      "check_max": 5,
+      "check_mean": 3.0,
+      "raw_rref_total": 40,
+      "raw_rref_max": 7,
+      "f_protect": 0.5462509798455164,
+      "f_check": 0.21428571428571427,
+      "spectrum_score": 504.0,
+      "perlin_energy": -2.5399295860961315,
+      "gx": [
+        128,
+        2056,
+        4100,
+        1346,
+        9736,
+        566
+      ],
+      "gz": [
+        1,
+        48,
+        320,
+        9234,
+        12804,
+        2634
+      ],
+      "p_L_reference": 0.00700728372501036
+    },
+    "origins": [
+      "v1_query:nsga2_feasible"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          12,
+          24
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          12,
+          24
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          3,
+          3,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 18,
+        "certified_minimum_max": 5
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          3,
+          3,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 18,
+        "certified_minimum_max": 5
+      },
+      "independent_decoder_absolute_difference": 0.0
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00014644776985683894,
+        "p_L_Z": 0.00014644776985706098,
+        "p_L": 0.0002928740927645723,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0009009272174202998,
+        "p_L_Z": 0.0009009272174201888,
+        "p_L": 0.00180104276498938,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0035098012147887214,
+        "p_L_Z": 0.0035098012147889435,
+        "p_L": 0.00700728372501036,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.007691008990421189,
+        "p_L_Z": 0.0076910089904213,
+        "p_L": 0.015322866361551779,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.013315735328996992,
+        "p_L_Z": 0.013315735328997214,
+        "p_L": 0.02645416185064231,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.028413004938856345,
+        "p_L_Z": 0.028413004938856568,
+        "p_L": 0.056018711028057444,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 12,
+      "k": 2,
+      "hx_int": [
+        1041,
+        18,
+        1908,
+        2600,
+        2944
+      ],
+      "hz_int": [
+        1409,
+        1714,
+        2564,
+        424,
+        2624
+      ],
+      "HX": [
+        "100010000010",
+        "010010000000",
+        "001011101110",
+        "000101000101",
+        "000000011101"
+      ],
+      "HZ": [
+        "100000011010",
+        "010011010110",
+        "001000000101",
+        "000101011000",
+        "000000100101"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        11,
+        13,
+        12,
+        21,
+        20,
+        11,
+        4,
+        3,
+        1,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        11,
+        13,
+        12,
+        21,
+        20,
+        11,
+        4,
+        3,
+        1,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 22,
+      "check_total": 38,
+      "check_max": 6,
+      "check_mean": 3.8,
+      "raw_rref_total": 40,
+      "raw_rref_max": 7,
+      "f_protect": 0.5457891348778813,
+      "f_check": 0.31666666666666665,
+      "spectrum_score": 444.0,
+      "perlin_energy": -2.5525257730592648,
+      "gx": [
+        18,
+        1027,
+        424,
+        2600,
+        717
+      ],
+      "gz": [
+        68,
+        2564,
+        424,
+        1065,
+        667
+      ],
+      "p_L_reference": 0.006479160130662187
+    },
+    "origins": [
+      "v1_query:nsga2_feasible",
+      "v1_wallclock:nsga2_feasible"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          11,
+          13
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          11,
+          13
+        ]
+      },
+      "basis_X": {
+        "rank": 5,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          1,
+          2,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "certified_minimum_sum": 19,
+        "certified_minimum_max": 6
+      },
+      "basis_Z": {
+        "rank": 5,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          1,
+          2,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "certified_minimum_sum": 19,
+        "certified_minimum_max": 6
+      },
+      "independent_decoder_absolute_difference": 1.1102230246251565e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00013474055847406685,
+        "p_L_Z": 0.00013474055847417787,
+        "p_L": 0.00026946296193020025,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.000830427968184555,
+        "p_L_Z": 0.000830427968184333,
+        "p_L": 0.0016601663257584942,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0032448445734840625,
+        "p_L_Z": 0.0032448445734841735,
+        "p_L": 0.006479160130662187,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.007131133888192087,
+        "p_L_Z": 0.007131133888192198,
+        "p_L": 0.014211414705852965,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.012381401120203916,
+        "p_L_Z": 0.012381401120203916,
+        "p_L": 0.0246095031467084,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.026563157068030696,
+        "p_L_Z": 0.026563157068030474,
+        "p_L": 0.05242071282264027,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 12,
+      "k": 2,
+      "hx_int": [
+        2194,
+        340,
+        1416,
+        3168,
+        512
+      ],
+      "hz_int": [
+        1,
+        3426,
+        3300,
+        360,
+        1232
+      ],
+      "HX": [
+        "010010010001",
+        "001010101000",
+        "000100011010",
+        "000001100011",
+        "000000000100"
+      ],
+      "HZ": [
+        "100000000000",
+        "010001101011",
+        "001001110011",
+        "000101101000",
+        "000010110010"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        10,
+        20,
+        22,
+        17,
+        15,
+        10,
+        0,
+        1,
+        1,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        10,
+        20,
+        22,
+        17,
+        15,
+        10,
+        0,
+        1,
+        1,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 20,
+      "check_total": 34,
+      "check_max": 4,
+      "check_mean": 3.4,
+      "raw_rref_total": 38,
+      "raw_rref_max": 6,
+      "f_protect": 0.5488991083142973,
+      "f_check": 0.2833333333333333,
+      "spectrum_score": 420.0,
+      "perlin_energy": -2.566323334778673,
+      "gx": [
+        512,
+        46,
+        340,
+        1416,
+        2194
+      ],
+      "gz": [
+        1,
+        360,
+        390,
+        1232,
+        2100
+      ],
+      "p_L_reference": 0.006637993925702079
+    },
+    "origins": [
+      "v1_query:nsga2_feasible",
+      "v1_wallclock:nsga2_feasible"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          10,
+          20
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          10,
+          20
+        ]
+      },
+      "basis_X": {
+        "rank": 5,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          1,
+          1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "certified_minimum_sum": 17,
+        "certified_minimum_max": 4
+      },
+      "basis_Z": {
+        "rank": 5,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          1,
+          1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "certified_minimum_sum": 17,
+        "certified_minimum_max": 4
+      },
+      "independent_decoder_absolute_difference": 0.0
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00013856733516770525,
+        "p_L_Z": 0.00013856733516770525,
+        "p_L": 0.0002771154694289901,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0008527850842970919,
+        "p_L_Z": 0.0008527850842973139,
+        "p_L": 0.0017048429261944387,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0033245231900715932,
+        "p_L_Z": 0.0033245231900718153,
+        "p_L": 0.006637993925702079,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.007290207927848735,
+        "p_L_Z": 0.007290207927848735,
+        "p_L": 0.014527268724066178,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.012631173138269114,
+        "p_L_Z": 0.012631173138269003,
+        "p_L": 0.025102799741689164,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.026994402196131695,
+        "p_L_Z": 0.026994402196131806,
+        "p_L": 0.053260106642336935,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        12177,
+        7810,
+        7316,
+        8728,
+        3360,
+        1472
+      ],
+      "hz_int": [
+        4289,
+        15170,
+        9988,
+        9672,
+        1808,
+        2272
+      ],
+      "HX": [
+        "10001001111101",
+        "01000001011110",
+        "00101001001110",
+        "00011000010001",
+        "00000100101100",
+        "00000011101000"
+      ],
+      "HZ": [
+        "10000011000010",
+        "01000010110111",
+        "00100000111001",
+        "00010011101001",
+        "00001000111000",
+        "00000111000100"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        6,
+        9,
+        32,
+        22,
+        52,
+        28,
+        32,
+        2,
+        6,
+        3,
+        0,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        7,
+        10,
+        20,
+        39,
+        42,
+        38,
+        20,
+        8,
+        7,
+        0,
+        0,
+        1
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 13,
+      "check_total": 52,
+      "check_max": 6,
+      "check_mean": 4.333333333333333,
+      "raw_rref_total": 62,
+      "raw_rref_max": 8,
+      "f_protect": 0.5310545734808821,
+      "f_check": 0.30952380952380953,
+      "spectrum_score": 266.0,
+      "perlin_energy": -2.6286855492310544,
+      "gx": [
+        169,
+        534,
+        1472,
+        2121,
+        8206,
+        4381
+      ],
+      "gz": [
+        8212,
+        1808,
+        2272,
+        4289,
+        716,
+        1127
+      ],
+      "p_L_reference": 0.006212338215787039
+    },
+    "origins": [
+      "v1_query:nsga2_feasible",
+      "v1_repair:nsga2_repair",
+      "v1_wallclock:nsga2_feasible"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          6,
+          9
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          7,
+          10
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          0,
+          0,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 26,
+        "certified_minimum_max": 6
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          0,
+          1,
+          4,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 26,
+        "certified_minimum_max": 6
+      },
+      "independent_decoder_absolute_difference": 0.0
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00011960399469379546,
+        "p_L_Z": 0.0001350222992499983,
+        "p_L": 0.0002546101447373772,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0007435408691021106,
+        "p_L_Z": 0.0008346869784083832,
+        "p_L": 0.0015776072236290961,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.002944908641285493,
+        "p_L_Z": 0.0032770802765260676,
+        "p_L": 0.006212338215787039,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.0065533447914295495,
+        "p_L_Z": 0.00723402763171932,
+        "p_L": 0.013739965345847538,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.011510269932211048,
+        "p_L_Z": 0.012611980233831588,
+        "p_L": 0.02397708286917155,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.025205211562473462,
+        "p_L_Z": 0.027257896254481162,
+        "p_L": 0.051776066775112484,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        5473,
+        14434,
+        7172,
+        13480,
+        14512,
+        7680
+      ],
+      "hz_int": [
+        257,
+        11426,
+        4644,
+        6408,
+        14512,
+        3264
+      ],
+      "HX": [
+        "10000110101010",
+        "01000110000111",
+        "00100000001110",
+        "00010101001011",
+        "00001101000111",
+        "00000000011110"
+      ],
+      "HZ": [
+        "10000000100000",
+        "01000101001101",
+        "00100100010010",
+        "00010000100110",
+        "00001101000111",
+        "00000011001100"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        8,
+        9,
+        32,
+        25,
+        48,
+        22,
+        32,
+        6,
+        8,
+        1,
+        0,
+        1
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        8,
+        9,
+        32,
+        25,
+        48,
+        22,
+        32,
+        6,
+        8,
+        1,
+        0,
+        1
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 16,
+      "check_total": 48,
+      "check_max": 6,
+      "check_mean": 4.0,
+      "raw_rref_total": 58,
+      "raw_rref_max": 6,
+      "f_protect": 0.5327398132037612,
+      "f_check": 0.2857142857142857,
+      "spectrum_score": 322.0,
+      "perlin_energy": -2.598626672448025,
+      "gx": [
+        516,
+        210,
+        3096,
+        4124,
+        2405,
+        8475
+      ],
+      "gz": [
+        257,
+        3264,
+        4644,
+        5138,
+        6153,
+        8290
+      ],
+      "p_L_reference": 0.006295918985943394
+    },
+    "origins": [
+      "v1_query:pareto_sa",
+      "v1_wallclock:pareto_sa"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          8,
+          9
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          8,
+          9
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          1,
+          1,
+          4,
+          4,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 26,
+        "certified_minimum_max": 6
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          1,
+          1,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 22,
+        "certified_minimum_max": 4
+      },
+      "independent_decoder_absolute_difference": 1.1102230246251565e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00013509958804380773,
+        "p_L_Z": 0.00012339208006728608,
+        "p_L": 0.00025847499789188877,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0008358334104492382,
+        "p_L_Z": 0.000765322997678175,
+        "p_L": 0.001600516725596135,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0032854834061449845,
+        "p_L_Z": 0.0030203589189070623,
+        "p_L": 0.006295918985943394,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.007259985258730062,
+        "p_L_Z": 0.006699312009720737,
+        "p_L": 0.013910660362016602,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.012668235139618123,
+        "p_L_Z": 0.011731532508431841,
+        "p_L": 0.024251149835685104,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.02741605721647178,
+        "p_L_Z": 0.025555653400862965,
+        "p_L": 0.052271075361492336,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        6273,
+        6498,
+        10852,
+        8392,
+        10608,
+        5120
+      ],
+      "hz_int": [
+        15489,
+        10370,
+        516,
+        13512,
+        8528,
+        3040
+      ],
+      "HX": [
+        "10000001000110",
+        "01000110100110",
+        "00100110010101",
+        "00010011000001",
+        "00001110100101",
+        "00000000001010"
+      ],
+      "HZ": [
+        "10000001001111",
+        "01000001000101",
+        "00100000010000",
+        "00010011001011",
+        "00001010100001",
+        "00000111110100"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        8,
+        9,
+        32,
+        25,
+        48,
+        22,
+        32,
+        6,
+        8,
+        1,
+        0,
+        1
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        8,
+        9,
+        32,
+        25,
+        48,
+        22,
+        32,
+        6,
+        8,
+        1,
+        0,
+        1
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 16,
+      "check_total": 46,
+      "check_max": 6,
+      "check_mean": 3.8333333333333335,
+      "raw_rref_total": 56,
+      "raw_rref_max": 6,
+      "f_protect": 0.5345181663624505,
+      "f_check": 0.27380952380952384,
+      "spectrum_score": 322.0,
+      "perlin_energy": -2.598626672448025,
+      "gx": [
+        5120,
+        788,
+        3201,
+        8392,
+        9234,
+        483
+      ],
+      "gz": [
+        516,
+        54,
+        2121,
+        5123,
+        8528,
+        10370
+      ],
+      "p_L_reference": 0.006385318171243881
+    },
+    "origins": [
+      "v1_query:nsga2_unconstrained",
+      "v1_wallclock:nsga2_unconstrained"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          8,
+          9
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          8,
+          9
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          1,
+          1,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 24,
+        "certified_minimum_max": 6
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          1,
+          1,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 22,
+        "certified_minimum_max": 4
+      },
+      "independent_decoder_absolute_difference": 0.0
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00013509961940916249,
+        "p_L_Z": 0.00012730520479153906,
+        "p_L": 0.00026238762531594073,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0008358345992467431,
+        "p_L_Z": 0.0007889912836893664,
+        "p_L": 0.0016241664167226944,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.003285501488250575,
+        "p_L_Z": 0.0031100347066504996,
+        "p_L": 0.006385318171243881,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.007260072245891203,
+        "p_L_Z": 0.006890526285085796,
+        "p_L": 0.01410057281233501,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.012668496276359353,
+        "p_L_Z": 0.012053836811794394,
+        "p_L": 0.024569629101387713,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.027417248418742046,
+        "p_L_Z": 0.026208428424094543,
+        "p_L": 0.05290711385006841,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        8897,
+        15938,
+        15940,
+        15944,
+        3024,
+        1824
+      ],
+      "hz_int": [
+        12289,
+        4110,
+        15120,
+        14112,
+        6976,
+        1664
+      ],
+      "HX": [
+        "10000011010001",
+        "01000010011111",
+        "00100010011111",
+        "00010010011111",
+        "00001011110100",
+        "00000100111000"
+      ],
+      "HZ": [
+        "10000000000011",
+        "01110000000010",
+        "00001000110111",
+        "00000100111011",
+        "00000010110110",
+        "00000001011000"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        5,
+        12,
+        28,
+        33,
+        36,
+        35,
+        24,
+        15,
+        3,
+        1,
+        0,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        10,
+        22,
+        22,
+        25,
+        31,
+        31,
+        25,
+        15,
+        7,
+        3,
+        1,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 15,
+      "check_total": 45,
+      "check_max": 6,
+      "check_mean": 3.75,
+      "raw_rref_total": 63,
+      "raw_rref_max": 7,
+      "f_protect": 0.5387210824863939,
+      "f_check": 0.26785714285714285,
+      "spectrum_score": 319.0,
+      "perlin_energy": -2.607969580314773,
+      "gx": [
+        6,
+        10,
+        1824,
+        8897,
+        10513,
+        4211
+      ],
+      "gz": [
+        1664,
+        8272,
+        12289,
+        417,
+        3120,
+        4110
+      ],
+      "p_L_reference": 0.006601600001123198
+    },
+    "origins": [
+      "v1_wallclock:nsga2_unconstrained"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          5,
+          12
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          10,
+          22
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          2,
+          2,
+          3,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 24,
+        "certified_minimum_max": 6
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          0,
+          3,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 21,
+        "certified_minimum_max": 4
+      },
+      "independent_decoder_absolute_difference": 1.1102230246251565e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00011918296853441479,
+        "p_L_Z": 0.0001545006056142828,
+        "p_L": 0.0002736651603079121,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0007372120448948527,
+        "p_L_Z": 0.0009516806787358556,
+        "p_L": 0.0016881911331714239,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0028974534120429496,
+        "p_L_Z": 0.003714910368803781,
+        "p_L": 0.006601600001123198,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.0064032801997347955,
+        "p_L_Z": 0.008155325889724896,
+        "p_L": 0.014506385252667675,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.011177103238954378,
+        "p_L_Z": 0.014143128134359362,
+        "p_L": 0.025162152170034258,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.02421984188061521,
+        "p_L_Z": 0.030265036180362803,
+        "p_L": 0.05375186367017848,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        10369,
+        898,
+        11652,
+        15784,
+        8080,
+        11712
+      ],
+      "hz_int": [
+        8961,
+        4642,
+        5188,
+        40,
+        10256,
+        3456
+      ],
+      "HX": [
+        "10000001000101",
+        "01000001110000",
+        "00100001101101",
+        "00010101101111",
+        "00001001111110",
+        "00000011101101"
+      ],
+      "HZ": [
+        "10000000110001",
+        "01000100010010",
+        "00100010001010",
+        "00010100000000",
+        "00001000000101",
+        "00000001101100"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        10,
+        10,
+        21,
+        36,
+        40,
+        36,
+        18,
+        12,
+        6,
+        2,
+        1,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        8,
+        9,
+        25,
+        41,
+        36,
+        31,
+        22,
+        11,
+        4,
+        4,
+        1,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 18,
+      "check_total": 44,
+      "check_max": 5,
+      "check_mean": 3.6666666666666665,
+      "raw_rref_total": 56,
+      "raw_rref_max": 8,
+      "f_protect": 0.5420642809085237,
+      "f_check": 0.2619047619047619,
+      "spectrum_score": 361.0,
+      "perlin_energy": -2.5815758316322315,
+      "gx": [
+        68,
+        898,
+        1285,
+        4140,
+        10369,
+        7186
+      ],
+      "gz": [
+        40,
+        10256,
+        3456,
+        4618,
+        5188,
+        8961
+      ],
+      "p_L_reference": 0.006778779869767826
+    },
+    "origins": [
+      "v1_wallclock:nsga2_feasible"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          10,
+          10
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          8,
+          9
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          1,
+          1,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 23,
+        "certified_minimum_max": 5
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          1,
+          2,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 21,
+        "certified_minimum_max": 4
+      },
+      "independent_decoder_absolute_difference": 3.3306690738754696e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00015828027132758216,
+        "p_L_Z": 0.0001232205535416364,
+        "p_L": 0.00028148132148653193,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0009733221171722706,
+        "p_L_Z": 0.000762744608385435,
+        "p_L": 0.0017353243293606324,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0037891275127625024,
+        "p_L_Z": 0.0030010236181633454,
+        "p_L": 0.006778779869767826,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.008296823478668336,
+        "p_L_Z": 0.00663815696881942,
+        "p_L": 0.014879904830893742,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.014353186526453343,
+        "p_L_Z": 0.011595716972092607,
+        "p_L": 0.025782468009937554,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.030574627014394173,
+        "p_L_Z": 0.025153586549834683,
+        "p_L": 0.05495915203739343,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        2049,
+        8450,
+        12804,
+        4264,
+        8112,
+        1088
+      ],
+      "hz_int": [
+        14721,
+        12418,
+        1604,
+        1224,
+        10064,
+        160
+      ],
+      "HX": [
+        "10000000000100",
+        "01000000100001",
+        "00100000010011",
+        "00010101000010",
+        "00001101111110",
+        "00000010001000"
+      ],
+      "HZ": [
+        "10000001100111",
+        "01000001000011",
+        "00100010011000",
+        "00010011001000",
+        "00001010111001",
+        "00000101000000"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        8,
+        9,
+        25,
+        40,
+        37,
+        33,
+        19,
+        11,
+        7,
+        2,
+        0,
+        1
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        11,
+        13,
+        27,
+        19,
+        52,
+        21,
+        28,
+        9,
+        9,
+        2,
+        1,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 19,
+      "check_total": 43,
+      "check_max": 6,
+      "check_mean": 3.5833333333333335,
+      "raw_rref_total": 49,
+      "raw_rref_max": 8,
+      "f_protect": 0.5420722366100824,
+      "f_check": 0.25595238095238093,
+      "spectrum_score": 383.0,
+      "perlin_energy": -2.5737487996823902,
+      "gx": [
+        1088,
+        2049,
+        8450,
+        4264,
+        12804,
+        857
+      ],
+      "gz": [
+        160,
+        556,
+        1128,
+        2307,
+        8468,
+        12322
+      ],
+      "p_L_reference": 0.006779207037384993
+    },
+    "origins": [
+      "v1_wallclock:nsga2_feasible"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          8,
+          9
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          11,
+          13
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          2,
+          3,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 21,
+        "certified_minimum_max": 6
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          1,
+          1,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 22,
+        "certified_minimum_max": 4
+      },
+      "independent_decoder_absolute_difference": 0.0
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00010757724109433653,
+        "p_L_Z": 0.00017392361523493882,
+        "p_L": 0.00028148214610657085,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.000668241122607327,
+        "p_L_Z": 0.0010678268008745828,
+        "p_L": 0.0017353543577017794,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0026439918266539797,
+        "p_L_Z": 0.00414617767060399,
+        "p_L": 0.006779207037384993,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.005879866167442738,
+        "p_L_Z": 0.00905520336691601,
+        "p_L": 0.014881826150442312,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.01032396371447275,
+        "p_L_Z": 0.015625209525347628,
+        "p_L": 0.025787859143649672,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.022611578016524914,
+        "p_L_Z": 0.03311788846769026,
+        "p_L": 0.0549806187653854,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        9537,
+        3138,
+        516,
+        2504,
+        528,
+        10400
+      ],
+      "hz_int": [
+        2145,
+        9250,
+        3892,
+        2408,
+        8576,
+        4096
+      ],
+      "HX": [
+        "10000010101001",
+        "01000010001100",
+        "00100000010000",
+        "00010011100100",
+        "00001000010000",
+        "00000101000101"
+      ],
+      "HZ": [
+        "10000110000100",
+        "01000100001001",
+        "00101100111100",
+        "00010110100100",
+        "00000001100001",
+        "00000000000010"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        10,
+        18,
+        28,
+        39,
+        42,
+        29,
+        16,
+        9,
+        0,
+        1,
+        0,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        8,
+        21,
+        26,
+        28,
+        31,
+        28,
+        21,
+        16,
+        9,
+        3,
+        1,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 18,
+      "check_total": 42,
+      "check_max": 6,
+      "check_mean": 3.5,
+      "raw_rref_total": 46,
+      "raw_rref_max": 7,
+      "f_protect": 0.543198220363078,
+      "f_check": 0.25,
+      "spectrum_score": 381.0,
+      "perlin_energy": -2.5815758316322315,
+      "gx": [
+        20,
+        516,
+        1065,
+        3138,
+        10400,
+        419
+      ],
+      "gz": [
+        4096,
+        265,
+        8576,
+        2145,
+        9250,
+        1628
+      ],
+      "p_L_reference": 0.006839933124416442
+    },
+    "origins": [
+      "v1_wallclock:nsga2_unconstrained"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          10,
+          18
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          8,
+          21
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          2,
+          2,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 21,
+        "certified_minimum_max": 5
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          1,
+          3,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 21,
+        "certified_minimum_max": 6
+      },
+      "independent_decoder_absolute_difference": 3.3306690738754696e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.0001582333635672395,
+        "p_L_Z": 0.00012693079039394206,
+        "p_L": 0.00028514406927526714,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0009726141052682769,
+        "p_L_Z": 0.0007833593642040393,
+        "p_L": 0.0017552115631052079,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.00378378173633398,
+        "p_L_Z": 0.003067759119008473,
+        "p_L": 0.006839933124416442,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.008279799408843158,
+        "p_L_Z": 0.0067566999425868746,
+        "p_L": 0.014980555231239645,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.014315119015444022,
+        "p_L_Z": 0.011756418467977037,
+        "p_L": 0.025903242953856598,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.030460377246795955,
+        "p_L_Z": 0.025327088742390647,
+        "p_L": 0.05501599331153029,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        6737,
+        4178,
+        15940,
+        14936,
+        32,
+        6528
+      ],
+      "hz_int": [
+        13121,
+        578,
+        1028,
+        15944,
+        7696,
+        384
+      ],
+      "HX": [
+        "10001010010110",
+        "01001010000010",
+        "00100010011111",
+        "00011010010111",
+        "00000100000000",
+        "00000001100110"
+      ],
+      "HZ": [
+        "10000010110011",
+        "01000010010000",
+        "00100000001000",
+        "00010010011111",
+        "00001000011110",
+        "00000001100000"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        8,
+        17,
+        22,
+        35,
+        38,
+        25,
+        18,
+        17,
+        10,
+        2,
+        0,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        10,
+        17,
+        25,
+        46,
+        43,
+        26,
+        15,
+        6,
+        3,
+        1,
+        0,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 18,
+      "check_total": 41,
+      "check_max": 5,
+      "check_mean": 3.4166666666666665,
+      "raw_rref_total": 54,
+      "raw_rref_max": 7,
+      "f_protect": 0.5464801029366029,
+      "f_check": 0.24404761904761904,
+      "spectrum_score": 376.0,
+      "perlin_energy": -2.5815758316322315,
+      "gx": [
+        32,
+        8201,
+        1052,
+        2563,
+        4178,
+        6528
+      ],
+      "gz": [
+        384,
+        1028,
+        578,
+        8280,
+        2189,
+        6676
+      ],
+      "p_L_reference": 0.007020005738710644
+    },
+    "origins": [
+      "v1_query:perlin_sa",
+      "v1_wallclock:perlin_sa"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          8,
+          17
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          10,
+          17
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          1,
+          2,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 20,
+        "certified_minimum_max": 4
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          2,
+          3,
+          4,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 21,
+        "certified_minimum_max": 5
+      },
+      "independent_decoder_absolute_difference": 2.220446049250313e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.0001347798123685351,
+        "p_L_Z": 0.00015822556943423383,
+        "p_L": 0.00029298405619015977,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0008310241650862915,
+        "p_L_Z": 0.0009724970235494013,
+        "p_L": 0.0018027130201087038,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0032493926778892623,
+        "p_L_Z": 0.0037829052052966716,
+        "p_L": 0.007020005738710644,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.00714576552182089,
+        "p_L_Z": 0.00827703356872922,
+        "p_L": 0.015363653349451778,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.012414448141214507,
+        "p_L_Z": 0.014308995299042948,
+        "p_L": 0.02654580516016458,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.026664301827858727,
+        "p_L_Z": 0.030442399364035255,
+        "p_L": 0.05629497586688714,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        1409,
+        13330,
+        2180,
+        1048,
+        11680,
+        512
+      ],
+      "hz_int": [
+        14497,
+        4098,
+        388,
+        11400,
+        13616,
+        64
+      ],
+      "HX": [
+        "10000001101000",
+        "01001000001011",
+        "00100001000100",
+        "00011000001000",
+        "00000101101101",
+        "00000000010000"
+      ],
+      "HZ": [
+        "10000101000111",
+        "01000000000010",
+        "00100001100000",
+        "00010001001101",
+        "00001100101011",
+        "00000010000000"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        9,
+        25,
+        30,
+        33,
+        36,
+        27,
+        18,
+        11,
+        3,
+        0,
+        0,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        8,
+        21,
+        28,
+        39,
+        42,
+        27,
+        16,
+        9,
+        2,
+        0,
+        0,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 17,
+      "check_total": 40,
+      "check_max": 5,
+      "check_mean": 3.3333333333333335,
+      "raw_rref_total": 45,
+      "raw_rref_max": 6,
+      "f_protect": 0.5494142189247395,
+      "f_check": 0.23809523809523808,
+      "spectrum_score": 369.0,
+      "perlin_energy": -2.5898503595405753,
+      "gx": [
+        512,
+        1048,
+        2180,
+        1409,
+        10273,
+        12298
+      ],
+      "gz": [
+        64,
+        4098,
+        388,
+        1067,
+        3093,
+        8473
+      ],
+      "p_L_reference": 0.007184949216822889
+    },
+    "origins": [
+      "v1_query:perlin_sa",
+      "v1_wallclock:perlin_sa"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          9,
+          25
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          8,
+          21
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          1,
+          3,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 19,
+        "certified_minimum_max": 4
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          2,
+          3,
+          3,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 21,
+        "certified_minimum_max": 5
+      },
+      "independent_decoder_absolute_difference": 1.1102230246251565e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.0001542735978773413,
+        "p_L_Z": 0.0001464400698828472,
+        "p_L": 0.00030069107592378685,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0009482479301567981,
+        "p_L_Z": 0.000900813708128112,
+        "p_L": 0.0018482074435507423,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.003688914424093803,
+        "p_L_Z": 0.003508979116405464,
+        "p_L": 0.007184949216822889,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.008072304493196514,
+        "p_L_Z": 0.007688505476813101,
+        "p_L": 0.015698746012703158,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.013956983189361338,
+        "p_L_Z": 0.01331040056966426,
+        "p_L": 0.02708161072203108,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.029703591523771555,
+        "p_L_Z": 0.0283986397830569,
+        "p_L": 0.05725868971088177,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        13505,
+        130,
+        8196,
+        12360,
+        7440,
+        4384
+      ],
+      "hz_int": [
+        1313,
+        6314,
+        9516,
+        2064,
+        4416,
+        512
+      ],
+      "HX": [
+        "10000011001011",
+        "01000001000000",
+        "00100000000001",
+        "00010010000011",
+        "00001000101110",
+        "00000100100010"
+      ],
+      "HZ": [
+        "10000100101000",
+        "01010101000110",
+        "00110100101001",
+        "00001000000100",
+        "00000010100010",
+        "00000000010000"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        14,
+        17,
+        27,
+        40,
+        35,
+        30,
+        17,
+        8,
+        3,
+        1,
+        0,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        7,
+        17,
+        25,
+        33,
+        34,
+        31,
+        22,
+        11,
+        7,
+        4,
+        1,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 21,
+      "check_total": 39,
+      "check_max": 6,
+      "check_mean": 3.25,
+      "raw_rref_total": 44,
+      "raw_rref_max": 6,
+      "f_protect": 0.5509649415547632,
+      "f_check": 0.23214285714285715,
+      "spectrum_score": 433.0,
+      "perlin_energy": -2.5592602350886935,
+      "gx": [
+        130,
+        8196,
+        4384,
+        1035,
+        3120,
+        4172
+      ],
+      "gz": [
+        512,
+        2064,
+        4416,
+        1313,
+        8205,
+        4282
+      ],
+      "p_L_reference": 0.007273662080500953
+    },
+    "origins": [
+      "v1_wallclock:nsga2_unconstrained"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          14,
+          17
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          7,
+          17
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          2,
+          3,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 19,
+        "certified_minimum_max": 4
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 20,
+        "certified_minimum_max": 6
+      },
+      "independent_decoder_absolute_difference": 1.1102230246251565e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00017776645017619774,
+        "p_L_Z": 0.00012685237588427878,
+        "p_L": 0.0003045962759639087,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0010904358654162394,
+        "p_L_Z": 0.0007821704592229084,
+        "p_L": 0.0018717534179175654,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.004227879169423576,
+        "p_L_Z": 0.0030587147876131038,
+        "p_L": 0.007273662080500953,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.009221103835485134,
+        "p_L_Z": 0.006727680476215192,
+        "p_L": 0.015886747671457147,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.015891106268567712,
+        "p_L_Z": 0.01169103887906886,
+        "p_L": 0.02739636160641934,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.0336026921992324,
+        "p_L_Z": 0.02512789727557574,
+        "p_L": 0.05788622447704306,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        13969,
+        13850,
+        4,
+        544,
+        11968,
+        8448
+      ],
+      "hz_int": [
+        2177,
+        7842,
+        7848,
+        4112,
+        2112,
+        9472
+      ],
+      "HX": [
+        "10001001011011",
+        "01011000011011",
+        "00100000000000",
+        "00000100010000",
+        "00000011011101",
+        "00000000100001"
+      ],
+      "HZ": [
+        "10000001000100",
+        "01000101011110",
+        "00010101011110",
+        "00001000000010",
+        "00000010000100",
+        "00000000101001"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        11,
+        21,
+        21,
+        27,
+        31,
+        29,
+        23,
+        17,
+        10,
+        2,
+        0,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        11,
+        27,
+        27,
+        33,
+        37,
+        23,
+        17,
+        11,
+        4,
+        2,
+        0,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 22,
+      "check_total": 38,
+      "check_max": 6,
+      "check_mean": 3.1666666666666665,
+      "raw_rref_total": 49,
+      "raw_rref_max": 7,
+      "f_protect": 0.5541091437161465,
+      "f_check": 0.2261904761904762,
+      "spectrum_score": 466.0,
+      "perlin_energy": -2.5525257730592648,
+      "gx": [
+        4,
+        544,
+        8448,
+        139,
+        6225,
+        3552
+      ],
+      "gz": [
+        10,
+        2112,
+        4112,
+        193,
+        9472,
+        1587
+      ],
+      "p_L_reference": 0.007456863446061002
+    },
+    "origins": [
+      "v1_wallclock:nsga2_unconstrained"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          11,
+          21
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          11,
+          27
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          3,
+          3,
+          4,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 20,
+        "certified_minimum_max": 6
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          3,
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 18,
+        "certified_minimum_max": 6
+      },
+      "independent_decoder_absolute_difference": 3.3306690738754696e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00015037632777592513,
+        "p_L_Z": 0.00016211479454308897,
+        "p_L": 0.0003124667440915774,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0009248238890469107,
+        "p_L_Z": 0.0009957944786241901,
+        "p_L": 0.0019196974331486816,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0036011447009205444,
+        "p_L_Z": 0.003869653928880834,
+        "p_L": 0.007456863446061002,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.007887356370705367,
+        "p_L_Z": 0.008458521340839242,
+        "p_L": 0.01627916233936022,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.013649126692389824,
+        "p_L_Z": 0.014608644654429681,
+        "p_L": 0.02805837610512707,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.029096770898526136,
+        "p_L_Z": 0.031021752955141313,
+        "p_L": 0.05921589101506097,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 12,
+      "k": 2,
+      "hx_int": [
+        2529,
+        1314,
+        452,
+        3432,
+        16
+      ],
+      "hz_int": [
+        2241,
+        3490,
+        1188,
+        1352,
+        512
+      ],
+      "HX": [
+        "100001111001",
+        "010001001010",
+        "001000111000",
+        "000101101011",
+        "000010000000"
+      ],
+      "HZ": [
+        "100000110001",
+        "010001011011",
+        "001001010010",
+        "000100101010",
+        "000000000100"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        10,
+        20,
+        22,
+        17,
+        15,
+        10,
+        0,
+        1,
+        1,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        10,
+        20,
+        22,
+        17,
+        15,
+        10,
+        0,
+        1,
+        1,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 20,
+      "check_total": 34,
+      "check_max": 4,
+      "check_mean": 3.4,
+      "raw_rref_total": 40,
+      "raw_rref_max": 6,
+      "f_protect": 0.5488991083143016,
+      "f_check": 0.2833333333333333,
+      "spectrum_score": 420.0,
+      "perlin_energy": -2.566323334778673,
+      "gx": [
+        16,
+        452,
+        1161,
+        1314,
+        2085
+      ],
+      "gz": [
+        512,
+        43,
+        1188,
+        1352,
+        2241
+      ],
+      "p_L_reference": 0.006637993925702301
+    },
+    "origins": [
+      "v1_cap5:nsga2_feasible"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          10,
+          20
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          10,
+          20
+        ]
+      },
+      "basis_X": {
+        "rank": 5,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          1,
+          1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "certified_minimum_sum": 17,
+        "certified_minimum_max": 4
+      },
+      "basis_Z": {
+        "rank": 5,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          1,
+          1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "certified_minimum_sum": 17,
+        "certified_minimum_max": 4
+      },
+      "independent_decoder_absolute_difference": 2.220446049250313e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00013856733516770525,
+        "p_L_Z": 0.00013856733516770525,
+        "p_L": 0.0002771154694289901,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0008527850842973139,
+        "p_L_Z": 0.0008527850842973139,
+        "p_L": 0.0017048429261946607,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0033245231900718153,
+        "p_L_Z": 0.0033245231900718153,
+        "p_L": 0.006637993925702301,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.007290207927848735,
+        "p_L_Z": 0.007290207927848735,
+        "p_L": 0.014527268724066178,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.012631173138269003,
+        "p_L_Z": 0.012631173138269003,
+        "p_L": 0.025102799741689052,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.026994402196131806,
+        "p_L_Z": 0.026994402196131806,
+        "p_L": 0.053260106642337046,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 10,
+      "k": 2,
+      "hx_int": [
+        473,
+        210,
+        972,
+        928
+      ],
+      "hz_int": [
+        993,
+        354,
+        180,
+        952
+      ],
+      "HX": [
+        "1001101110",
+        "0100101100",
+        "0011001111",
+        "0000010111"
+      ],
+      "HZ": [
+        "1000011111",
+        "0100011010",
+        "0010110100",
+        "0001110111"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        10,
+        10,
+        12,
+        5,
+        10,
+        0,
+        0,
+        1
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        10,
+        10,
+        12,
+        5,
+        10,
+        0,
+        0,
+        1
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 20,
+      "check_total": 32,
+      "check_max": 4,
+      "check_mean": 4.0,
+      "raw_rref_total": 40,
+      "raw_rref_max": 6,
+      "f_protect": 0.5608074716738437,
+      "f_check": 0.4,
+      "spectrum_score": 400.0,
+      "perlin_energy": -2.566323334778673,
+      "gx": [
+        108,
+        210,
+        267,
+        533
+      ],
+      "gz": [
+        89,
+        180,
+        354,
+        643
+      ],
+      "p_L_reference": 0.006637993925702079
+    },
+    "origins": [
+      "v1_repair:nsga2_repair"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          10,
+          10
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          10,
+          10
+        ]
+      },
+      "basis_X": {
+        "rank": 4,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "certified_minimum_sum": 16,
+        "certified_minimum_max": 4
+      },
+      "basis_Z": {
+        "rank": 4,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "certified_minimum_sum": 16,
+        "certified_minimum_max": 4
+      },
+      "independent_decoder_absolute_difference": 0.0
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.0001385673351679273,
+        "p_L_Z": 0.0001385673351679273,
+        "p_L": 0.0002771154694294342,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0008527850842973139,
+        "p_L_Z": 0.0008527850842972029,
+        "p_L": 0.0017048429261945497,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0033245231900717043,
+        "p_L_Z": 0.0033245231900717043,
+        "p_L": 0.006637993925702079,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.007290207927848735,
+        "p_L_Z": 0.007290207927848735,
+        "p_L": 0.014527268724066178,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.012631173138269114,
+        "p_L_Z": 0.012631173138269114,
+        "p_L": 0.025102799741689275,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.026994402196131473,
+        "p_L_Z": 0.026994402196131473,
+        "p_L": 0.05326010664233649,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 12,
+      "k": 2,
+      "hx_int": [
+        9,
+        1954,
+        524,
+        2352,
+        2496
+      ],
+      "hz_int": [
+        3753,
+        1026,
+        2820,
+        1072,
+        2496
+      ],
+      "HX": [
+        "100100000000",
+        "010001011110",
+        "001100000100",
+        "000011001001",
+        "000000111001"
+      ],
+      "HZ": [
+        "100101010111",
+        "010000000010",
+        "001000001101",
+        "000011000010",
+        "000000111001"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        11,
+        13,
+        12,
+        21,
+        20,
+        11,
+        4,
+        3,
+        1,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        11,
+        13,
+        12,
+        21,
+        20,
+        11,
+        4,
+        3,
+        1,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 22,
+      "check_total": 38,
+      "check_max": 6,
+      "check_mean": 3.8,
+      "raw_rref_total": 39,
+      "raw_rref_max": 7,
+      "f_protect": 0.5457891348778835,
+      "f_check": 0.31666666666666665,
+      "spectrum_score": 444.0,
+      "perlin_energy": -2.5525257730592648,
+      "gx": [
+        9,
+        517,
+        240,
+        2352,
+        1874
+      ],
+      "gz": [
+        1026,
+        50,
+        708,
+        2496,
+        413
+      ],
+      "p_L_reference": 0.006479160130662298
+    },
+    "origins": [
+      "v1_query:nsga2_feasible",
+      "v1_repair:nsga2_repair",
+      "v1_wallclock:nsga2_feasible"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          11,
+          13
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          11,
+          13
+        ]
+      },
+      "basis_X": {
+        "rank": 5,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          1,
+          2,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "certified_minimum_sum": 19,
+        "certified_minimum_max": 6
+      },
+      "basis_Z": {
+        "rank": 5,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          1,
+          2,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "certified_minimum_sum": 19,
+        "certified_minimum_max": 6
+      },
+      "independent_decoder_absolute_difference": 2.220446049250313e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00013474055847417787,
+        "p_L_Z": 0.00013474055847417787,
+        "p_L": 0.0002694629619303113,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.000830427968184333,
+        "p_L_Z": 0.000830427968184333,
+        "p_L": 0.0016601663257582722,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0032448445734841735,
+        "p_L_Z": 0.0032448445734841735,
+        "p_L": 0.006479160130662298,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.007131133888192198,
+        "p_L_Z": 0.007131133888192087,
+        "p_L": 0.014211414705852965,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.012381401120204027,
+        "p_L_Z": 0.012381401120203916,
+        "p_L": 0.02460950314670851,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.026563157068030585,
+        "p_L_Z": 0.026563157068030585,
+        "p_L": 0.05242071282264027,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 12,
+      "k": 2,
+      "hx_int": [
+        3225,
+        3130,
+        2092,
+        3264,
+        512
+      ],
+      "hz_int": [
+        2185,
+        3106,
+        1100,
+        3312,
+        256
+      ],
+      "HX": [
+        "100110010011",
+        "010111000011",
+        "001101000001",
+        "000000110011",
+        "000000000100"
+      ],
+      "HZ": [
+        "100100010001",
+        "010001000011",
+        "001100100010",
+        "000011110011",
+        "000000001000"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        10,
+        20,
+        22,
+        17,
+        15,
+        10,
+        0,
+        1,
+        1,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        10,
+        20,
+        22,
+        17,
+        15,
+        10,
+        0,
+        1,
+        1,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 20,
+      "check_total": 34,
+      "check_max": 4,
+      "check_mean": 3.4,
+      "raw_rref_total": 40,
+      "raw_rref_max": 6,
+      "f_protect": 0.5488991083143016,
+      "f_check": 0.2833333333333333,
+      "spectrum_score": 420.0,
+      "perlin_energy": -2.566323334778673,
+      "gx": [
+        512,
+        89,
+        163,
+        1046,
+        2092
+      ],
+      "gz": [
+        256,
+        53,
+        210,
+        1100,
+        2185
+      ],
+      "p_L_reference": 0.006637993925702301
+    },
+    "origins": [
+      "v1_repair:nsga2_repair"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          10,
+          20
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          10,
+          20
+        ]
+      },
+      "basis_X": {
+        "rank": 5,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          1,
+          1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "certified_minimum_sum": 17,
+        "certified_minimum_max": 4
+      },
+      "basis_Z": {
+        "rank": 5,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          1,
+          1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "certified_minimum_sum": 17,
+        "certified_minimum_max": 4
+      },
+      "independent_decoder_absolute_difference": 2.220446049250313e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00013856733516770525,
+        "p_L_Z": 0.00013856733516770525,
+        "p_L": 0.0002771154694289901,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0008527850842973139,
+        "p_L_Z": 0.0008527850842973139,
+        "p_L": 0.0017048429261946607,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0033245231900718153,
+        "p_L_Z": 0.0033245231900718153,
+        "p_L": 0.006637993925702301,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.007290207927848735,
+        "p_L_Z": 0.007290207927848735,
+        "p_L": 0.014527268724066178,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.012631173138269003,
+        "p_L_Z": 0.012631173138269003,
+        "p_L": 0.025102799741689052,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.026994402196131806,
+        "p_L_Z": 0.026994402196131806,
+        "p_L": 0.053260106642337046,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        8833,
+        10754,
+        15876,
+        5192,
+        10064,
+        11744
+      ],
+      "hz_int": [
+        8833,
+        1986,
+        11716,
+        5192,
+        2704,
+        7840
+      ],
+      "HX": [
+        "10000001010001",
+        "01000000010101",
+        "00100000011111",
+        "00010010001010",
+        "00001010111001",
+        "00000111101101"
+      ],
+      "HZ": [
+        "10000001010001",
+        "01000011111000",
+        "00100011101101",
+        "00010010001010",
+        "00001001010100",
+        "00000101011110"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        7,
+        7,
+        25,
+        40,
+        38,
+        38,
+        22,
+        8,
+        3,
+        3,
+        1,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        7,
+        7,
+        25,
+        40,
+        38,
+        38,
+        22,
+        8,
+        3,
+        3,
+        1,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 14,
+      "check_total": 54,
+      "check_max": 6,
+      "check_mean": 4.5,
+      "raw_rref_total": 62,
+      "raw_rref_max": 7,
+      "f_protect": 0.5239723493534213,
+      "f_check": 0.32142857142857145,
+      "spectrum_score": 280.0,
+      "perlin_energy": -2.6179573214405876,
+      "gx": [
+        78,
+        2179,
+        5126,
+        8833,
+        563,
+        1489
+      ],
+      "gz": [
+        120,
+        2704,
+        5168,
+        8833,
+        535,
+        1986
+      ],
+      "p_L_reference": 0.005872864338417827
+    },
+    "origins": [
+      "v1_repair:nsga2_repair"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          7,
+          7
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          7,
+          7
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 27,
+        "certified_minimum_max": 6
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 27,
+        "certified_minimum_max": 6
+      },
+      "independent_decoder_absolute_difference": 1.1102230246251565e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00011956544258162616,
+        "p_L_Z": 0.00011956544258162616,
+        "p_L": 0.00023911658926822899,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0007429710489772479,
+        "p_L_Z": 0.0007429710489774699,
+        "p_L": 0.001485390091975125,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.002940756192701288,
+        "p_L_Z": 0.002940756192701399,
+        "p_L": 0.005872864338417827,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.006540590324932372,
+        "p_L_Z": 0.006540590324932372,
+        "p_L": 0.013038401328066107,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.011482780935860082,
+        "p_L_Z": 0.011482780935860082,
+        "p_L": 0.022833707613699183,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.025128734462012248,
+        "p_L_Z": 0.025128734462012248,
+        "p_L": 0.04962601562836222,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        3777,
+        8194,
+        11908,
+        5960,
+        15632,
+        7200
+      ],
+      "hz_int": [
+        1889,
+        15970,
+        6212,
+        7464,
+        1584,
+        3712
+      ],
+      "HX": [
+        "10000011011100",
+        "01000000000001",
+        "00100001011101",
+        "00010010111010",
+        "00001000101111",
+        "00000100001110"
+      ],
+      "HZ": [
+        "10000110111000",
+        "01000110011111",
+        "00100010000110",
+        "00010100101110",
+        "00001100011000",
+        "00000001011100"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        5,
+        6,
+        36,
+        30,
+        46,
+        21,
+        36,
+        5,
+        5,
+        1,
+        0,
+        1
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        9,
+        11,
+        28,
+        20,
+        54,
+        25,
+        28,
+        7,
+        9,
+        0,
+        0,
+        1
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 14,
+      "check_total": 50,
+      "check_max": 6,
+      "check_mean": 4.166666666666667,
+      "raw_rref_total": 62,
+      "raw_rref_max": 8,
+      "f_protect": 0.5277780117095768,
+      "f_check": 0.2976190476190476,
+      "spectrum_score": 283.0,
+      "perlin_energy": -2.6179573214405876,
+      "gx": [
+        8194,
+        71,
+        306,
+        7200,
+        1179,
+        2589
+      ],
+      "gz": [
+        337,
+        525,
+        1584,
+        2224,
+        6212,
+        8214
+      ],
+      "p_L_reference": 0.006052947915689222
+    },
+    "origins": [
+      "v1_repair:nsga2_repair"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          5,
+          6
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          9,
+          11
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          1,
+          1,
+          4,
+          4,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 26,
+        "certified_minimum_max": 6
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 24,
+        "certified_minimum_max": 4
+      },
+      "independent_decoder_absolute_difference": 3.3306690738754696e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00010010197731369352,
+        "p_L_Z": 0.0001468693905202212,
+        "p_L": 0.0002469566659175637,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.000626183509173428,
+        "p_L_Z": 0.0009072784932568911,
+        "p_L": 0.0015328938795996505,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0025042611477126275,
+        "p_L_Z": 0.003557595917211276,
+        "p_L": 0.006052947915689222,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.005622850380848976,
+        "p_L_Z": 0.007842697106110519,
+        "p_L": 0.013421449174549571,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.009958067575553065,
+        "p_L_Z": 0.01365374764454097,
+        "p_L": 0.023475850278390165,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.02213202705908912,
+        "p_L_Z": 0.029420227941001853,
+        "p_L": 0.05090112571921612,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        8705,
+        3106,
+        8708,
+        2152,
+        1136,
+        13568
+      ],
+      "hz_int": [
+        14389,
+        5138,
+        9768,
+        11840,
+        128,
+        4352
+      ],
+      "HX": [
+        "10000000010001",
+        "01000100001100",
+        "00100000010001",
+        "00010110000100",
+        "00001110001000",
+        "00000000101011"
+      ],
+      "HZ": [
+        "10101100000111",
+        "01001000001010",
+        "00010100011001",
+        "00000010011101",
+        "00000001000000",
+        "00000000100010"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        13,
+        17,
+        28,
+        40,
+        38,
+        30,
+        12,
+        8,
+        5,
+        1,
+        0,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        7,
+        15,
+        22,
+        33,
+        37,
+        37,
+        25,
+        7,
+        4,
+        4,
+        1,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 20,
+      "check_total": 43,
+      "check_max": 6,
+      "check_mean": 3.5833333333333335,
+      "raw_rref_total": 46,
+      "raw_rref_max": 7,
+      "f_protect": 0.5365204824191567,
+      "f_check": 0.25595238095238093,
+      "spectrum_score": 412.0,
+      "perlin_energy": -2.566323334778673,
+      "gx": [
+        5,
+        8705,
+        58,
+        1098,
+        2130,
+        13568
+      ],
+      "gz": [
+        128,
+        4352,
+        1298,
+        2152,
+        9768,
+        615
+      ],
+      "p_L_reference": 0.006487472564010721
+    },
+    "origins": [
+      "v1_query:nsga2_feasible",
+      "v1_repair:nsga2_repair"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          13,
+          17
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          7,
+          15
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          1,
+          2,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 21,
+        "certified_minimum_max": 4
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          2,
+          2,
+          4,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 22,
+        "certified_minimum_max": 6
+      },
+      "independent_decoder_absolute_difference": 1.1102230246251565e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.000158272351357569,
+        "p_L_Z": 0.00011127918121212055,
+        "p_L": 0.00026953392015205413,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.000973200244837491,
+        "p_L_Z": 0.0006887197039605608,
+        "p_L": 0.0016612496866135196,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.003788177582952912,
+        "p_L_Z": 0.0027095592727545137,
+        "p_L": 0.006487472564010721,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.008293702019458338,
+        "p_L_Z": 0.005994235411968418,
+        "p_L": 0.014238223029085395,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.014345987775366775,
+        "p_L_Z": 0.010474298290333306,
+        "p_L": 0.024670021910471407,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.0305516786878961,
+        "p_L_Z": 0.022747589970940285,
+        "p_L": 0.05260429159912017,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        10113,
+        10050,
+        1028,
+        4104,
+        12304,
+        2720
+      ],
+      "hz_int": [
+        2177,
+        66,
+        1988,
+        12552,
+        9168,
+        2080
+      ],
+      "HX": [
+        "10000001111001",
+        "01000010111001",
+        "00100000001000",
+        "00010000000010",
+        "00001000000011",
+        "00000101010100"
+      ],
+      "HZ": [
+        "10000001000100",
+        "01000010000000",
+        "00100011111000",
+        "00010000100011",
+        "00001011110001",
+        "00000100000100"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        9,
+        17,
+        27,
+        25,
+        30,
+        37,
+        24,
+        15,
+        5,
+        2,
+        1,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        9,
+        17,
+        27,
+        25,
+        30,
+        37,
+        24,
+        15,
+        5,
+        2,
+        1,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 18,
+      "check_total": 42,
+      "check_max": 6,
+      "check_mean": 3.5,
+      "raw_rref_total": 46,
+      "raw_rref_max": 6,
+      "f_protect": 0.5366374592434437,
+      "f_check": 0.25,
+      "spectrum_score": 376.0,
+      "perlin_energy": -2.5815758316322315,
+      "gx": [
+        1028,
+        4104,
+        8216,
+        195,
+        2720,
+        9030
+      ],
+      "gz": [
+        66,
+        2080,
+        161,
+        9236,
+        12552,
+        1926
+      ],
+      "p_L_reference": 0.00649349000542665
+    },
+    "origins": [
+      "v1_query:nsga2_feasible",
+      "v1_repair:nsga2_repair"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          9,
+          17
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          9,
+          17
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          2,
+          3,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 21,
+        "certified_minimum_max": 6
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          0,
+          2,
+          3,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 21,
+        "certified_minimum_max": 6
+      },
+      "independent_decoder_absolute_difference": 2.220446049250313e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.0001348032109844688,
+        "p_L_Z": 0.00013480321098435777,
+        "p_L": 0.00026958825006317966,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0008313760553732008,
+        "p_L_Z": 0.0008313760553733118,
+        "p_L": 0.0016620609246010831,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0032520328615798233,
+        "p_L_Z": 0.0032520328615796013,
+        "p_L": 0.00649349000542665,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.007154117761784096,
+        "p_L_Z": 0.007154117761784207,
+        "p_L": 0.014257054122618795,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.012432994970058009,
+        "p_L_Z": 0.012432994970058231,
+        "p_L": 0.02471141057619075,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.026719142130786855,
+        "p_L_Z": 0.026719142130786855,
+        "p_L": 0.05272437170536848,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        6273,
+        14978,
+        8392,
+        4720,
+        256,
+        1024
+      ],
+      "hz_int": [
+        14497,
+        10370,
+        4,
+        14856,
+        48,
+        8768
+      ],
+      "HX": [
+        "10000001000110",
+        "01000001010111",
+        "00010011000001",
+        "00001110010010",
+        "00000000100000",
+        "00000000001000"
+      ],
+      "HZ": [
+        "10000101000111",
+        "01000001000101",
+        "00100000000000",
+        "00010000010111",
+        "00001100000000",
+        "00000010010001"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        8,
+        24,
+        32,
+        35,
+        36,
+        27,
+        16,
+        9,
+        4,
+        1,
+        0,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        12,
+        29,
+        36,
+        43,
+        38,
+        19,
+        8,
+        5,
+        2,
+        0,
+        0,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 20,
+      "check_total": 37,
+      "check_max": 5,
+      "check_mean": 3.0833333333333335,
+      "raw_rref_total": 42,
+      "raw_rref_max": 6,
+      "f_protect": 0.5460926177021012,
+      "f_check": 0.22023809523809523,
+      "spectrum_score": 433.0,
+      "perlin_energy": -2.566323334778673,
+      "gx": [
+        256,
+        1024,
+        6273,
+        8392,
+        8707,
+        2106
+      ],
+      "gz": [
+        4,
+        48,
+        8768,
+        4115,
+        6216,
+        10370
+      ],
+      "p_L_reference": 0.006998503986453186
+    },
+    "origins": [
+      "v1_query:nsga2_feasible",
+      "v1_repair:nsga2_repair"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          8,
+          24
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          12,
+          29
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          2,
+          2,
+          2,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 19,
+        "certified_minimum_max": 5
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 18,
+        "certified_minimum_max": 4
+      },
+      "independent_decoder_absolute_difference": 2.220446049250313e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.0001307337914907558,
+        "p_L_Z": 0.00016208350747914935,
+        "p_L": 0.00029279610917842813,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0008053502678847524,
+        "p_L_Z": 0.0009953219195850682,
+        "p_L": 0.0017998706046952195,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.003144578842252943,
+        "p_L_Z": 0.003866082344944566,
+        "p_L": 0.006998503986453186,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.006906365427971295,
+        "p_L_Z": 0.008447137840695396,
+        "p_L": 0.015295164247918436,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.011984460004582087,
+        "p_L_Z": 0.014583172998153371,
+        "p_L": 0.026392861549199176,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.025688855423992796,
+        "p_L_Z": 0.03094524204915272,
+        "p_L": 0.05583914962408432,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  },
+  {
+    "code": {
+      "n": 14,
+      "k": 2,
+      "hx_int": [
+        13713,
+        8722,
+        1028,
+        8,
+        544,
+        13632
+      ],
+      "hz_int": [
+        129,
+        4178,
+        13396,
+        8928,
+        4352,
+        2048
+      ],
+      "HX": [
+        "10001001101011",
+        "01001000010001",
+        "00100000001000",
+        "00010000000000",
+        "00000100010000",
+        "00000010101011"
+      ],
+      "HZ": [
+        "10000001000000",
+        "01001010000010",
+        "00101010001011",
+        "00000111010001",
+        "00000000100010",
+        "00000000000100"
+      ],
+      "bit_convention": "leftmost displayed column = qubit 0 = least significant bit"
+    },
+    "metrics": {
+      "ax": [
+        0,
+        0,
+        0,
+        12,
+        24,
+        28,
+        36,
+        34,
+        26,
+        16,
+        8,
+        6,
+        2,
+        0,
+        0
+      ],
+      "az": [
+        0,
+        0,
+        0,
+        12,
+        24,
+        28,
+        36,
+        34,
+        26,
+        16,
+        8,
+        6,
+        2,
+        0,
+        0
+      ],
+      "d": 3,
+      "dx": 3,
+      "dz": 3,
+      "multiplicity": 24,
+      "check_total": 36,
+      "check_max": 5,
+      "check_mean": 3.0,
+      "raw_rref_total": 41,
+      "raw_rref_max": 7,
+      "f_protect": 0.5462509798455145,
+      "f_check": 0.21428571428571427,
+      "spectrum_score": 504.0,
+      "perlin_energy": -2.5399295860961315,
+      "gx": [
+        8,
+        544,
+        1028,
+        209,
+        8242,
+        12612
+      ],
+      "gz": [
+        2048,
+        129,
+        4352,
+        338,
+        9222,
+        8801
+      ],
+      "p_L_reference": 0.007007283725010249
+    },
+    "origins": [
+      "v1_query:nsga2_feasible",
+      "v1_repair:nsga2_repair"
+    ],
+    "certificate": {
+      "distance_exact": 3,
+      "logical_weight_counts_through_4": {
+        "X": [
+          0,
+          0,
+          0,
+          12,
+          24
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          12,
+          24
+        ]
+      },
+      "basis_X": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          3,
+          3,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 18,
+        "certified_minimum_max": 5
+      },
+      "basis_Z": {
+        "rank": 6,
+        "rank_at_weight_thresholds": [
+          0,
+          1,
+          3,
+          3,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "certified_minimum_sum": 18,
+        "certified_minimum_max": 5
+      },
+      "independent_decoder_absolute_difference": 1.1102230246251565e-16
+    },
+    "heldout_noise_curve": [
+      {
+        "p_X": 0.002,
+        "p_Z": 0.002,
+        "p_L_X": 0.00014644776985683894,
+        "p_L_Z": 0.00014644776985683894,
+        "p_L": 0.0002928740927643503,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.005,
+        "p_Z": 0.005,
+        "p_L_X": 0.0009009272174205218,
+        "p_L_Z": 0.0009009272174207439,
+        "p_L": 0.0018010427649901573,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.01,
+        "p_Z": 0.01,
+        "p_L_X": 0.0035098012147887214,
+        "p_L_Z": 0.0035098012147888324,
+        "p_L": 0.007007283725010249,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.015,
+        "p_Z": 0.015,
+        "p_L_X": 0.007691008990421078,
+        "p_L_Z": 0.007691008990421189,
+        "p_L": 0.015322866361551557,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.02,
+        "p_Z": 0.02,
+        "p_L_X": 0.013315735328996992,
+        "p_L_Z": 0.013315735328997103,
+        "p_L": 0.0264541618506422,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      },
+      {
+        "p_X": 0.03,
+        "p_Z": 0.03,
+        "p_L_X": 0.028413004938856457,
+        "p_L_Z": 0.028413004938856345,
+        "p_L": 0.05601871102805733,
+        "channel": "independent X/Z Bernoulli per qubit",
+        "decoder": "exact degenerate ML"
+      }
+    ]
+  }
+]

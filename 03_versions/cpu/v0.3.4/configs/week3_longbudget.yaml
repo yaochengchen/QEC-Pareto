@@ -1,0 +1,13 @@
+# Does the n=40 tie between the decoder-aware and Perlin signals persist at twice the budget?
+name: week3_longbudget
+out: results/week3_longbudget
+evidence_class: sensitivity
+truncation_weight: 4
+penalty_weight: 1.0
+budget: 80000
+cases:
+  - {n: 40, k: 2}
+  - {n: 40, k: 4}
+arms: [truncated, perlin]
+inits: [uniform]
+seeds: [1009, 1046, 1083, 1120, 1157, 1194, 1231, 1268, 1305, 1342]

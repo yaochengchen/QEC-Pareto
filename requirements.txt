@@ -1,0 +1,7 @@
+numpy>=2.0,<3
+scipy>=1.14,<2
+matplotlib>=3.9,<4
+networkx>=3.4,<4
+PyYAML>=6.0,<7
+pypdfium2>=4.30,<6
+Pillow>=10,<14

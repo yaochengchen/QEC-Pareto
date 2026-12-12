@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qecpareto"
+version = "0.3.3"
+description = "CPU reference implementation for multiobjective CSS quantum-code design"
+requires-python = ">=3.10"
+dependencies = ["numpy>=2.0,<3", "matplotlib>=3.8,<4", "networkx>=3.4,<4", "PyYAML>=6.0,<7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

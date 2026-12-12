@@ -1,0 +1,9 @@
+/build/
+/generated_figures/
+__pycache__/
+*.pyc
+.venv/
+*.aux
+*.log
+*.out
+.DS_Store

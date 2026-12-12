@@ -1,0 +1,45 @@
+protocol_version: "2.0.0"
+frozen_at: "2026-10-10T23:35:00+08:00"
+evidence_class: "confirmatory"
+execution: "sequential CPU only; one BLAS thread; no GPU"
+noise:
+  channel: "independent X/Z Bernoulli per qubit"
+  p_x: 0.01
+  p_z: 0.01
+  syndrome: "perfect"
+  decoder: "exact degenerate maximum likelihood"
+cases:
+  - {n: 10, k: 2, rx: 4, rz: 4}
+  - {n: 12, k: 2, rx: 5, rz: 5}
+  - {n: 14, k: 2, rx: 6, rz: 6}
+budgets: [1500, 5000]
+population: 24
+chains: 9
+bank_size: 48
+distance_floor: 3
+methods:
+  - {label: "distance_sa", method: "distance_sa", constraint_mode: "archive_only"}
+  - {label: "weighted_sum_sa", method: "weighted_sum_sa", constraint_mode: "archive_only"}
+  - {label: "nsga2_feasible", method: "nsga2_mutation", constraint_mode: "feasibility_first"}
+  - {label: "nsga2_repair_frozen", method: "nsga2_mutation", constraint_mode: "feasibility_first", feasibility_repair: true, repair_prefix: "distance_sa"}
+repair_rule: "Charge the identical distance_sa prefix, including the shared 24-code initial population, until the first d>=3 evaluation; then select 24 parents by feasibility-first order and continue feasible-first NSGA-II without resetting seed, RNG, cache, trace, or total query count."
+seeds: [1009, 1046, 1083, 1120, 1157, 1194, 1231, 1268, 1305, 1342, 1379, 1416, 1453, 1490, 1527, 1564, 1601, 1638, 1675, 1712, 1749, 1786, 1823, 1860, 1897, 1934, 1971, 2008, 2045, 2082]
+seed_rule: "1009 + 37*i for i=0..29; zero overlap with all 30 V1 seeds"
+run_count: 720
+maximum_budgeted_queries: 2340000
+objectives:
+  raw: ["P_D", "B_star"]
+  normalized_performance: "log10(1 + P_D/p^2) / log10(1 + (1-(1-p)^(2n))/p^2)"
+  normalized_cost: "B_star / (n*(rx+rz))"
+primary_metric: "application hypervolume in normalized objectives with reference (1.01,1.01); zero when no d>=3 code is found"
+primary_family: "paired nsga2_repair_frozen minus distance_sa for 3 cases x 2 budgets; two-sided Monte Carlo sign-flip test with 100000 draws and RNG seed 20261010; Holm correction across six tests"
+secondary_family: "paired nsga2_repair_frozen minus nsga2_feasible for 3 cases x 2 budgets; separately corrected with the same test"
+intervals: "paired bootstrap percentile 95% CI for mean differences; 10000 resamples; RNG seed 20261011"
+secondary_metrics:
+  - "d>=3 success rate with Wilson 95% interval"
+  - "minimum B_star among archive points with P_D<=0.008, reported per seed and conditionally"
+  - "wins/ties/losses and paired differences"
+  - "evaluator queries, computations, cache hits, and wall-clock seconds"
+exclusions: "none after a completed valid run; failed attempts are retained and rerun only with the same frozen inputs"
+resume: "atomic complete-run JSON.GZ and trace CSV.GZ; no mid-run optimizer-state resume"
+

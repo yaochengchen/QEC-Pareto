@@ -1,0 +1,5 @@
+# Exact versions used in the actual CPU run; requirements.txt is less restrictive.
+numpy==2.3.5
+matplotlib==3.10.8
+networkx==3.5
+PyYAML==6.0.3

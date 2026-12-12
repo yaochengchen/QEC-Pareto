@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "evidence_class": "exploratory_posthoc_finite_pool",
+  "cases": [{"n": 10, "k": 2, "rx": 4, "rz": 4}, {"n": 12, "k": 2, "rx": 5, "rz": 5}, {"n": 14, "k": 2, "rx": 6, "rz": 6}],
+  "p_numerator": 1,
+  "p_denominator": 100,
+  "distance_floor": 3,
+  "budget": 5000,
+  "seeds": [1009,1046,1083,1120,1157,1194,1231,1268,1305,1342,1379,1416,1453,1490,1527,1564,1601,1638,1675,1712,1749,1786,1823,1860,1897,1934,1971,2008,2045,2082],
+  "methods": {
+    "paper_aligned_truncated": {"directory": "results/algorithm_comparison_v2", "source_label": "paper_aligned_truncated", "historical_label": "paper_aligned_truncated"},
+    "weighted_sum_sa": {"directory": "results/confirmatory_v2", "source_label": "weighted_sum_sa", "historical_label": "weighted_sum_sa"},
+    "feasible_first_nsga2": {"directory": "results/confirmatory_v2", "source_label": "nsga2_feasible", "historical_label": "explicit_multiobjective"}
+  },
+  "single_lambda": "1/2",
+  "scan_lambdas": ["0", "1/10", "2/10", "3/10", "4/10", "5/10", "6/10", "7/10", "8/10", "9/10", "1"],
+  "linear_normalization": "P_D / (1-(1-p)^(2*n)); B_star / (n*(rx+rz)); external exact bounds",
+  "bootstrap_seed": 20261014,
+  "bootstrap_resamples": 10000,
+  "hv_reference": [1.01, 1.01],
+  "hv_coordinates": "legacy log10(1+P_D/p^2)/log10(1+(1-(1-p)^(2*n))/p^2), B_star/(n*(rx+rz))",
+  "stored_metric_absolute_tolerance": 1e-12,
+  "legacy_log_certificate": "float64 log10; round each value to 17 significant decimal digits; exact Fraction interval inequalities on those rounded coordinates; not exact logarithmic support",
+  "maximum_analysis_seconds": 7200,
+  "new_search_runs": 0
+}

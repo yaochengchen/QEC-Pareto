@@ -1,0 +1,26 @@
+{
+  "suite": "algorithm_comparison_v2",
+  "evidence_class": "exploratory_same_budget",
+  "budgets": [1500, 5000],
+  "population": 24,
+  "chains": 9,
+  "bank_size": 48,
+  "paper_aligned_epoch_size": 40,
+  "paper_aligned_mu": 0.5,
+  "paper_aligned_target_uphill_acceptance": [0.01, 0.0001],
+  "seeds": [1009, 1046, 1083, 1120, 1157, 1194, 1231, 1268, 1305, 1342, 1379, 1416, 1453, 1490, 1527, 1564, 1601, 1638, 1675, 1712, 1749, 1786, 1823, 1860, 1897, 1934, 1971, 2008, 2045, 2082],
+  "cases": [
+    {"n": 10, "k": 2, "rx": 4, "rz": 4},
+    {"n": 12, "k": 2, "rx": 5, "rz": 5},
+    {"n": 14, "k": 2, "rx": 6, "rz": 6}
+  ],
+  "methods": [
+    {"label": "paper_aligned_truncated", "method": "paper_aligned_truncated"},
+    {"label": "weighted_sum_sa", "method": "weighted_sum_sa", "reuse_confirmatory": true},
+    {"label": "augmented_tchebycheff_sa", "method": "pareto_sa"},
+    {"label": "epsilon_constraint_sa", "method": "epsilon_sa"},
+    {"label": "explicit_multiobjective", "method": "nsga2_mutation", "constraint_mode": "feasibility_first", "reuse_confirmatory_label": "nsga2_feasible"}
+  ],
+  "fairness": "same CPU, seed-derived 24-code initial pool, CNOT move/evaluator, p=0.01 decoder, d>=3 application archive, and evaluator-query budget; paper-aligned SA selects the best published-energy member of the shared pool and charges every pool and dry-run query",
+  "paper_schedule_pilot": {"n": 10, "k": 2, "rx": 4, "rz": 4, "seed": 1009, "initial_pool": 24, "N": 10000, "K_executed": 1, "budget": 20024}
+}

@@ -1,0 +1,1142 @@
+{
+  "schema_version": "1.0.0",
+  "evidence_class": "exploratory_posthoc_finite_pool",
+  "created_at_utc": "2026-10-14T08:48:10.381037+00:00",
+  "sources": [
+    "configs/algorithm_comparison_v2.json",
+    "configs/focused_analysis.json",
+    "confirmatory_protocol.yaml",
+    "results/algorithm_comparison_v2/analysis.json",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1009.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1009_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1046.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1046_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1083.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1083_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1120.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1120_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1157.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1157_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1194.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1194_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1231.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1231_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1268.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1268_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1305.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1305_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1342.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1342_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1379.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1379_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1416.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1416_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1453.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1453_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1490.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1490_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1527.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1527_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1564.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1564_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1601.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1601_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1638.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1638_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1675.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1675_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1712.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1712_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1749.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1749_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1786.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1786_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1823.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1823_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1860.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1860_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1897.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1897_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1934.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1934_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1971.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s1971_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s2008.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s2008_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s2045.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s2045_trace.csv.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s2082.json.gz",
+    "results/algorithm_comparison_v2/n10_k2_b5000_paper_aligned_truncated_s2082_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1009.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1009_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1046.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1046_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1083.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1083_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1120.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1120_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1157.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1157_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1194.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1194_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1231.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1231_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1268.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1268_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1305.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1305_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1342.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1342_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1379.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1379_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1416.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1416_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1453.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1453_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1490.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1490_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1527.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1527_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1564.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1564_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1601.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1601_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1638.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1638_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1675.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1675_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1712.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1712_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1749.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1749_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1786.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1786_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1823.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1823_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1860.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1860_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1897.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1897_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1934.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1934_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1971.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s1971_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s2008.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s2008_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s2045.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s2045_trace.csv.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s2082.json.gz",
+    "results/algorithm_comparison_v2/n12_k2_b5000_paper_aligned_truncated_s2082_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1009.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1009_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1046.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1046_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1083.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1083_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1120.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1120_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1157.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1157_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1194.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1194_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1231.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1231_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1268.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1268_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1305.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1305_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1342.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1342_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1379.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1379_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1416.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1416_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1453.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1453_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1490.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1490_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1527.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1527_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1564.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1564_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1601.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1601_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1638.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1638_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1675.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1675_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1712.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1712_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1749.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1749_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1786.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1786_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1823.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1823_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1860.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1860_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1897.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1897_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1934.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1934_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1971.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s1971_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s2008.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s2008_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s2045.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s2045_trace.csv.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s2082.json.gz",
+    "results/algorithm_comparison_v2/n14_k2_b5000_paper_aligned_truncated_s2082_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1009.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1009_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1046.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1046_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1083.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1083_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1120.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1120_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1157.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1157_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1194.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1194_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1231.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1231_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1268.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1268_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1305.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1305_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1342.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1342_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1379.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1379_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1416.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1416_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1453.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1453_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1490.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1490_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1527.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1527_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1564.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1564_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1601.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1601_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1638.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1638_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1675.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1675_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1712.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1712_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1749.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1749_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1786.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1786_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1823.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1823_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1860.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1860_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1897.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1897_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1934.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1934_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1971.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s1971_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s2008.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s2008_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s2045.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s2045_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s2082.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_nsga2_feasible_s2082_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1009.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1009_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1046.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1046_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1083.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1083_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1120.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1120_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1157.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1157_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1194.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1194_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1231.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1231_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1268.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1268_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1305.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1305_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1342.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1342_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1379.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1379_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1416.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1416_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1453.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1453_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1490.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1490_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1527.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1527_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1564.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1564_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1601.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1601_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1638.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1638_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1675.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1675_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1712.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1712_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1749.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1749_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1786.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1786_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1823.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1823_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1860.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1860_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1897.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1897_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1934.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1934_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1971.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s1971_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s2008.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s2008_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s2045.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s2045_trace.csv.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s2082.json.gz",
+    "results/confirmatory_v2/n10_k2_b5000_weighted_sum_sa_s2082_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1009.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1009_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1046.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1046_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1083.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1083_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1120.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1120_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1157.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1157_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1194.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1194_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1231.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1231_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1268.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1268_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1305.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1305_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1342.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1342_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1379.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1379_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1416.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1416_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1453.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1453_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1490.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1490_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1527.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1527_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1564.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1564_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1601.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1601_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1638.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1638_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1675.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1675_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1712.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1712_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1749.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1749_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1786.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1786_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1823.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1823_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1860.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1860_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1897.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1897_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1934.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1934_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1971.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s1971_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s2008.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s2008_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s2045.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s2045_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s2082.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_nsga2_feasible_s2082_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1009.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1009_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1046.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1046_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1083.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1083_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1120.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1120_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1157.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1157_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1194.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1194_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1231.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1231_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1268.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1268_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1305.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1305_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1342.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1342_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1379.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1379_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1416.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1416_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1453.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1453_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1490.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1490_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1527.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1527_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1564.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1564_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1601.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1601_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1638.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1638_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1675.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1675_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1712.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1712_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1749.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1749_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1786.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1786_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1823.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1823_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1860.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1860_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1897.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1897_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1934.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1934_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1971.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s1971_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s2008.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s2008_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s2045.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s2045_trace.csv.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s2082.json.gz",
+    "results/confirmatory_v2/n12_k2_b5000_weighted_sum_sa_s2082_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1009.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1009_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1046.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1046_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1083.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1083_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1120.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1120_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1157.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1157_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1194.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1194_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1231.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1231_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1268.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1268_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1305.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1305_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1342.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1342_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1379.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1379_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1416.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1416_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1453.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1453_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1490.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1490_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1527.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1527_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1564.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1564_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1601.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1601_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1638.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1638_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1675.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1675_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1712.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1712_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1749.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1749_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1786.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1786_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1823.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1823_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1860.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1860_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1897.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1897_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1934.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1934_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1971.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s1971_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s2008.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s2008_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s2045.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s2045_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s2082.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_nsga2_feasible_s2082_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1009.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1009_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1046.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1046_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1083.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1083_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1120.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1120_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1157.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1157_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1194.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1194_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1231.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1231_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1268.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1268_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1305.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1305_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1342.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1342_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1379.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1379_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1416.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1416_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1453.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1453_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1490.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1490_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1527.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1527_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1564.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1564_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1601.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1601_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1638.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1638_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1675.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1675_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1712.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1712_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1749.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1749_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1786.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1786_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1823.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1823_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1860.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1860_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1897.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1897_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1934.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1934_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1971.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s1971_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s2008.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s2008_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s2045.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s2045_trace.csv.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s2082.json.gz",
+    "results/confirmatory_v2/n14_k2_b5000_weighted_sum_sa_s2082_trace.csv.gz",
+    "results/equivalence_v2/classes.json",
+    "results/v1_analysis/certified_catalog.json",
+    "scripts/analyze_focused.py",
+    "scripts/classify_v1_candidates.py",
+    "src/qecpareto/decision.py",
+    "src/qecpareto/evaluate.py",
+    "src/qecpareto/exact.py",
+    "src/qecpareto/pareto.py",
+    "src/qecpareto/perlin.py",
+    "src/qecpareto/search.py",
+    "src/qecpareto/verify.py"
+  ],
+  "limitations": [
+    "Exploratory post-hoc analysis; no new confirmatory search or causal objective isolation.",
+    "Final archives are nondominated survivors updated from all evaluations including rejected proposals; not all historical matrices.",
+    "Ordinary traces lack matrix identities. Perlin code_key histories are intentionally excluded from the common recoverable-pool rule.",
+    "Finite empirical fronts are not global Pareto sets. Unsupported finite-pool points are not certified global Pareto codes.",
+    "DML and pure-type basis participation cost apply only to the fixed independent X/Z code-capacity model.",
+    "Only representatives have new independent spectrum/basis certificates; class cross-references cover the original certified subset only."
+  ],
+  "software": {
+    "python": "3.13.9",
+    "numpy": "2.3.5"
+  },
+  "pools": {
+    "certified_pool": {
+      "10": {
+        "n": 10,
+        "matrix_count": 2,
+        "objective_point_count": 1,
+        "front": [
+          {
+            "P_D": {
+              "numerator": 16206039857670988515625211862025999,
+              "denominator": 2441406250000000000000000000000000000,
+              "decimal": 0.006637993925702037
+            },
+            "B_star": 32,
+            "code_ids": [
+              "ecea19174666794b0c5b",
+              "221c273c41e517904de1"
+            ],
+            "distances": [
+              3
+            ]
+          }
+        ],
+        "raw_front_class_counts": {
+          "supported": 1,
+          "isolated_tie": 0,
+          "unsupported": 0
+        },
+        "legacy_front_class_counts": {
+          "supported": 1,
+          "isolated_tie": 0,
+          "unsupported": 0
+        }
+      },
+      "12": {
+        "n": 12,
+        "matrix_count": 7,
+        "objective_point_count": 2,
+        "front": [
+          {
+            "P_D": {
+              "numerator": 39545655094373417373555058942544618599,
+              "denominator": 6103515625000000000000000000000000000000,
+              "decimal": 0.006479160130662141
+            },
+            "B_star": 38,
+            "code_ids": [
+              "1c2e91940150446442c9",
+              "6056ebb84e54c0326820",
+              "b6287429a71826e67e79"
+            ],
+            "distances": [
+              3
+            ]
+          },
+          {
+            "P_D": {
+              "numerator": 16206039857670988515625211862025999,
+              "denominator": 2441406250000000000000000000000000000,
+              "decimal": 0.006637993925702037
+            },
+            "B_star": 34,
+            "code_ids": [
+              "45fb55fa0dbd410b10ce",
+              "478b32cd046ae4bf5030",
+              "ac07300d75ad99b7c4dd",
+              "3459e4807c704d891026"
+            ],
+            "distances": [
+              3
+            ]
+          }
+        ],
+        "raw_front_class_counts": {
+          "supported": 2,
+          "isolated_tie": 0,
+          "unsupported": 0
+        },
+        "legacy_front_class_counts": {
+          "supported": 2,
+          "isolated_tie": 0,
+          "unsupported": 0
+        }
+      },
+      "14": {
+        "n": 14,
+        "matrix_count": 27,
+        "objective_point_count": 25,
+        "front": [
+          {
+            "P_D": {
+              "numerator": 8509501550547578323874813215523094538734995568319,
+              "denominator": 1525878906250000000000000000000000000000000000000000,
+              "decimal": 0.005576786936166861
+            },
+            "B_star": 56,
+            "code_ids": [
+              "3d523e8b10f1748f8edb"
+            ],
+            "distances": [
+              3
+            ]
+          },
+          {
+            "P_D": {
+              "numerator": 3584511925303788816736831176152808072111686839,
+              "denominator": 610351562500000000000000000000000000000000000000,
+              "decimal": 0.005872864338417727
+            },
+            "B_star": 54,
+            "code_ids": [
+              "980a98b72807f5638f67"
+            ],
+            "distances": [
+              3
+            ]
+          },
+          {
+            "P_D": {
+              "numerator": 7364010391541851651279095554938654583205954587,
+              "denominator": 1220703125000000000000000000000000000000000000000,
+              "decimal": 0.006032597312751085
+            },
+            "B_star": 49,
+            "code_ids": [
+              "f2e0eaa2d0814befdd28"
+            ],
+            "distances": [
+              3
+            ]
+          },
+          {
+            "P_D": {
+              "numerator": 148569754346937959488222086605114087591109277,
+              "denominator": 24414062500000000000000000000000000000000000000,
+              "decimal": 0.006085417138050579
+            },
+            "B_star": 48,
+            "code_ids": [
+              "1fb86e89ce111412f79a"
+            ],
+            "distances": [
+              3
+            ]
+          },
+          {
+            "P_D": {
+              "numerator": 743483275474155409620203731628169933637403999,
+              "denominator": 122070312500000000000000000000000000000000000000,
+              "decimal": 0.006090614992684281
+            },
+            "B_star": 47,
+            "code_ids": [
+              "54df3ff493574c470703"
+            ],
+            "distances": [
+              3
+            ]
+          },
+          {
+            "P_D": {
+              "numerator": 37327713253436038646527006107710538519021762683137,
+              "denominator": 6103515625000000000000000000000000000000000000000000,
+              "decimal": 0.00611577253944296
+            },
+            "B_star": 46,
+            "code_ids": [
+              "c5d7943459257b3d04c4"
+            ],
+            "distances": [
+              3
+            ]
+          },
+          {
+            "P_D": {
+              "numerator": 1899847056373030393384467612860911517250811499,
+              "denominator": 305175781250000000000000000000000000000000000000,
+              "decimal": 0.006225418834323146
+            },
+            "B_star": 44,
+            "code_ids": [
+              "d3ce30ddf36ff2195065"
+            ],
+            "distances": [
+              3
+            ]
+          },
+          {
+            "P_D": {
+              "numerator": 39545655094373417373555058942544618599,
+              "denominator": 6103515625000000000000000000000000000000,
+              "decimal": 0.006479160130662141
+            },
+            "B_star": 40,
+            "code_ids": [
+              "f8e173a4236c5cabc042"
+            ],
+            "distances": [
+              3
+            ]
+          },
+          {
+            "P_D": {
+              "numerator": 16206039857670988515625211862025999,
+              "denominator": 2441406250000000000000000000000000000,
+              "decimal": 0.006637993925702037
+            },
+            "B_star": 38,
+            "code_ids": [
+              "ab8ab928de7e13cd8950"
+            ],
+            "distances": [
+              3
+            ]
+          },
+          {
+            "P_D": {
+              "numerator": 4271547843294155698318758193356853,
+              "denominator": 610351562500000000000000000000000000,
+              "decimal": 0.0069985039864531445
+            },
+            "B_star": 37,
+            "code_ids": [
+              "9891afed28f10b20a59f",
+              "a0b3ef4fe523675c8092"
+            ],
+            "distances": [
+              3
+            ]
+          },
+          {
+            "P_D": {
+              "numerator": 68430505127050418508596545363882471,
+              "denominator": 9765625000000000000000000000000000000,
+              "decimal": 0.007007283725009963
+            },
+            "B_star": 36,
+            "code_ids": [
+              "67b6d908d279dfe3d4bf",
+              "b3dff61ec82a7e0df289"
+            ],
+            "distances": [
+              3
+            ]
+          }
+        ],
+        "raw_front_class_counts": {
+          "supported": 6,
+          "isolated_tie": 0,
+          "unsupported": 5
+        },
+        "legacy_front_class_counts": {
+          "supported": 5,
+          "isolated_tie": 0,
+          "unsupported": 6
+        }
+      }
+    },
+    "focused_recoverable_pool": {
+      "10": {
+        "n": 10,
+        "matrix_count": 81,
+        "objective_point_count": 3,
+        "front": [
+          {
+            "P_D": {
+              "numerator": 16206039857670988515625211862025999,
+              "denominator": 2441406250000000000000000000000000000,
+              "decimal": 0.006637993925702037
+            },
+            "B_star": 32,
+            "code_ids": [
+              "42f5ed4a85cc162f6554",
+              "9c3934248b01658e5f75",
+              "9dca269cd3b9cf0defbc",
+              "a87d7f7cc3e7e335289b",
+              "00252bb9c34fbe043cd2",
+              "b9b18b530680897e847e",
+              "b6b4d1ac7b0e96aca626",
+              "39f3826d4b15935134f8",
+              "fb90308879a10c19a041",
+              "20ae665697010336046b",
+              "5de56801076bcff1edb6",
+              "ae8bf9b7314d8bd53a56",
+              "acddf3dde17b0eab9551",
+              "2d69d63fba322ad6eee8",
+              "3e594a0162892ee4caf2",
+              "ac8a35dbf9d3358e19be",
+              "ea033f9e3080988cbaa1",
+              "7d30daa06f6fc254b539",
+              "fcf3a9c66095ea119f8b",
+              "3faf65bb3dcf1d72a896",
+              "788e704162cf8592a540",
+              "4896ce11a0419ff9e92a",
+              "8ebfb0177695d30478c1",
+              "61629b95e1a82b47e3a2",
+              "6334c451ef9eb5160f6e",
+              "ba7792d863360b9b7958",
+              "b8999c8cc2c2dbe2131d",
+              "ac40b2dbf9d3d5379ae9",
+              "5e6e9044f113ec399550",
+              "265f15961d45ae2ab8f0",
+              "52500c602482d36dfa3d",
+              "47aabdbcb4e181111453",
+              "1455e5c1fafc6c006f0e",
+              "375cab0e6dafaafa29bd",
+              "917b24e8a213f4c7f244",
+              "02d9550e93e59767126e",
+              "953e3e0809a089a4cd30",
+              "6451532cb883c623cb59",
+              "391fdf3fae6758a27f08",
+              "f08643e6ba3c959702f2",
+              "1437e6e2e13311e3d31a",
+              "25a89a9d1c74d06cac3b",
+              "4d17818ea57a2bcaf2c6",
+              "dae1a2c62b8f304b247a",
+              "f845e64d8d3981301c8d",
+              "b8b54fe8cf8067a37eb9",
+              "efa2ae55d385fd8ea785",
+              "c11ad29dfc20a5a2da1f",
+              "cd74cd122cb0a36ffd6a",
+              "db837f87db4817e6392e",
+              "4090fdbad4b107e2f4a7",
+              "44759521a06d56ac0a3b",
+              "e2fe5c64dbfa6b6caf89",
+              "dd77d0234f9e86d8bd64",
+              "5cba66e1773f77e456a8",
+              "dae59576f7b668136cc5",
+              "d0c49cf0956159b842c5",
+              "ad2d98578a69c18a7289",
+              "36daf4a38084249fe188",
+              "3be0e3668c8ae82be011",
+              "315e03a3d1f40ef9987e",
+              "d9f74b0a836a0f44d903",
+              "7dbba25fc080db306009",
+              "7d886f75e5eeea678e60",
+              "8142a729f46594ad83a3",
+              "a95883b2b78e1a52381f",
+              "ae2765be6d292b930fca",
+              "244b8f8a40e9fa2e67a4",
+              "3cd9075157c70fd2a027",
+              "cde8a148b19d1551402b",
+              "331d96066932107d9f3f",
+              "ccc4a325c744c3f6bf23",
+              "01bd9de73cdb4381b3a0",
+              "a3e45b3a209653fed53b",
+              "13ec00e9dd8cb0f9e653",
+              "bf25d8f4f0842adc8830"
+            ],
+            "distances": [
+              3
+            ]
+          }
+        ],
+        "raw_front_class_counts": {
+          "supported": 1,
+          "isolated_tie": 0,
+          "unsupported": 0
+        },
+        "legacy_front_class_counts": {
+          "supported": 1,
+          "isolated_tie": 0,
+          "unsupported": 0
+        }
+      },
+      "12": {
+        "n": 12,
+        "matrix_count": 263,
+        "objective_point_count": 97,
+        "front": [
+          {
+            "P_D": {
+              "numerator": 39545655094373417373555058942544618599,
+              "denominator": 6103515625000000000000000000000000000000,
+              "decimal": 0.006479160130662141
+            },
+            "B_star": 38,
+            "code_ids": [
+              "dd804b405a1a16ee38d9",
+              "6cd8a767e472d97f1a96",
+              "f5dce5877dcc186d2ea0",
+              "36450a732c0d19ea1001",
+              "9437cf0bb02182e2cf99",
+              "0b1c4f484e2a668f088a",
+              "83bdc52b7cb4e72c3c54",
+              "05b5798a12d136c5fe8a",
+              "dbd6b5b083a6a9bd804b",
+              "d3bedcf489fbbaa196ba"
+            ],
+            "distances": [
+              3
+            ]
+          },
+          {
+            "P_D": {
+              "numerator": 16206039857670988515625211862025999,
+              "denominator": 2441406250000000000000000000000000000,
+              "decimal": 0.006637993925702037
+            },
+            "B_star": 34,
+            "code_ids": [
+              "f2ff51657c9f17e112db",
+              "5a1441acb543e3f87eda",
+              "1fecfdeec008f2e80483",
+              "c05a0413015ac2cf90fd",
+              "4ad284c1048c71ec547f",
+              "b357985d13ec04797f10",
+              "19fb3a715525eee25698",
+              "506142dcbf9499d8fd15"
+            ],
+            "distances": [
+              3
+            ]
+          }
+        ],
+        "raw_front_class_counts": {
+          "supported": 2,
+          "isolated_tie": 0,
+          "unsupported": 0
+        },
+        "legacy_front_class_counts": {
+          "supported": 2,
+          "isolated_tie": 0,
+          "unsupported": 0
+        }
+      },
+      "14": {
+        "n": 14,
+        "matrix_count": 574,
+        "objective_point_count": 396,
+        "front": [
+          {
+            "P_D": {
+              "numerator": 13951389676531181232022876339140949192683361531,
+              "denominator": 2441406250000000000000000000000000000000000000000,
+              "decimal": 0.005714489211507172
+            },
+            "B_star": 54,
+            "code_ids": [
+              "302155f83c70d977b8f3",
+              "d67f6b7cdd5dfcda95f7"
+            ],
+            "distances": [
+              3
+            ]
+          },
+          {
+            "P_D": {
+              "numerator": 1786919520174822962244230168787294322013876873,
+              "denominator": 305175781250000000000000000000000000000000000000,
+              "decimal": 0.00585537788370886
+            },
+            "B_star": 50,
+            "code_ids": [
+              "8cc6333e2d02054ef4ca",
+              "0682525b1c46a4008b13"
+            ],
+            "distances": [
+              3
+            ]
+          },
+          {
+            "P_D": {
+              "numerator": 743483275474155409620203731628169933637403999,
+              "denominator": 122070312500000000000000000000000000000000000000,
+              "decimal": 0.006090614992684281
+            },
+            "B_star": 47,
+            "code_ids": [
+              "1a26431bccb984202087",
+              "87b293030c5000007398",
+              "e43bf42de14a0ec2a35e",
+              "37cb911407371996ed63",
+              "063cb1d3e959aed7a676"
+            ],
+            "distances": [
+              3
+            ]
+          },
+          {
+            "P_D": {
+              "numerator": 37327713253436038646527006107710538519021762683137,
+              "denominator": 6103515625000000000000000000000000000000000000000000,
+              "decimal": 0.00611577253944296
+            },
+            "B_star": 46,
+            "code_ids": [
+              "e5d82bc0c878fbaa51fe"
+            ],
+            "distances": [
+              3
+            ]
+          },
+          {
+            "P_D": {
+              "numerator": 5865607417253854037447125230142211953639,
+              "denominator": 953674316406250000000000000000000000000000,
+              "decimal": 0.0061505351631543775
+            },
+            "B_star": 44,
+            "code_ids": [
+              "e2deff06831709f47571"
+            ],
+            "distances": [
+              3
+            ]
+          },
+          {
+            "P_D": {
+              "numerator": 3854405482915873490252033865634312076203,
+              "denominator": 610351562500000000000000000000000000000000,
+              "decimal": 0.006315057943209367
+            },
+            "B_star": 42,
+            "code_ids": [
+              "1a2eb1d8e5d452d4e718",
+              "eb91934b37b637d5fa03",
+              "f7ca3845700a391ae24d"
+            ],
+            "distances": [
+              3
+            ]
+          },
+          {
+            "P_D": {
+              "numerator": 39545655094373417373555058942544618599,
+              "denominator": 6103515625000000000000000000000000000000,
+              "decimal": 0.006479160130662141
+            },
+            "B_star": 40,
+            "code_ids": [
+              "2546f6eae30b6b47990d",
+              "be6a0d900515729836bd",
+              "325c11eefb9432ba5e1c"
+            ],
+            "distances": [
+              3
+            ]
+          },
+          {
+            "P_D": {
+              "numerator": 16206039857670988515625211862025999,
+              "denominator": 2441406250000000000000000000000000000,
+              "decimal": 0.006637993925702037
+            },
+            "B_star": 36,
+            "code_ids": [
+              "2e755d2a0364dc5c1e75",
+              "7ec7e14a67e4c901f4e7"
+            ],
+            "distances": [
+              3
+            ]
+          }
+        ],
+        "raw_front_class_counts": {
+          "supported": 4,
+          "isolated_tie": 0,
+          "unsupported": 4
+        },
+        "legacy_front_class_counts": {
+          "supported": 4,
+          "isolated_tie": 0,
+          "unsupported": 4
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1245 @@
+\documentclass[a4paper,twocolumn,11pt]{quantumarticle}
+\ifdefined\pdfoutput\pdfoutput=1\fi
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx,booktabs}
+\usepackage{hyperref} % Load before begin-document hook for current nameref
+\setlength{\emergencystretch}{1em}
+
+\begin{document}
+\title{Gauge-Free Pareto Design and Bound-Certified Selection of Quantum CSS Codes}
+\author{Jiapei Zhuang}
+\email{jpzhuangphy@gmail.com}
+\thanks{Corresponding author.}
+\affiliation{Quantum Science Center of Guangdong-Hong Kong-Macao Greater Bay Area, Shenzhen 518045, China}
+\author{Xingyao Wu}
+\email{xingyao.wu@sdu.edu.cn}
+\thanks{Corresponding author.}
+\affiliation{School of Computer Science and Technology, Shandong University, Qingdao 266237, China}
+\author{Yaocheng Chen}
+\email{yaochengchen@usp.br}
+\thanks{Corresponding author.}
+\affiliation{Instituto de Astronomia, Geofísica e Ciências Atmosféricas (IAG-USP), Universidade de São Paulo, Rua do Matão 1226, São Paulo, SP 05508-090, Brazil}
+\maketitle
+\begin{abstract}
+Designing a quantum error-correcting code requires balancing logical reliability against the cost of measuring parity checks. For Calderbank--Shor--Steane (CSS) codes at fixed encoding resources, we optimize block failure under sector-wise degenerate maximum-likelihood decoding and the minimum total weight $B_*$ of an independent check basis. We use truncation bounds to certify choices from finite Pareto menus. For a 40-qubit code encoding two logical qubits at an error probability of $0.01$ per sector, $B_*=139$ is the minimum cost in the main menu that meets a failure target of $10^{-3}$. Across eight code families, decoder-aware search improves mean final hypervolume over distance guidance in all eight and over distance--multiplicity guidance in five. We then evaluate 477 retained codes under a single round of noisy syndrome measurements. At a measurement error probability of $0.01$, 40\%--76\% of the records on the ideal-measurement point frontiers for $n\ge 20$ lose their nondominated status. Jointly selecting the code and redundancy level yields strictly lower failure than choosing the code first at 1,288 of 1,336 family-specific budgets. In a post hoc comparison with a stronger baseline that shortlists one code per affordable redundancy level, the bounds establish an advantage at 1,003 budgets. Among the 1,328 budgets with multiple feasible configurations, the intervals identify a unique optimum within the evaluated set at 1,326.
+\end{abstract}
+\section{Introduction}\label{i.-introduction}
+
+Quantum error correction (QEC) protects logical information against physical noise through redundant encoding and syndrome-based recovery~\cite{terhal2015}. Recent demonstrations of below-threshold surface-code memories~\cite{google2025}, fault-tolerant logical processing in neutral-atom arrays~\cite{bluvstein2026}, and concatenated bosonic memories~\cite{putterman2025} have turned the resource cost of reliable QEC into a concrete hardware-engineering problem. That cost extends well beyond physical qubit count: modern code and architecture studies simultaneously confront encoding overhead and connectivity in quantum low-density parity-check (qLDPC) codes~\cite{bravyi2024,pecorari2025,scruby2026}, syndrome-extraction depth~\cite{zhou2025}, and classical decoding throughput~\cite{hillmann2025}. Evaluating any candidate code therefore demands specifying both the target reliability and the measured-check resources under an explicit noise and decoding model.
+
+Automated code search offers a systematic way to navigate this design space, with recent methods spanning simulated annealing with distance--multiplicity surrogates~\cite{perlin}, evolutionary search~\cite{webster}, reinforcement learning for low-weight or noise-tailored codes~\cite{he,nautrup,su}, and high-rate Pareto constructions~\cite{lee}. Two features of this problem complicate comparisons across codes. Distance and minimum-weight logical multiplicity alone do not determine failure under degenerate decoding. The total weight of a given set of generators can also change under row operations that leave the code unchanged. In addition, a stabilizer-state factor can pad a nominal block length without encoding logical information.
+
+Rigby, Olivier, and Jarvis~\cite{rigby2020} bounded the error in the optimal decoding failure rate when only a subset of physical errors is retained. Work on quantum data-syndrome codes~\cite{ashikhmin} and optimal decoding with faulty measurements~\cite{cumitini2024} shows how redundant checks can protect syndrome information. These results motivate a design question across codes. For a fixed total check weight, when is it better to select a lighter basis and spend the remaining budget on redundancy? Answering this question requires comparing feasible configurations and determining whether the numerical bounds resolve their ordering.
+
+We study Calderbank--Shor--Steane (CSS) code design at fixed encoding resources $(n,k,r_X,r_Z)$. We formulate the task as a decoder-aware multiobjective problem minimizing $(P_D, B_*)$, where $P_D$ is the block failure probability of sector-wise degenerate maximum-likelihood (DML) decoding under independent bit- and phase-flip noise, and $B_*$ is the \emph{gauge-free check cost}---the minimum total weight of an independent pure-type stabilizer basis. Imposing a minimum distance $d\ge 3$ and a basis-invariant coordinate-component condition that excludes stabilizer-state factors defines \emph{logical-bearing feasibility}, ensuring every qubit participates in logical encoding. We combine the sector bounds on $P_D$ and use the resulting intervals to test reliability thresholds and certify dominance. Together, these elements convert evaluated candidate sets into \emph{bound-certified Pareto menus} that remain valid across changing reliability targets or check-weight budgets without re-running the search.
+
+We study eight $(n,k)$ families with $n\in\{14,20,30,40\}$ and $k\in\{2,4\}$. At $(40,2)$ and $p=0.01$ per sector, a code with $B_*=139$ meets a failure target of $10^{-3}$, and the lower bounds exclude every cheaper entry in the main menu. Of 1,200 search runs, 720 compare three guidance signals in a common multiobjective annealing kernel and 480 evaluate two single-objective baselines. At equal query budgets, decoder-aware guidance significantly increases mean final hypervolume over distance in all eight cells and over distance--multiplicity in five. Neither 40-qubit cell shows a significant gain over distance--multiplicity.
+
+We then test the 477 retained codes under a strict single-round model in which residual syndrome errors count as failures. At $p=q=0.01$, strong global rank correlations ($\rho=0.91\text{--}1.00$) coexist with substantial changes in the low-cost frontier. Joint selection gives strictly lower failure than choosing a code before allocating redundancy at 1,288 of 1,336 family-specific budgets. In a post hoc comparison, we let the baseline reserve space for redundancy before shortlisting codes. The joint advantage persists at 1,003 budgets, with its magnitude varying considerably across families.
+
+The remainder of this paper is organized as follows. Section~\ref{ii.-decoder-aware-multiobjective-formulation} defines the decoder-aware multiobjective formulation and basis-invariant constraints. Section~\ref{iii.-certified-evaluation-and-decision-rules} develops the deterministic truncation bounds, certified selection rules, and their scope. Section~\ref{iv.-search-and-evaluation-protocol} details the controlled paired-search protocol. Sections~\ref{v.-results} and~\ref{vi.-extension-to-noisy-syndrome-measurements} present the code-capacity results and the noisy-syndrome co-design extension, respectively. Sections~\ref{vii.-discussion} and~\ref{viii.-conclusion} discuss implications, limitations, and conclusions, with proofs and extended summaries collected in Appendixes~\ref{appendix-a.-basis-invariant-coordinate-components}--\ref{app:noise-summaries}.
+
+\section{Decoder-aware multiobjective
+formulation}\label{ii.-decoder-aware-multiobjective-formulation}
+
+We formulate CSS code design as a choice between logical reliability and
+check weight at fixed encoding resources. The reliability objective is
+defined by a specified noise model and decoder; the cost objective is
+minimized over equivalent generator bases. Keeping these objectives separate accommodates different resource budgets without fixing a single trade-off weight in advance.
+
+\subsection{Design variables and noise
+model}\label{a.-design-variables-and-noise-model}
+
+In the CSS construction \cite{calderbank1996,steane1996}, a code is specified by two binary subspaces, \(C=(S_X,S_Z)\),
+represented by generator matrices \(H_X\) and \(H_Z\) satisfying
+
+\begin{equation}
+\begin{gathered}
+S_X=\operatorname{row}(H_X),\\
+S_Z=\operatorname{row}(H_Z),\\
+H_XH_Z^{T}=0.
+\end{gathered}
+\label{eq:v9-01}
+\end{equation}
+
+The subspaces specify the supports of the \(X\)-type and \(Z\)-type
+stabilizers. Their dimensions are \(r_X\) and \(r_Z\), and the code
+encodes \(k=n-r_X-r_Z\) logical qubits in \(n\) physical qubits. We fix
+\((n,k,r_X,r_Z)\) within each design problem. The numerical study uses
+balanced ranks, \(r_X=r_Z=(n-k)/2\), which requires \(n-k\) to be even; every tested cell meets this condition. Invertible row operations change
+the representation of a code but leave its stabilizer subspaces unchanged \cite{gottesman1997}.
+
+We consider independent \(X\) and \(Z\) Bernoulli errors, each with
+probability \(p\) per physical qubit, and perfect syndrome extraction.
+Unless otherwise stated, \(p=0.01\). We call the \(X\)- and \(Z\)-type error sets sectors. The decoder performs degenerate
+maximum-likelihood (DML) decoding separately in each sector. For
+each syndrome, it selects the error class modulo the corresponding
+stabilizer subspace with the largest total probability. This rule accounts for degeneracy by maximizing the probability of an equivalence class rather than that of an individual error \cite{iyer2015}. Thus the
+reliability objective depends on both the code and the specified
+decoding problem.
+
+We regard binary vectors as coordinate tuples; they are written as
+columns in matrix--vector products, while stabilizer subspaces are
+specified by row spaces. For an \(X\) error \(e\in\mathbb F_2^n\), let
+\(\sigma(e)=H_Ze\) denote its syndrome. Two errors with the same syndrome belong to the same class if their difference lies in \(S_X\). We reserve \(s\) for a syndrome, \(\ell\) for a
+stabilizer-class label, and \(\alpha\in\{X,Z\}\) for a sector index; \([e]\) denotes the stabilizer class containing \(e\). Define the class probability masses by
+
+\begin{equation}
+\begin{gathered}
+M(s,\ell)=
+\sum_{\substack{e:\,\sigma(e)=s\\{}[e]=\ell}}
+p^{|e|}(1-p)^{n-|e|},
+\\
+P^X=1-\sum_s\max_\ell M(s,\ell),
+\end{gathered}
+\label{eq:v9-02}
+\end{equation}
+
+where \(|e|\) is the Hamming weight. The \(Z\)-sector failure
+probability \(P^Z\) is defined by interchanging \(X\) and \(Z\).
+Independence of the two error sectors gives the block failure
+probability
+
+\begin{equation}
+\begin{gathered}
+P_D(C)=1-[1-P^X(C)][1-P^Z(C)].
+\end{gathered}
+\label{eq:v9-03}
+\end{equation}
+
+The subscript \(D\) refers throughout to this sector-wise DML decoder.
+These definitions specify the exact reliability objective; its
+computational evaluation is addressed in the next section.
+
+\subsection{Gauge-free check cost and the design
+objective}\label{b.-reliability-and-basis-invariant-check-cost}
+
+Raw generator weight depends on the choice of check matrices: invertible row operations can reduce matrix weight without changing the stabilizer subspaces, creating spurious cost improvements during automated search. To eliminate this basis gauge freedom, we define the \emph{gauge-free (basis-invariant) check cost} as the minimum total weight of independent pure-type stabilizer generators,
+
+\begin{equation}
+\begin{gathered}
+B_*(C)=
+\min_{\mathcal B_X\text{ basis of }S_X}
+\sum_{g\in\mathcal B_X}|g|
++
+\min_{\mathcal B_Z\text{ basis of }S_Z}
+\sum_{g\in\mathcal B_Z}|g|.
+\end{gathered}
+\label{eq:v9-04}
+\end{equation}
+
+For each subspace independently, inserting linearly independent nonzero elements in nondecreasing Hamming weight yields a minimum-weight basis via the vector-matroid greedy rule~\cite{oxley}. Our implementation enumerates the nonzero elements of each subspace to apply this rule (exponential in stabilizer rank).
+
+Physically, \(B_*\) counts total data-qubit participations in one round of independent pure-type checks, providing a clean, basis-invariant resource proxy at fixed ranks (circuit-level routing, ancillas, and scheduling are outside this proxy, while redundant checks enter in Sec.~\ref{vi.-extension-to-noisy-syndrome-measurements}). Over the feasible family \(\mathcal F\) defined next, the multiobjective design problem is
+
+\begin{equation}
+\begin{gathered}
+\min_{C\in\mathcal F}\bigl(P_D(C),B_*(C)\bigr).
+\end{gathered}
+\label{eq:v9-05}
+\end{equation}
+
+Both objectives are intrinsic properties of the stabilizer subspaces \((S_X,S_Z)\) under the specified noise and decoding model, independent of the search heuristic used to generate candidates.
+
+\subsection{Distance and logical-bearing
+feasibility}\label{c.-distance-and-component-constraints}
+
+A second source of spurious optimization in fixed-block-length search is padding with non-logical stabilizer-state factors (such as frozen qubits), which consume physical qubits and alter check weight without encoding logical information. We prevent this by imposing both a minimum distance \(d(C)\ge3\) and \emph{logical-bearing feasibility} across coordinate components.
+
+To define components independently of any generator basis, consider a partition \(\mathcal P\) of the physical qubits. The code decomposes over \(\mathcal P\) when
+
+\begin{equation}
+\begin{gathered}
+S_X=\bigoplus_{B\in\mathcal P}
+\left(S_X\cap\mathbb F_2^B\right),\\
+S_Z=\bigoplus_{B\in\mathcal P}
+\left(S_Z\cap\mathbb F_2^B\right),
+\end{gathered}
+\label{eq:v9-06}
+\end{equation}
+
+where \(\mathbb F_2^B\) denotes vectors supported on \(B\). The components of \(C\) are the blocks of the finest such partition. A component \(c\) with \(n_c\) physical qubits and restricted stabilizer ranks \(r_{X,c}\) and \(r_{Z,c}\) encodes
+
+\begin{equation}
+\begin{gathered}
+k_c=n_c-r_{X,c}-r_{Z,c}
+\end{gathered}
+\label{eq:v9-07}
+\end{equation}
+
+logical qubits. The feasible design space at fixed \((n,k,r_X,r_Z)\) is therefore
+
+\begin{equation}
+\begin{gathered}
+\mathcal F=
+\left\{C:\ d(C)\ge3,\quad k_c\ge1
+\text{ for every component }c\right\}.
+\end{gathered}
+\label{eq:v9-08}
+\end{equation}
+
+Logical-bearing feasibility excludes frozen qubits and other stabilizer-state factors while still admitting direct sums whose components each carry logical information. Mathematically, each subspace's finest coordinate decomposition is the connected-component partition of its column matroid~\cite{oxley}, and the code's finest decomposition is the join (finest common coarsening) of the \(X\)- and \(Z\)-sector partitions. Appendix~\ref{appendix-a.-basis-invariant-coordinate-components} proves this basis-invariant characterization and gives a direct construction from reduced row-echelon bases.
+
+\subsection{Pareto trade-offs and resource-constrained
+selection}\label{d.-pareto-comparison-and-resource-constrained-choice}
+
+A feasible code \(C'\) dominates \(C\) if
+
+\begin{equation}
+\begin{gathered}
+P_D(C')\le P_D(C),\qquad B_*(C')\le B_*(C),
+\end{gathered}
+\label{eq:v9-09}
+\end{equation}
+
+with at least one strict inequality. Within any finite evaluated pool \(\mathcal A\subseteq\mathcal F\), a check-weight budget \(b\) selects
+
+\begin{equation}
+\begin{gathered}
+C_b\in\underset{C\in\mathcal A:\,B_*(C)\le b}
+{\operatorname{arg\,min}}\ P_D(C),
+\end{gathered}
+\label{eq:v9-10}
+\end{equation}
+
+with ties broken by smaller \(B_*\); conversely, a failure target \(\tau\) selects
+
+\begin{equation}
+\begin{gathered}
+C_\tau\in\underset{C\in\mathcal A:\,P_D(C)\le\tau}
+{\operatorname{arg\,min}}\ B_*(C),
+\end{gathered}
+\label{eq:v9-11}
+\end{equation}
+
+with ties broken by smaller \(P_D\). Whenever the constraint set is nonempty, either rule selects a Pareto-optimal member of \(\mathcal A\). Figure~\ref{fig:formulation} connects this exact formulation [panel (b)] to the bound-certified selection rules [panel (c)] developed next, which replace costly exact evaluation of \(P_D\) with deterministic truncation intervals.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\linewidth]{fig1.pdf}
+\caption{Decoder-aware Pareto design and bound-certified selection. (a) Fixed encoding resources, independent \(X/Z\) noise, and sector-wise DML decoding define the two intrinsic objectives \((P_D,B_*)\). (b) Schematic Pareto trade-off for a finite candidate set under exact objectives: green points are nondominated, gray points are dominated, and the dashed guide connects frontier candidates. (c) Conservative threshold selection with deterministic failure bounds \([L,U]\): the highlighted code minimizes \(B_*\) among certified-feasible candidates (\(U\le\tau\)), whereas an unresolved cheaper candidate (\(L\le\tau<U\)) prevents a minimum-cost conclusion over all truly feasible codes.}
+\label{fig:formulation}
+\end{figure*}
+
+
+\section{Certified evaluation and decision
+rules}\label{iii.-certified-evaluation-and-decision-rules}
+
+The formulation in Sec.~\ref{ii.-decoder-aware-multiobjective-formulation} requires the failure probability of the full
+DML decoder. We evaluate this objective through a truncated error
+distribution with a deterministic remainder bound. The resulting
+intervals support two distinct operations: certifying that a code meets
+a reliability threshold and excluding candidates dominated under the interval test. 
+
+\subsection{Truncated sector
+probabilities}\label{a.-truncated-sector-probabilities}
+
+For one error sector, let \(M(s,\ell)\) be the syndrome--class
+probability mass defined in Sec.~\ref{ii.-decoder-aware-multiobjective-formulation}. Retaining errors of weight at most
+\(W\), with \(0\le W\le n\), gives
+
+\begin{equation}
+\begin{gathered}
+M_W(s,\ell)=\sum_{\substack{e:\,\sigma(e)=s,\ [e]=\ell\\ |e|\le W}}
+p^{|e|}(1-p)^{n-|e|}.
+\end{gathered}
+\label{eq:v9-12}
+\end{equation}
+
+The retained probability and omitted tail are
+
+\begin{equation}
+\begin{gathered}
+m_W=\sum_{w=0}^{W}\binom nw p^w(1-p)^{n-w},
+\\ \tau_W=1-m_W.
+\end{gathered}
+\label{eq:v9-13}
+\end{equation}
+
+We use the unnormalized retained distribution. With
+
+\begin{equation}
+\begin{gathered}
+A_W=\sum_s\max_\ell M_W(s,\ell),\\
+P_W=m_W-A_W,
+\end{gathered}
+\label{eq:v9-14}
+\end{equation}
+
+\(P_W\) is the failure mass of the ML rule optimized for the retained distribution. Because omitted errors can change the maximizing class, \(P_W\) is neither the conditional failure probability given weight at most \(W\) nor generally equal to the low-weight contribution to full DML failure.
+
+For \(E=\{e:|e|\le W\}\), the restricted-set estimate of Rigby et al.~\cite{rigby2020} is \(F_E=1-A_W=P_W+\tau_W\) in our sector notation. Their inequality \(0\le F_E-P\le\tau_W\) gives the following bracket. We include the proof to show how the endpoints change as the cutoff increases.
+
+\textbf{Proposition 1 (sector bracket).} For the full DML failure
+\(P=1-\sum_s\max_\ell M(s,\ell)\),
+
+\begin{equation}
+\begin{gathered}
+P_W\le P\le P_W+\tau_W.
+\end{gathered}
+\label{eq:v9-15}
+\end{equation}
+
+The lower endpoint is nondecreasing in \(W\), the upper endpoint is
+nonincreasing, and both equal \(P\) at \(W=n\).
+
+\emph{Proof.} Set \(A=\sum_s\max_\ell M(s,\ell)\). For each syndrome,
+
+\begin{equation}
+\begin{gathered}
+0\le\max_\ell M(s,\ell)-\max_\ell M_W(s,\ell)
+\\ \le\sum_\ell\bigl[M(s,\ell)-M_W(s,\ell)\bigr].
+\end{gathered}
+\label{eq:v9-16}
+\end{equation}
+
+Summing gives \(0\le\delta_W:=A-A_W\le\tau_W\). Therefore
+
+\begin{equation}
+\begin{gathered}
+P=1-A=P_W+\tau_W-\delta_W,
+\end{gathered}
+\label{eq:v9-17}
+\end{equation}
+
+which proves the bracket. If the cutoff increases from \(W\) to \(W'\),
+the additional retained mass is \(\Delta m=m_{W'}-m_W\ge0\), and
+\(0\le A_{W'}-A_W\le\Delta m\). Hence \(P_{W'}-P_W\ge0\). The upper
+endpoint satisfies \(P_W+\tau_W=1-A_W\) and therefore cannot increase.
+At \(W=n\) the omitted tail vanishes. \(\square\)
+
+\subsection{Combining the two
+sectors}\label{b.-combining-the-two-sectors}
+
+For the independent \(X\) and \(Z\) sectors of Sec.~\ref{ii.-decoder-aware-multiobjective-formulation}, define
+
+\begin{equation}
+\begin{gathered}
+L_W=\hat P_W=1-(1-P_W^X)(1-P_W^Z),
+\end{gathered}
+\label{eq:v9-18}
+\end{equation}
+
+\begin{equation}
+\begin{gathered}
+U_W=1-(1-P_W^X-\tau_W)(1-P_W^Z-\tau_W).
+\end{gathered}
+\label{eq:v9-19}
+\end{equation}
+
+Each sector upper endpoint lies in \([0,1]\), since
+\(P_W^\alpha+\tau_W=1-A_W^\alpha\) for \(\alpha=X,Z\). The function
+\(1-(1-x)(1-z)\) is nondecreasing in both arguments on this domain, so
+Proposition 1 gives
+
+\begin{equation}
+\begin{gathered}
+L_W\le P_D\le U_W.
+\end{gathered}
+\label{eq:v9-20}
+\end{equation}
+
+In particular,
+
+\begin{equation}
+\begin{gathered}
+U_W-L_W
+=\tau_W(2-P_W^X-P_W^Z)-\tau_W^2
+\le2\tau_W.
+\end{gathered}
+\label{eq:v9-21}
+\end{equation}
+
+Thus \(\min\{1,L_W+2\tau_W\}\) is a valid, generally looser block upper bound: both sector tails contribute to block failure, so a single-sector tail \(\tau_W\) cannot generally serve as its additive bound. The block intervals are nested as \(W\)
+increases, because the sector lower endpoints increase and their upper
+endpoints decrease. At \(W=n\), \(L_n=U_n=P_D\).
+
+These bounds quantify omitted probability mass under the independent-sector model of Sec.~\ref{ii.-decoder-aware-multiobjective-formulation}.
+
+\subsection{Evaluation and numerical
+checks}\label{c.-evaluation-and-numerical-checks}
+
+The truncated evaluator groups error patterns by syndrome and stabilizer
+class. For rational \(p=a_0/b_0\) with integers \(0<a_0<b_0\), class
+comparisons can be performed using the integer masses
+
+\begin{equation}
+\begin{gathered}
+\widetilde M_W(s,\ell)
+=\sum_{w=0}^{W}c_w(s,\ell)a_0^w(b_0-a_0)^{W-w},
+\end{gathered}
+\label{eq:v9-22}
+\end{equation}
+
+where \(c_w(s,\ell)\) counts weight-\(w\) errors in the class. Indeed,
+
+\begin{equation}
+\begin{gathered}
+M_W(s,\ell)=
+\frac{(b_0-a_0)^{n-W}}{b_0^n}\,
+\widetilde M_W(s,\ell),
+\end{gathered}
+\label{eq:v9-23}
+\end{equation}
+
+The common positive factor leaves the maximizing class unchanged. Our code-capacity evaluator compares integer class masses with a deterministic tie break before converting selected failure masses to floating-point probabilities, whereas the measurement-noise evaluator (Sec.~\ref{a.-model-measured-checks-and-evaluation-bounds}) accumulates class masses directly in floating-point arithmetic.
+
+The number of retained patterns per sector is
+\(N_W=\sum_{w=0}^{W}\binom nw\), rather than \(2^n\). We use \(W=4\) during search; final menus are scored by full enumeration for \(n\le20\) and by \(W=6\) bounds for \(n=30,40\). On an independent validation set of 2,000 codes (400 at each of \(n=10,12,14,16,20\)), every full-enumeration failure probability lies inside its \(W=4\) interval at tolerance \(10^{-14}\) [Fig.~\ref{fig:validation}(a)]. Across the final menus, the largest relative interval widths \((U_W-L_W)/L_W\) are \(2.93\times10^{-3}\) (main menus) and \(3.03\times10^{-3}\) (union menus; Appendix~\ref{app:validation-details}).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\linewidth]{fig2.pdf}
+\caption{Numerical validation and tightness of the \(W=4\) truncation bounds at \(p=0.01\) per sector (400 independent codes at each \(n\in\{10,12,14,16,20\}\), distinct from the 477-code main pool). (a) Normalized position of full-enumeration failure \(P_D\) within \([L_W,U_W]\) (with horizontal jitter for visibility); all 2,000 codes lie within their bounds at tolerance \(10^{-14}\). (b) Relative interval widths \((U_W-L_W)/P_D\) across codes; boxes span quartiles, center lines mark medians, and whiskers show full ranges.}
+\label{fig:validation}
+\end{figure*}
+
+
+\subsection{Certified threshold
+decisions}\label{d.-certified-threshold-decisions}
+
+Let \(\mathcal A\) be a finite evaluated pool with valid bounds \(L(C)\le P_D(C)\le U(C)\) and exact gauge-free check costs \(B_*(C)\). For a failure target \(\tau\), define the certified-feasible subset
+
+\begin{equation}
+\begin{gathered}
+\mathcal A_\tau^{\mathrm{cert}}
+=\{C\in\mathcal A:U(C)\le\tau\}.
+\end{gathered}
+\label{eq:v9-24}
+\end{equation}
+
+Whenever \(\mathcal A_\tau^{\mathrm{cert}}\) is nonempty, the rule
+
+\begin{equation}
+\begin{gathered}
+\widetilde C_\tau\in
+\underset{C\in\mathcal A_\tau^{\mathrm{cert}}}
+{\operatorname{arg\,min}}\ B_*(C),
+\end{gathered}
+\label{eq:v9-25}
+\end{equation}
+
+with ties broken by smaller \(U(C)\), guarantees \(P_D(\widetilde C_\tau)\le\tau\) and minimizes check weight among all certified-feasible candidates. Any candidate with \(L(C)>\tau\) is certified to miss the target; if every cheaper candidate in \(\mathcal A\) satisfies \(L(C)>\tau\), then \(\widetilde C_\tau\) is certified as the minimum-cost truly feasible choice within \(\mathcal A\). Only candidates straddling the target (\(L(C)\le\tau<U(C)\)) remain unresolved.
+
+Analogously, under a fixed check-weight budget \(b\), the conservative rule
+
+\begin{equation}
+\begin{gathered}
+\widetilde C_b\in
+\underset{C\in\mathcal A:\,B_*(C)\le b}
+{\operatorname{arg\,min}}\ U(C),
+\end{gathered}
+\label{eq:v9-26}
+\end{equation}
+
+with ties broken by smaller \(B_*\), minimizes the certified failure upper bound within budget and guarantees \(P_D(\widetilde C_b)\le U(\widetilde C_b)\).
+
+\subsection{Interval dominance and bound-certified Pareto
+menus}\label{e.-dominance-certified-by-intervals}
+
+A sufficient condition for \(C'\) to dominate \(C\) in the true objectives \((P_D,B_*)\) is
+
+\begin{equation}
+\begin{gathered}
+B_*(C')\le B_*(C),\qquad U(C')\le L(C),
+\end{gathered}
+\label{eq:v9-27}
+\end{equation}
+
+with at least one inequality strict, since
+
+\begin{equation}
+\begin{gathered}
+P_D(C')\le U(C')\le L(C)\le P_D(C).
+\end{gathered}
+\label{eq:v9-28}
+\end{equation}
+
+At strictly lower cost, touching endpoints suffice; at equal cost, strict separation \(U(C')<L(C)\) is required. Applying Eq.~\eqref{eq:v9-27} first at search cutoff \(W=4\), refining survivors to full enumeration (\(n\le20\)) or \(W=6\) (\(n=30,40\)), and re-filtering preserves every dominance relation established before refinement (by interval nesting). We call the resulting interval-filtered set---paired with its deterministic intervals \([L(C),U(C)]\) and exact costs \(B_*(C)\)---a \emph{bound-certified Pareto menu}.
+
+\paragraph*{Scope of certification.} To keep all claims explicit, we consolidate the exact scope of these bounds here: (i) the intervals \([L_W,U_W]\) certify omitted probability mass under the stated noise and DML model (they are deterministic truncation bounds, not statistical confidence intervals), without a separately verified floating-point roundoff enclosure; (ii) threshold and dominance certifications apply to the specified finite evaluated pool \(\mathcal A\), not the unsearched feasible space \(\mathcal F\); (iii) interval survival alone proves neither global Pareto optimality nor search completeness, whereas a within-menu minimum-cost claim is certified whenever \(U(\widetilde C_\tau)\le\tau\) and \(L(C)>\tau\) for every cheaper menu entry; and (iv) search-time hypervolume comparisons in Sec.~\ref{iv.-search-and-evaluation-protocol} use common \(W=4\) truncated coordinates rather than refined intervals.
+
+
+\section{Search and evaluation
+protocol}\label{iv.-search-and-evaluation-protocol}
+
+We use a controlled search comparison to test how the reliability signal
+affects the candidate sets found for the design problem in Sec.~\ref{ii.-decoder-aware-multiobjective-formulation}.
+Three primary search arms share a decomposition simulated-annealing kernel and differ in the reliability term supplied to that kernel. Two additional
+single-objective arms provide workflow-level comparisons. All five arms
+are evaluated using the same decoder-based application metric,
+irrespective of the signal driving their search. Execution details and checkpoint extraction are collected in Appendix~\ref{app:search-execution}.
+
+\subsection{Common kernel and reliability
+signals}\label{a.-common-kernel-and-reliability-signals}
+
+The three primary arms use nine annealing chains with fixed weights
+\(a_j=j/8\), \(j=0,\ldots,8\), and energy
+
+\begin{equation}
+\begin{gathered}
+E_j(C)=a_jR(C)+(1-a_j)\widetilde B(C)
+\\ +\lambda\,\operatorname{viol}(C),
+\\
+\widetilde B(C)=\frac{B_*(C)}{n(r_X+r_Z)},
+\end{gathered}
+\label{eq:v9-29}
+\end{equation}
+
+\begin{equation}
+\begin{gathered}
+\operatorname{viol}(C)=\max\{0,3-d(C)\}
++\#\{c:k_c=0\}.
+\end{gathered}
+\label{eq:v9-30}
+\end{equation}
+
+The main comparison sets \(\lambda=1\). Each proposal applies a CNOT
+transformation between a uniformly sampled ordered pair of distinct
+qubits. This preserves CSS commutation and the stabilizer ranks, while
+distance and the component constraint are handled through the penalty
+and the feasible archive. 
+
+The reliability signals are
+
+\begin{equation}
+\begin{gathered}
+R_{\mathrm{dec}}(C)=
+\frac{\log_{10}[1+\hat P_4(C)/p^2]}
+{\log_{10}\{1+[1-(1-p)^{2n}]/p^2\}},
+\end{gathered}
+\label{eq:v9-31}
+\end{equation}
+The normalization maps \(\hat P_4=0\) to zero and \(\hat P_4=1-(1-p)^{2n}\) to one; the logarithm compresses the range between these reference values.
+
+
+\begin{equation}
+\begin{gathered}
+R_{\mathrm{dist}}(C)=1-\frac{d(C)-1}{n-1},
+\\
+R_{\mathrm{Perlin}}(C)=
+\frac{\log m_{\mathrm{log}}(C)/\log1000-d(C)+n-1}{n}.
+\end{gathered}
+\label{eq:v9-32}
+\end{equation}
+
+Here \(m_{\mathrm{log}}(C)\) is the total number of weight-\(d(C)\)
+nontrivial pure-type logical operators in the two sectors, counted by
+the evaluator's logical weight spectra. In the results tables, the label \((d,m)\) abbreviates \((d,m_{\mathrm{log}})\); it does not
+refer to the number of measured checks. The last signal is an affine
+rescaling of the distance--multiplicity energy used in the
+Perlin-inspired search \cite{perlin}. The distance-based signals use different normalizations: at fixed \(m_{\mathrm{log}}\), a unit increase in \(d\) changes \(R_{\mathrm{dist}}\) by \(-1/(n-1)\) and \(R_{\mathrm{Perlin}}\) by \(-1/n\).
+
+For each seed, all arms receive the same initial population of 24 random CSS codes at the prescribed ranks. The primary arms use the same rule to initialize their nine chains; Appendix~\ref{app:search-execution} gives the chain schedule, acceptance rule, and temperature adaptation.
+
+The primary arms share the initialization rule, chain weights, proposal operator, adaptation rule, constraint penalty, evaluator, and query allocation. Realized temperatures and trajectories can differ because
+they depend on the signal-specific energy changes. Sharing a seed pairs runs with a common starting population; signal-specific energies can produce different trajectories.
+
+The two additional single-objective arms minimize \(-d\) or \(\log m_{\mathrm{log}}/\log1000-d\) on all nine chains. They share the evaluator, initial population, proposal operator, and temperature adaptation, but select chain starts by their own energy and omit both the check-cost term and the feasibility penalty (feasibility is still enforced in the application archive), serving as workflow-level baselines.
+
+\subsection{Query accounting and candidate
+archives}\label{b.-query-accounting-and-candidate-archives}
+
+Each evaluator call counts as one query, including initialization, rejected proposals, and repeated codes; final menu refinement (Sec.~\ref{iii.-certified-evaluation-and-decision-rules}) is performed outside the search budget. Every evaluated feasible candidate---including rejected annealing proposals---is offered to the search-time application archive, which retains nondominated points in \((R_{\mathrm{dec}},\widetilde B)\) at tolerance \(10^{-12}\) using \(\hat P_4\). Pooling these archives across arms, deduplicating codes, and applying interval-dominance filtering produces the bound-certified Pareto menus used for selection.
+
+\subsection{Cells, seeds, and the frozen
+design}\label{c.-cells-seeds-and-the-frozen-design}
+
+The main experiment spans eight cells, \(n\in\{14,20,30,40\}\) and \(k\in\{2,4\}\), with balanced ranks \(r_X=r_Z=(n-k)/2\) and \(p=0.01\). Each of the five arms runs on the same 30 paired seeds,
+
+\begin{equation}
+\begin{gathered}
+\mathrm{seed}_i=1009+37i,\qquad i=0,\ldots,29,
+\end{gathered}
+\label{eq:v9-33}
+\end{equation}
+
+totaling \(8\times5\times30=1,200\) runs under the query budgets in Table~\ref{tab:budget}. Hyperparameters were fixed after a 108-run tuning phase (two tuning seeds, 1009 and 1046, also appear in the main runs; Appendix~\ref{app:search-execution}). All 1,200 completed runs are included; runs that find no feasible code score zero application hypervolume.
+
+\begin{table}[t]
+\caption{Per-run query budgets for the main experiment.}
+\label{tab:budget}
+\centering
+\begin{tabular}{lcr}
+\toprule
+\(n\) & \(k\) & Queries per run \\
+\midrule
+14 & 2, 4 & 5,000 \\
+20 & 2, 4 & 20,000 \\
+30 & 2, 4 & 20,000 \\
+40 & 2, 4 & 40,000 \\
+\bottomrule
+\end{tabular}
+
+\end{table}
+
+\subsection{A common application
+hypervolume}\label{d.-a-common-application-hypervolume}
+
+For a run at query count \(t\), let \(\mathcal A_t\) denote its feasible application archive. Its hypervolume~\cite{zitzler} is
+
+\begin{equation}
+\begin{gathered}
+\operatorname{HV}(\mathcal A_t)=
+\operatorname{area}\!\left[
+\bigcup_{C\in\mathcal A_t}
+[R_{\mathrm{dec}}(C),1.01]\times
+[\widetilde B(C),1.01]
+\right],
+\end{gathered}
+\label{eq:v9-34}
+\end{equation}
+
+with fixed reference point \((1.01,1.01)\) and zero value for an empty archive. All five arms are scored in the same decoder-based coordinates \((R_{\mathrm{dec}},\widetilde B)\), ensuring a common quality benchmark within each \((n,k)\) cell at fixed \(p\). Our primary outcome is final per-run HV, supplemented by checkpoint trajectories at 25\%, 50\%, 75\%, and 100\% of the query budget (Appendix~\ref{app:checkpoints}).
+
+\subsection{Paired inference and multiplicity
+correction}\label{e.-paired-inference-and-multiplicity-correction}
+
+For each cell and comparator \(a\), we form 30 paired differences
+
+\begin{equation}
+\begin{gathered}
+\Delta_i=\operatorname{HV}_{\mathrm{dec},i}
+-\operatorname{HV}_{a,i}.
+\end{gathered}
+\label{eq:v9-35}
+\end{equation}
+
+The unit of replication is the seeded search run. We report the mean difference, positive/negative pair counts (at tolerance \(10^{-12}\)), and two-sided Monte Carlo sign-flip \(p\) values using 100,000 random sign vectors \(\epsilon_{ri}\in\{-1,1\}\),
+
+\begin{equation}
+\begin{gathered}
+p_{\mathrm{raw}}=
+\frac{1+\#\{r:T_r\ge|\overline\Delta|-10^{-15}\}}
+{100001},
+\end{gathered}
+\label{eq:v9-36}
+\end{equation}
+
+where \(T_r=|30^{-1}\sum_i\epsilon_{ri}\Delta_i|\). Multiplicity across all 32 main comparisons is controlled by a joint Holm correction~\cite{holm}, which yields identical 0.05-level significance classifications to the original two-family plan (Appendix~\ref{app:search-execution}).
+
+\subsection{Secondary analyses}\label{f.-secondary-analyses-and-data-provenance}
+
+Five additional 180-run sensitivity campaigns vary the \(n=40\) query budget, penalty weight \(\lambda\), and physical error rate \(p\) (Appendix~\ref{app:sensitivity}). Candidate pooling for decision menus is analyzed independently of per-run search HV, with certified selection (Sec.~\ref{b.-selecting-codes-with-a-failure-requirement}) governed strictly by \(U(C)\le\tau\).
+
+
+
+\section{Results}\label{v.-results}
+
+We evaluate the framework along two complementary axes: first, the structure of the resulting reliability--check-weight menus and their bound-certified selections (Sec.~\ref{iii.-certified-evaluation-and-decision-rules}); second, the search efficiency of different reliability signals under the paired, equal-budget protocol (Sec.~\ref{iv.-search-and-evaluation-protocol}). Pooling candidates maps the best available design choices, whereas paired per-run hypervolume isolates how effectively each guidance signal explores the design space.
+
+\begin{table}[htbp]
+\caption{Candidate menus from the main experiment at \(p=0.01\). Counts refer to candidates retained by interval-dominance filtering (excluding the two \(n=40\) union menus).}
+\label{tab:r1}
+\centering
+\begin{tabular}{lrr}
+\toprule
+\((n,k)\) & Candidates & Range of \(B_*\) \\
+\midrule
+(14,2) & 13 & 38--56 \\
+(14,4) & 4 & 46--50 \\
+(20,2) & 36 & 56--100 \\
+(20,4) & 40 & 56--101 \\
+(30,2) & 61 & 84--190 \\
+(30,4) & 76 & 87--189 \\
+(40,2) & 117 & 116--293 \\
+(40,4) & 130 & 114--302 \\
+\bottomrule
+\end{tabular}
+
+\end{table}
+
+\subsection{Reliability--check-weight
+trade-offs}\label{a.-reliabilitycheck-weight-trade-offs}
+
+Across the eight main cells, interval-dominance filtering retains 477 candidates (the main pool used in Sec.~\ref{vi.-extension-to-noisy-syndrome-measurements}), scored by full enumeration for \(n\le20\) and by weight-6 truncation bounds for \(n=30,40\) (Table~\ref{tab:r1}). At fixed encoding resources, these menus expose substantial reliability--cost trade-offs [Fig.~\ref{fig:menus}(a,b)]. At \((n,k)=(40,2)\), increasing check weight from \(B_*=116\) to \(B_*=293\) lowers the block failure probability by nearly two orders of magnitude, from \([6.48614,6.48642]\times10^{-3}\) down to \([9.51738,9.54530]\times10^{-5}\). Symbols mark interval midpoints; the \(W=6\) error bars are narrower than the markers on this scale.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\linewidth]{fig3.pdf}
+\caption{Bound-certified Pareto menus and threshold selection at \(p=0.01\) per sector. (a) All 36 entries of the \((20,2)\) main menu (full enumeration). (b) All 117 entries of the \((40,2)\) main menu (\(W=6\) bounds); the dashed line marks \(\tau=10^{-3}\) and the outlined point marks the certified selection at \(B_*=139\). (c) Zoomed threshold region comparing the \((40,2)\) main menu (filled circles, selecting \(B_*=139\)) with the 80,000-query union menu (open squares, selecting \(B_*=135\)). Symbols mark interval midpoints and vertical bars span \([L,U]\).}
+\label{fig:menus}
+\end{figure*}
+
+The breadth of the trade-off depends strongly on the encoding parameters. While larger block lengths offer wide, densely populated frontiers, compact high-rate cells can be tightly constrained: at \((14,4)\), only four candidates survive, spanning \(B_*=46\text{--}50\) and failure probabilities \(1.2212\times10^{-2}\) to \(1.2645\times10^{-2}\). Minimum observed check weights scale smoothly with block length, from \(B_*=38\) at \((14,2)\) and \(B_*=56\) at \(n=20\) to \(B_*=114\) at \((40,4)\).
+
+\subsection{Bound-certified selection under a failure
+requirement}\label{b.-selecting-codes-with-a-failure-requirement}
+
+To demonstrate certified selection, we apply the conservative rule \(U(C)\le\tau\) to the \((40,2)\) menus across three increasingly stringent targets: \(\tau=10^{-3}\), \(5\times10^{-4}\), and \(10^{-4}\) (Table~\ref{tab:r2}).
+
+\begin{table*}[t]
+\caption{Certified upper-bound threshold selections for \((n,k)=(40,2)\) at \(p=0.01\). The main menu comes from the 40,000-query experiment; the union menu merges it with the 80,000-query campaign. All decisions use unrounded stored endpoints; displayed intervals are rounded for readability.}
+\label{tab:r2}
+\centering
+\begin{tabular}{llrl}
+\toprule
+Failure target \(\tau\) & Menu & Selected \(B_*\) & Stored interval \([L,U]\) \\
+\midrule
+\(10^{-3}\) & Main & 139 & \([9.621890,9.624680]\times10^{-4}\) \\
+\(10^{-3}\) & Union & 135 & \([9.590809,9.593600]\times10^{-4}\) \\
+\(5\times10^{-4}\) & Main & 172 & \([4.971169,4.973960]\times10^{-4}\) \\
+\(5\times10^{-4}\) & Union & 170 & \([4.944313,4.947104]\times10^{-4}\) \\
+\(10^{-4}\) & Main & 286 & \([9.948635,9.976552]\times10^{-5}\) \\
+\(10^{-4}\) & Union & 281 & \([9.860755,9.888672]\times10^{-5}\) \\
+\bottomrule
+\end{tabular}
+
+\end{table*}
+
+Figure~\ref{fig:menus}(c) zooms into the \(\tau=10^{-3}\) threshold region. In the main menu, the rule selects a code at \(B_*=139\) with \(U\simeq9.62468\times10^{-4}\). Crucially, every cheaper entry in the main menu has a lower bound above the threshold (the smallest being \(1.07067\times10^{-3}\)), certifying both target attainment and minimum cost within that menu. Expanding the pool via the 80,000-query union menu lowers the certified minimum check weight from 139 to 135 (and likewise from 172 to 170 at \(5\times10^{-4}\), and from 286 to 281 at \(10^{-4}\)). In all six cases, the bounds leave no unresolved cheaper candidates, certifying within-menu minimum cost.
+
+\subsection{Effect of the reliability
+signal}\label{c.-effect-of-the-reliability-signal}
+
+We next isolate the impact of the guidance signal in the 1,200-run paired search benchmark. Against pure distance guidance, decoder-aware search delivers significantly higher mean final application hypervolume (HV) in all eight cells [Fig.~\ref{fig:paired}(a), Holm-adjusted \(p<10^{-3}\)]. Mean paired gains span 0.00463 to 0.04793 across seven cells and reach 0.15607 at \((14,4)\), where decoder-aware guidance reaches feasibility in 30 of 30 runs versus 13 of 30 for distance. Because infeasible runs score zero, this gap reflects both superior frontier quality and more reliable access to feasible codes.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\linewidth]{fig4.pdf}
+\caption{Paired impact of the reliability signal in a common annealing kernel (\(p=0.01\) per sector, budgets in Table~\ref{tab:budget}). (a,b) Per-seed final application-HV differences (decoder-aware minus comparator) against distance and distance--multiplicity across 30 paired seeds per cell; diamonds mark cell means, scored in common \(W=4\) truncated coordinates (infeasible runs score zero), with joint 32-test Holm-adjusted \(p\) values on the right (ns denotes \(p_{\rm Holm}\ge0.05\)). (c) Share of retained candidates in each cell's main menu contributed by each arm, highlighting frontier complementarity even where aggregate HV is comparable.}
+\label{fig:paired}
+\end{figure*}
+
+
+\begin{table*}[t]
+\caption{Paired final-HV differences (decoder-aware minus \((d,m)\)) in the main experiment (30 seed pairs per row). Adjusted \(p\) values use the joint 32-test Holm correction (Sec.~\ref{iv.-search-and-evaluation-protocol}); the floor \(0.000320\) corresponds to \(32/100001\) at 100,000 sign-flip samples.}
+\label{tab:r3}
+\centering
+\begin{tabular}{lrrr}
+\toprule
+\((n,k)\) & Mean \(\Delta\mathrm{HV}\) & Positive/negative pairs & Adjusted \(p\) \\
+\midrule
+(14,2) & \(+0.005929\) & 29/1 & 0.000320 \\
+(14,4) & \(+0.005807\) & 29/1 & 0.000320 \\
+(20,2) & \(+0.001465\) & 19/11 & 0.538635 \\
+(20,4) & \(+0.002931\) & 24/6 & 0.003560 \\
+(30,2) & \(+0.012042\) & 30/0 & 0.000320 \\
+(30,4) & \(+0.004648\) & 30/0 & 0.000320 \\
+(40,2) & \(+0.000518\) & 18/12 & 0.538635 \\
+(40,4) & \(-0.001114\) & 11/19 & 0.169828 \\
+\bottomrule
+\end{tabular}
+
+\end{table*}
+
+Against the stronger distance--multiplicity surrogate \((d,m)\), the outcome is more nuanced [Fig.~\ref{fig:paired}(b), Table~\ref{tab:r3}]. Decoder-aware guidance achieves statistically significant gains in five of eight cells (all \(p_{\mathrm{Holm}}\le0.0036\)), whereas three cells---including \((40,2)\) and \((40,4)\)---show no significant difference. At \((40,4)\), the mean HV of decoder-aware search is 0.8008 versus 0.8019 for \((d,m)\) (\(\Delta\mathrm{HV}=-0.001114\), \(p_{\mathrm{Holm}}=0.170\)), indicating that the advantage is not uniform across all \((n,k)\) regimes.
+
+Even where aggregate HV is comparable, the two signals explore complementary regions of the frontier [Fig.~\ref{fig:paired}(c)]. Decoder-aware search supplies 61\%--87\% of retained main-menu candidates across seven of eight cells (including 26/36 at \((20,2)\) and 71/117 at \((40,2)\), where aggregate HV differences are nonsignificant); at \((40,4)\), decoder-aware and \((d,m)\) contribute 51 and 69 candidates, respectively, with ten from other arms. By contrast, both local single-objective baselines trail decoder-aware search across all 16 comparisons (Holm-adjusted \(p<10^{-3}\), mean deficits 0.00606 to 0.08781), underscoring the value of explicit multiobjective pressure.
+
+\subsection{Search-budget dependence and the union
+menus}\label{d.-search-budget-dependence-and-the-union-menus}
+
+Signal rankings can shift as the search progresses. At \((40,2)\), \((d,m)\) leads in mean HV at the 25\%, 50\%, and 75\% checkpoints before decoder-aware search overtakes it at 40,000 queries. Doubling the budget to 80,000 queries amplifies this separation at \((40,2)\) (positive mean difference detected by the raw sign-flip test), whereas \((40,4)\) remains slightly negative and nonsignificant (Appendix~\ref{app:budget-results}).
+
+Longer searches also sharpen the pooled menus: merging and re-filtering the 40,000- and 80,000-query archives yields union menus of 111 and 137 candidates for \((40,2)\) and \((40,4)\) (versus 117 and 130 in the main menus), because stronger new codes dominate multiple earlier entries. Replacing the two \(n=40\) main menus with these union menus brings the eight-cell total from 477 to 478; union menus are used only where explicitly noted, while Sec.~\ref{vi.-extension-to-noisy-syndrome-measurements} operates on the original 477-code main pool.
+
+\subsection{Penalty and physical-error
+sensitivity}\label{e.-penalty-and-physical-error-sensitivity}
+
+Sensitivity campaigns at \((20,2)\) and \((30,2)\) (30 paired seeds per cell, unadjusted raw \(p\) values; Appendix~\ref{app:parameter-results}) confirm that the main trends are robust to moderate parameter shifts. Varying the constraint penalty \(\lambda\in\{0.3,1,3\}\) leaves final HV identical on every paired seed for both the decoder-aware and \((d,m)\) arms in these cells. Across the five sensitivity campaigns, decoder-aware search outperforms distance in all ten cell--variant comparisons (raw \(p<10^{-3}\)). Relative to \((d,m)\), it achieves positive mean gains in both cells at \(p=0.001\) and at \((30,2)\) for \(p=0.03\), while \((20,2)\) at \(p=0.03\) shows a slight, nonsignificant negative difference.
+
+Having established how decoder-aware menus behave under perfect syndrome extraction, we now relax that idealization and test how measurement noise reshapes code selection.
+
+\section{Noisy syndrome measurements and code--redundancy
+co-design}\label{vi.-extension-to-noisy-syndrome-measurements}
+
+A heavier basis may improve code-capacity reliability while leaving less room for redundant checks. We use the data-syndrome setting of Ashikhmin et al.~\cite{ashikhmin} and the degenerate decoding perspective of Cumitini et al.~\cite{cumitini2024}. We consider a single round of measurements and exclude repeated extraction rounds~\cite{dennis2002}. For each of the 477 main-menu codes, we evaluate a prescribed set of redundant checks at each tested redundancy level. We then compare the resulting code--redundancy pairs at a common measured-weight budget.
+
+\subsection{Model, measured checks, and evaluation
+bounds}\label{a.-model-measured-checks-and-evaluation-bounds}
+
+For each error sector \(\alpha\in\{X,Z\}\), the decoder observes
+\begin{equation}
+\begin{gathered}
+s'=Me+f\pmod 2,
+\end{gathered}
+\label{eq:v9-37}
+\end{equation}
+where \(M\) contains checks of the opposite Pauli type, data errors \(e\) are independent Bernoulli(\(p\)) with \(p=0.01\), measurement errors \(f\) are independent Bernoulli(\(q\)) with \(q\in\{0.01,0.005\}\), and sectors are independent. The decoder infers the data-error class modulo the corresponding stabilizer space; recovery fails whenever the residual data error is not a stabilizer, so residual syndrome errors count as failures.
+
+For each check space of rank \(r=(n-k)/2\), the measured rows comprise a minimum-weight basis plus the \(t\) lightest unused nonzero elements (breaking weight ties by integer row label; Appendix~\ref{app:noise-checks}). Using the same \(t\) in both sectors over the grid
+\begin{equation}
+\begin{gathered}
+\mathcal T=\{0,1,2,4,8,r\},\\
+ B_{\mathrm{meas}}(C,t)=\sum_{a\in M_X(C,t)}\mathrm{wt}(a)
+           \\ +\sum_{a\in M_Z(C,t)}\mathrm{wt}(a),
+\end{gathered}
+\label{eq:v9-38}
+\end{equation}
+gives \(B_{\mathrm{meas}}(C,0)=B_*(C)\) and maximum tested redundancy \(t_{\max}=\max(8,r)\) (8 at \(n=14\) and \(r\) for \(n\ge20\)). Here \(B_{\mathrm{meas}}\) serves as a measured-weight resource proxy, with per-check measurement error \(q\) held independent of row weight.
+
+Enumerating all fault patterns with total weight \(|e|+|f|\le W=6\) yields the omitted tail probability per sector (\(m_X=m_Z=r+t\)),
+\begin{equation}
+\begin{gathered}
+T_{\alpha,W}:=T_W(n,m_\alpha;p,q)\\ =1-\!\sum_{\substack{0\le a\le n,\;0\le b\le m_\alpha\\a+b\le W}}
+ {n\choose a}p^a(1-p)^{n-a}
+\\ {}\times {m_\alpha\choose b}q^b(1-q)^{m_\alpha-b},\\ W=6.
+\end{gathered}
+\label{eq:v9-39}
+\end{equation}
+By the same class-mass argument as in Sec.~\ref{iii.-certified-evaluation-and-decision-rules}, each sector obeys \(L_{\alpha,W}^{\mathrm{ds}}\le P_\alpha^{\mathrm{ds}}\le U_{\alpha,W}^{\mathrm{ds}}=\min(1,L_{\alpha,W}^{\mathrm{ds}}+T_{\alpha,W})\), and sector independence gives the block bounds
+\begin{equation}
+\begin{gathered}
+L_{\rm ds}=1-(1-L_{X,W}^{\mathrm{ds}})(1-L_{Z,W}^{\mathrm{ds}}),\\
+ U_{\rm ds}=1-(1-U_{X,W}^{\mathrm{ds}})(1-U_{Z,W}^{\mathrm{ds}}).
+\end{gathered}
+\label{eq:v9-40}
+\end{equation}
+We write \(\widehat P_{\rm ds}=L_{\rm ds}\) for the stored lower endpoint. Across the 477 codes, both \(q\) settings, and the redundancy grid, this comprises 5,644 noisy-syndrome evaluations; separate \(q=0\) consistency checks recover the code-capacity lower endpoints to numerical precision (Appendix~\ref{app:noise-checks}).
+
+\subsection{Front collapse under measurement noise and the effect of
+redundancy}\label{b.-code-ordering-and-the-effect-of-redundancy}
+
+Measurement noise sharply elevates baseline failure rates: at \(q=p=0.01\), cell medians of basis-only \(\widehat P_{\rm ds}\) range from 0.1068 to 0.1744. Adding redundant checks substantially recovers reliability, reducing \(\widehat P_{\rm ds}\) at \(t_{\max}\) to a median fraction of 0.145--0.361 of each code's basis-only value.
+
+At \(q=p=0.01\), the Spearman correlation between basis-only \(\widehat P_{\rm ds}\) and the code-capacity lower endpoint ranges from 0.906 to 1.000. Yet only 23.8\%--60.0\% of the retained records remain nondominated in the point-value noisy comparison across the six cells with \(n\ge20\) [Fig.~\ref{fig:noisebudget}(a)]. We refer to this loss of 40\%--76\% of the records as \emph{noisy-syndrome front collapse}. Using point values on both sides of the comparison yields the same rounded range (Appendix~\ref{app:noise-ordering}). The high global rank correlations therefore give little assurance that a particular cost-constrained choice will survive measurement noise.
+
+\subsection{Code--redundancy co-design under a measured-weight
+budget}\label{c.-allocating-a-measured-weight-budget}
+
+To quantify this effect, we compare two decision rules at every distinct measured-weight cost \(b\) present in a cell's evaluated menu. The \emph{code-first} rule selects the code minimizing the code-capacity lower endpoint among \(B_*\le b\), and then chooses the redundancy level \(t\) that minimizes \(\widehat P_{\rm ds}\) within budget \(b\). The \emph{joint (co-design)} rule minimizes \(\widehat P_{\rm ds}\) directly over all evaluated \((C,t)\) with \(B_{\mathrm{meas}}(C,t)\le b\). We break code-capacity ties by code index. For tied noisy lower endpoints we use, in order, smaller measured weight, smaller code index, and smaller \(t\). We count each distinct cost once within its cell. Adjacent budgets can yield the same decision, so the counts describe coverage across budgets and do not represent independent trials.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\linewidth]{fig5.pdf}
+\caption{Noisy-syndrome front collapse and code--redundancy co-design across the 477-code main pool (\(p=0.01\), strict single-round model, redundancy grid \(\{0,1,2,4,8,r\}\)). (a) Basis-only (\(t=0\), \(q=0.01\)) frontier survival (bars) versus Spearman rank correlation \(\rho\) with code-capacity failure (diamonds): high global correlation (\(\rho=0.91\text{--}1.00\)) masks 40\%--76\% frontier collapse for \(n\ge20\). (b) Median endpoint failure ratios \(\widehat R=L_{\rm ds}(a_b)/L_{\rm ds}(j_b)\) at \(q=0.01\) and \(0.005\); right-hand fractions count budgets with strict interval separation \(U_{\rm ds}(j_b)<L_{\rm ds}(a_b)\). (c,d) Code-first versus joint co-design failure bounds at \(q=0.01\) for \((40,2)\) and the narrow-menu \((14,4)\) boundary case.}
+\label{fig:noisebudget}
+\end{figure*}
+
+For the selected designs \(a_b\) (code-first) and \(j_b\) (joint), define the endpoint failure ratio
+\begin{equation}
+\begin{gathered}
+\widehat R(b)=\frac{L_{\rm ds}(a_b)}{L_{\rm ds}(j_b)}.
+\end{gathered}
+\label{eq:v9-41}
+\end{equation}
+While \(\widehat R(b)\ge1\) holds by construction because the joint rule optimizes over a superset, the empirical question is how large and pervasive the advantage is across budgets. Table~\ref{tab:m2} reports medians across distinct observed costs.
+
+\begin{table*}[t]
+\caption{Code--redundancy co-design versus code-first selection across distinct measured-weight budgets. Ratio columns report medians of \(\widehat R=L_{\rm ds}(a_b)/L_{\rm ds}(j_b)\); the final column counts budgets at \(q=0.01\) satisfying strict interval separation \(U_{\rm ds}(j_b)<L_{\rm ds}(a_b)\).}
+\label{tab:m2}
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+\((n,k)\) & Budgets & Median \(\widehat R\) (\(q=0.01\)) & Median \(\widehat R\) (\(q=0.005\)) & Separated (\(q=0.01\)) \\
+\midrule
+(14,2) & 48 & 2.0082 & 1.7371 & 44/48 \\
+(14,4) & 19 & 1.0248 & 1.0063 & 10/19 \\
+(20,2) & 107 & 1.6092 & 1.6132 & 103/107 \\
+(20,4) & 110 & 1.3885 & 1.2682 & 103/110 \\
+(30,2) & 182 & 1.5801 & 1.6363 & 175/182 \\
+(30,4) & 216 & 1.5895 & 1.6261 & 214/216 \\
+(40,2) & 312 & 1.6442 & 1.7047 & 306/312 \\
+(40,4) & 342 & 1.6217 & 1.7062 & 333/342 \\
+\bottomrule
+\end{tabular}
+
+\end{table*}
+
+Figure~\ref{fig:noisebudget} summarizes all eight cells in panel (b) and contrasts the strong-gain \((40,2)\) regime [panel (c)] with the narrow-menu \((14,4)\) regime [panel (d)]. Notably, code-first selection can exhibit nonmonotonic failure curves as \(b\) grows, because switching to a heavier code-capacity winner leaves too little remaining budget for redundant checks. Across all cells with \(n\ge20\) at \(q=p\), joint co-design achieves median endpoint ratios of 1.3885--1.6442 (rising to 2.0082 at \((14,2)\), with a single-budget peak of 49.34 in \((40,4)\)). By contrast, the four-code \((14,4)\) menu yields a median of just 1.0248 at \(q=p\) (1.0063 at \(q=p/2\)), with zero endpoint gain at nine of 19 budgets.
+
+\subsection{Interval certification of co-design
+gains}\label{d.-what-the-intervals-establish}
+
+To verify that these endpoint ratios reflect true ordering rather than truncation artifacts, positive bounds enclose the true failure ratio via
+\begin{equation}
+\begin{gathered}
+\frac{L_{\rm ds}(a_b)}{U_{\rm ds}(j_b)}
+ \le \frac{P_{\rm ds}(a_b)}{P_{\rm ds}(j_b)}
+ \le \frac{U_{\rm ds}(a_b)}{L_{\rm ds}(j_b)}.
+\end{gathered}
+\label{eq:v9-42}
+\end{equation}
+At both measurement error rates, every strictly smaller joint lower endpoint also satisfies \(U_{\rm ds}(j_b)<L_{\rm ds}(a_b)\). This gives 1,288 of 1,336 budgets at \(q=0.01\) (Table~\ref{tab:m2}) and 1,277 at \(q=0.005\). For the two budgets at each error rate where the minimum lower endpoint is tied, using the largest upper endpoint among tied configurations leaves these counts unchanged. The maximum relative interval width \((U_{\rm ds}-L_{\rm ds})/L_{\rm ds}\) is 3.32\% at \(q=0.01\) and 1.19\% at \(q=0.005\).
+
+\paragraph*{Allowing the baseline to reserve weight for redundancy.}
+In a post hoc sensitivity analysis, we build a shortlist separately for each budget \(b\). For each affordable \(t\), we retain the code with the smallest code-capacity lower endpoint among those satisfying \(B_{\mathrm{meas}}(C,t)\le b\). We then optimize the noisy lower endpoint over \emph{all} affordable redundancy levels for each shortlisted code. The \(t=0\) choice includes the original code-first candidate. Thus the shortlist can improve on the code-first rule and still uses ideal measurements to screen codes.
+
+Let \(s_b\) be the resulting choice, with the same tie rules as above. At \(q=0.01\), the median ratio \(L_{\rm ds}(s_b)/L_{\rm ds}(j_b)\) is 1.0166 for \((20,4)\) and 1.2995 for \((40,2)\), compared with 1.3885 and 1.6442 for the original rule. Reserving weight in advance closes most of the gap in the first family but leaves a substantial gap in the second. Table~\ref{tab:shortlist} pools the observed budgets across cells. At \(q=0.01\), joint selection gives strictly lower failure at 1,003 budgets. At 730 of these, \(U_{\rm ds}(j_b)\le 0.9 L_{\rm ds}(s_b)\), certifying a reduction of at least 10\%.
+
+\begin{table}[t]
+\caption{Joint selection versus the shortlist. Each of the 1,336 cell-specific budgets receives equal weight. The median uses lower endpoints. Both counts use the largest joint upper endpoint in case of a tie.}
+\label{tab:shortlist}
+\centering
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Measurement error \(q\) & 0.01 & 0.005 \\
+\midrule
+Median shortlist/joint ratio & 1.181 & 1.165 \\
+Strictly lower failure & 1,003 & 995 \\
+At least 10\% lower failure & 730 & 721 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph*{Uniqueness of the joint optimum.}
+A comparison with one baseline leaves open whether another feasible pair could do better. Let \(\mathcal S_b\) contain all evaluated pairs satisfying the budget in the given cell. For \(|\mathcal S_b|>1\), a sufficient condition for \(j_b\) to be the unique minimizer of true failure in \(\mathcal S_b\) is
+\begin{equation}
+U_{\rm ds}(j_b) <
+\min_{i\in\mathcal S_b\setminus\{j_b\}}L_{\rm ds}(i).
+\label{eq:unique-noisy}
+\end{equation}
+Indeed, the true failure of \(j_b\) is at most the left-hand side, and every alternative has failure at least as large as the right-hand side.
+
+At each \(q\), eight of the 1,336 budgets admit only one configuration. Of the remaining 1,328, 1,326 satisfy Eq.~\eqref{eq:unique-noisy}. The two unresolved cases are budgets 39 and 40 in the \((14,2)\) cell. The tied lower endpoints there leave the true ordering undetermined. These certificates apply to the tested codes, redundancy levels and measured rows under the truncation bounds of Sec.~\ref{a.-model-measured-checks-and-evaluation-bounds}.
+
+\section{Discussion}\label{vii.-discussion}
+
+\subsection{Design principles and certified selection}\label{a.-decoder-aware-design-as-a-resource-constrained-choice}
+
+Separating sector-wise DML failure \(P_D\) from the \emph{gauge-free check cost} \(B_*\) reframes fixed-resource CSS code design as constructing reusable \emph{bound-certified Pareto menus}. Rather than committing to a single preference weight in advance, a menu lets a hardware designer respond to shifting reliability targets or check-weight budgets without redefining the problem or re-running the search. Two intrinsic safeguards eliminate spurious optimization: matroid basis minimization quotients out basis gauge freedom, and \emph{logical-bearing feasibility} (\(k_c\ge1\)) excludes stabilizer-state factors while still permitting logical-bearing direct sums.
+
+Evaluating reliability over all syndromes under DML decoding distinguishes this formulation from both purely structural proxies (such as distance or minimum-weight logical multiplicity) and partial error metrics such as logical-error probability conditioned on a trivial syndrome or undetectable logical-error weight [e.g., Eqs.~(1)--(3) of Ref.~\cite{su}, whose broader framework also accommodates decoder-based evaluations]. Our methodological contribution is to connect this decoder-defined objective with deterministic two-sided truncation bounds and conservative selection rules, while keeping candidate generation decoupled in an existing annealing kernel. Under valid bounds, an upper endpoint below \(\tau\) certifies feasibility, and lower bounds above \(\tau\) on every cheaper menu entry certify within-menu minimum cost---as realized in all six \((40,2)\) examples of Sec.~\ref{b.-selecting-codes-with-a-failure-requirement}. Interval refinement and pool expansion play complementary roles: raising \(W\) resolves uncertain comparisons among known codes, whereas expanding the search pool (as in the union menu) uncovers strictly stronger designs.
+
+\subsection{When decoder-aware guidance pays off}\label{c.-evidence-for-the-reliability-signal-and-its-limits}
+
+The controlled common-kernel benchmark shows that decoder-aware guidance is broadly effective, but its advantage depends on both the comparator and the \((n,k)\) regime. Relative to pure distance, the benefit is uniform across all eight cells (and all ten sensitivity variants), combining sharper frontiers with dramatically higher feasibility rates in tight regimes such as \((14,4)\) (30/30 versus 13/30 feasible runs). Relative to distance--multiplicity \((d,m)\), decoder-aware search wins significantly in five of eight cells, with no significant difference detected at \((20,2)\), \((40,2)\), and \((40,4)\) (including a slight, nonsignificant negative mean at \((40,4)\) that persists under doubled query budgets).
+
+Two practical lessons follow. First, low-cost structural surrogates such as \((d,m)\) remain surprisingly competitive in larger, higher-rate cells under finite query budgets, partly because signal normalization shapes annealing temperatures and trajectories. Second, even when aggregate hypervolumes are close, the two signals explore complementary regions of the Pareto frontier: in both \(n=40\) main menus, decoder-aware and \((d,m)\) searches each contribute roughly 40\%--60\% of the retained candidates. Combining multiple guidance signals when assembling a final certified menu is therefore a natural strategy in practice.
+
+\subsection{Co-design implications, scope, and future directions}\label{d.-noise-dependent-design-variables-and-the-next-evaluation-requirements}
+
+Global rank correlation and the stability of a cost-constrained choice answer different questions. For example, at \((40,2)\) the basis-only correlation is 0.971, yet only 39 of 117 main-menu entries remain nondominated under noisy measurements. Even after reserving room for redundancy, the shortlist loses to joint selection with strict interval separation at 238 of 312 budgets in this cell at \(q=0.01\). At \((14,4)\), by contrast, the shortlist and the joint rule have a median endpoint ratio of 1.000. These examples illustrate how the value of evaluating more codes varies across families.
+
+Applying these rankings directly to hardware requires keeping four explicit scope boundaries in mind:
+\begin{itemize}
+\item \emph{Noise and decoding:} independent bit/phase data and measurement errors, perfect extraction or strict single-round noisy extraction (residual syndrome errors count as failures, without additional ideal recovery), and sector-wise DML; no repeated rounds, correlated faults, or circuit-level fault propagation. Single-shot fault-tolerance guarantees require further structural and noise-control properties~\cite{bombin2015}.
+\item \emph{Cost model:} \(B_*\) and \(B_{\mathrm{meas}}\) count data-qubit participations but omit maximum check degree, routing, ancillas, and scheduling; flag-based circuits illustrate how extraction layout alters ancilla overhead and fault propagation~\cite{chao2018}.
+\item \emph{Pool and decoder:} noisy-syndrome co-design is evaluated on the fixed 477-code perfect-syndrome pool and discrete redundancy grid, rather than via end-to-end noisy search. Transfer of these rankings to practical decoders---such as belief propagation with ordered-statistics post-processing~\cite{roffe2020}---requires separate evaluation.
+\item \emph{Numerical and statistical scope:} truncation bounds certify omitted probability mass (not statistical confidence intervals) without a separately verified floating-point roundoff enclosure; search inferences concern seeded runs under the stated sign-flip test, joint 32-test Holm correction, and two-seed tuning overlap (Appendix~\ref{app:search-execution}), rather than a uniform sample of all CSS codes.
+\end{itemize}
+
+Computational scaling is the main algorithmic frontier. While optimal degenerate decoding is hard in general~\cite{iyer2015}, low-weight truncation reduces error-pattern enumeration to \(\sum_{w=0}^{W}\binom nw\); however, our exact minimum-basis routine remains exponential in stabilizer rank, limiting the present study to \(n\le40\). Measuring end-to-end wall-clock costs alongside query counts, accelerating minimum-weight basis computation, and extending certified co-design to circuit-level noise and practical qLDPC decoders are the key next steps.
+
+\section{Conclusion}\label{viii.-conclusion}
+
+We have established a decoder-aware multiobjective framework for fixed-resource CSS code design that separates sector-wise DML failure from the gauge-free check cost \(B_*\) under distance and logical-bearing feasibility. Deterministic two-sided truncation bounds convert finite evaluated pools into \emph{bound-certified Pareto menus}, enabling rigorous threshold attainment and within-menu minimum-cost decisions without full-space enumeration. In the common-kernel comparison at equal query budgets, decoder-aware guidance outperforms distance in all eight tested \((n,k)\) families and improves over distance--multiplicity in five of eight, while revealing complementary frontier exploration at the largest tested scales.
+
+High rank correlation under noisy measurements can conceal changes in the frontier that matter for code selection. At \(p=q=0.01\), joint selection of a code and its redundancy level reduces failure by at least 10\% relative to the redundancy-aware shortlist at 730 of 1,336 budgets. The same intervals also identify a unique best configuration at 1,326 of the 1,328 budgets with a choice among alternatives. Both conclusions concern the evaluated pool under the strict single-round model. A natural next test is to evaluate codes excluded by the initial perfect-syndrome screening and determine how often they displace these winners.
+
+
+\appendix
+\section{Basis-invariant coordinate
+components}\label{appendix-a.-basis-invariant-coordinate-components}
+
+This appendix proves the decomposition statement used in Sec.~\ref{c.-distance-and-component-constraints}. All
+spaces are binary coordinate spaces on the fixed physical-qubit set
+\(E=\{1,\ldots,n\}\). For \(B\subseteq E\), let \(\pi_B\) retain the
+coordinates in \(B\) and set the others to zero; \(\mathbb F_2^B\)
+denotes its image. For partitions \(\mathcal P\) and \(\mathcal Q\),
+write \(\mathcal P\preceq\mathcal Q\) when every block of \(\mathcal P\)
+is contained in a block of \(\mathcal Q\). Their join
+\(\mathcal P\vee\mathcal Q\) is the finest common coarsening: its blocks
+are the equivalence classes generated by membership in a common block of
+either partition.
+
+\subsection{A single stabilizer
+subspace}\label{a.-a-single-stabilizer-subspace}
+
+Let \(S\subseteq\mathbb F_2^n\) have dimension \(r\), and let \(R\) be a
+reduced row-echelon basis matrix, with row vectors \(v_1,\ldots,v_r\)
+and pivot coordinates \(p_1,\ldots,p_r\). Form an undirected graph
+\(G(S)\) with all \(n\) coordinates as vertices. For each nonpivot
+coordinate \(j\) with \(R_{ij}=1\), add the edge \(\{p_i,j\}\). Isolated
+vertices are retained. Denote its connected-component partition by
+\(\mathcal P_S\).
+
+\textbf{Lemma A1 (coordinate decomposition).} For any partition
+\(\mathcal Q\) of \(E\),
+
+\begin{equation}
+\begin{gathered}
+S=\bigoplus_{B\in\mathcal Q}(S\cap\mathbb F_2^B)
+\quad\Longleftrightarrow\quad
+\mathcal P_S\preceq\mathcal Q.
+\end{gathered}
+\label{eq:v9-43}
+\end{equation}
+
+Consequently, \(\mathcal P_S\) is the unique finest coordinate
+decomposition of \(S\).
+
+\emph{Proof.} A coordinate decomposition over \(\mathcal Q\) is
+equivalent to \(\pi_B(S)\subseteq S\) for every block \(B\):
+decomposition makes each projection a summand, and conversely the
+projections sum to each vector with disjoint supports.
+
+Suppose first that \(S\) decomposes over \(\mathcal Q\), and fix a row
+\(v_i\). Let \(B_i\) be the block containing its pivot \(p_i\). Then
+\(\pi_{B_i}v_i\in S\). The pivot coordinates of \(v_i\) are \(1\) at
+\(p_i\) and \(0\) at every other pivot, and this remains true after
+projection onto \(B_i\). For any \(v\in S\), its pivot coordinates uniquely determine its expansion in the basis rows:
+
+\begin{equation}
+\begin{gathered}
+v=\sum_{h=1}^{r}v_{p_h}v_h.
+\end{gathered}
+\label{eq:v9-44}
+\end{equation}
+
+Thus \(\pi_{B_i}v_i=v_i\), so the entire support of \(v_i\) lies in
+\(B_i\). Every edge of \(G(S)\) therefore lies inside a block of
+\(\mathcal Q\), which implies \(\mathcal P_S\preceq\mathcal Q\).
+
+Conversely, each row \(v_i\) is supported inside the graph component
+containing \(p_i\): its nonpivot support is joined directly to that
+pivot. If \(\mathcal P_S\preceq\mathcal Q\), each basis row lies within
+a block of \(\mathcal Q\). Grouping the basis rows by those blocks gives
+subspaces with disjoint coordinate supports whose direct sum is \(S\).
+These subspaces equal \(S\cap\mathbb F_2^B\), proving the decomposition.
+The two implications also show that the decomposition is unique and that \(\mathcal P_S\) is the finest such partition. \(\square\)
+
+The partition agrees with the connected-component partition of the
+column matroid represented by \(R\). To see this directly, a nonzero
+nonpivot column \(j\) has fundamental circuit
+
+\begin{equation}
+\begin{gathered}
+\{j\}\cup\{p_i:R_{ij}=1\}.
+\end{gathered}
+\label{eq:v9-45}
+\end{equation}
+
+The pivot columns are independent unit vectors, so this dependency is
+minimal. Every graph edge consequently connects two elements of a
+circuit. Conversely, after rows and columns are grouped by graph
+component, \(R\) is block diagonal apart from zero columns. A circuit
+cannot cross two such blocks, since a dependency crossing independent
+row blocks splits into smaller dependencies. Thus circuit connectivity
+and graph connectivity coincide. A zero column is a loop and remains a
+singleton; a pivot with no incident edge is a coloop and also remains a
+singleton. When \(r=0\), all columns are loops and the graph has \(n\)
+singleton components. This is the fundamental-circuit description of matroid components \cite{oxley}.
+
+\subsection{The two CSS stabilizer
+subspaces}\label{b.-the-two-css-stabilizer-subspaces}
+
+\textbf{Proposition A2 (CSS components).} Let \(C=(S_X,S_Z)\) satisfy
+the CSS commutation condition \(S_X\perp S_Z\). Its unique finest
+coordinate-decomposing partition is
+
+\begin{equation}
+\begin{gathered}
+\mathcal P_C=\mathcal P_{S_X}\vee\mathcal P_{S_Z}.
+\end{gathered}
+\label{eq:v9-46}
+\end{equation}
+
+Equivalently, it is the connected-component partition of the union of
+the two graphs constructed above. It depends only on \(S_X\) and
+\(S_Z\), not on the generator matrices chosen to represent them.
+
+\emph{Proof.} By Lemma A1, a partition \(\mathcal Q\) decomposes both
+subspaces if and only if
+
+\begin{equation}
+\begin{gathered}
+\mathcal P_{S_X}\preceq\mathcal Q,
+\qquad
+\mathcal P_{S_Z}\preceq\mathcal Q.
+\end{gathered}
+\label{eq:v9-47}
+\end{equation}
+
+These conditions are equivalent to \(\mathcal P_C\preceq\mathcal Q\) by
+the definition of the join. The join itself therefore decomposes both
+spaces and is finer than every common decomposing partition.
+Connectivity in the union graph takes exactly the transitive closure
+that defines this join. Finally, each single-space partition is
+characterized by its coordinate-decomposition property, which depends
+only on the subspace. Invertible changes of generators preserve both
+subspaces and hence preserve their join. \(\square\)
+
+For each block \(c\in\mathcal P_C\), set
+
+\begin{equation}
+\begin{gathered}
+n_c=|c|,\\
+r_{\alpha,c}=\dim(S_\alpha\cap\mathbb F_2^c),
+\\ \alpha\in\{X,Z\}.
+\end{gathered}
+\label{eq:v9-48}
+\end{equation}
+
+The restricted spaces remain orthogonal. Inside \(\mathbb F_2^c\), this
+implies \(r_{X,c}+r_{Z,c}\le n_c\), and their CSS factor encodes
+
+\begin{equation}
+\begin{gathered}
+k_c=n_c-r_{X,c}-r_{Z,c}\ge0.
+\end{gathered}
+\label{eq:v9-49}
+\end{equation}
+
+Because both subspaces decompose as direct sums,
+
+\begin{equation}
+\begin{gathered}
+\sum_c r_{\alpha,c}=r_\alpha,\\
+\sum_c k_c=n-r_X-r_Z=k.
+\end{gathered}
+\label{eq:v9-50}
+\end{equation}
+
+A block with \(k_c=0\) is a stabilizer-state factor. Requiring
+\(k_c\ge1\) for every block excludes these factors while allowing direct
+sums of components that each encode logical information. The
+decomposition is over the fixed physical coordinates; it is not a search
+over additional Clifford transformations or over different
+code-equivalence notions.
+
+\subsection{Implementation
+correspondence}\label{c.-implementation-correspondence}
+
+The component routine first reduces both generator matrices to
+reduced row-echelon bases, then joins every nonpivot support coordinate of a row
+to its pivot. Connected groups give \(\mathcal P_C\). Each basis row
+lies in exactly one resulting group, so counting the \(X\)- and
+\(Z\)-basis rows in a group gives \(r_{X,c}\) and \(r_{Z,c}\) without a
+further rank computation. Zero columns remain in the vertex set even if
+no row meets them.
+
+Once the reduced bases are available, there are at most
+\(r_X(n-r_X)+r_Z(n-r_Z)\) candidate pivot--nonpivot edges. The cost of
+obtaining the reduced bases is separate from this graph construction.
+
+
+
+
+The coordinate decomposition depends on the stabilizer subspaces, whereas Tanner-graph connectivity can change under generator row operations.
+
+\section{Search execution, validation, and analysis details}\label{app:search-execution}
+
+This appendix gives chain-level search and checkpoint details for Sec.~\ref{iv.-search-and-evaluation-protocol}, the analysis settings, and the independent validation of Sec.~\ref{app:validation-details}.
+
+All main-experiment runs used qecpareto v0.3.3.
+
+\subsection{Chain initialization and adaptation}\label{app:chains}
+
+For a given seed, all arms receive the same initial population of 24
+random CSS codes at the prescribed ranks. The primary arms start their
+nine chains from the same evenly spaced indices in this population.
+Chains are advanced in round-robin order. A proposal with energy change
+\(\Delta E\le0\) is accepted; otherwise acceptance follows the
+Metropolis rule. Each chain starts at temperature \(0.03\), and its
+temperature is adapted every 40 proposals using its observed positive
+energy changes, with a target uphill acceptance decreasing geometrically
+from \(0.25\) to \(0.01\) over the query budget.
+
+\subsection{Checkpoint extraction}\label{app:checkpoints}
+
+The primary outcome is final per-run HV. We also report feasibility and
+mean HV at 25\%, 50\%, 75\%, and 100\% of the query budget. Checkpoints
+are recorded every 100 queries and at termination; for a requested
+budget fraction, we use the largest recorded HV at or before the
+target query count, with zero if no checkpoint is available. Curves
+average over all 30 seeds, retaining zero-valued failures.
+
+\subsection{Evaluation and analysis details}\label{app:analysis-details}
+
+Each evaluator call---including initialization (24 codes per run), rejected proposals, repeated codes, and cache hits---consumes one query. For an uncached code, the evaluator computes the logical weight spectra, distance and multiplicity, minimum-basis cost, \(W=4\) truncated failure, and coordinate components. Equal query counts control evaluator calls rather than wall-clock time.
+
+Hyperparameters were fixed after a 108-run tuning phase; two tuning seeds (1009 and 1046) also appear in the main runs. The sign-flip Monte Carlo test uses random seed 20261015. Applying a joint 32-test Holm correction leaves all 0.05-level primary significance classifications unchanged relative to the original two-family 16-test plan. Exploratory search-time thresholds for \((14,4)\) and \((20,4)\) were chosen post hoc, and the second-stage tie order in the noisy-syndrome extension was specified during analysis. In a post hoc sensitivity check we removed seeds 1009 and 1046 from every cell and repeated the 32 sign-flip tests with 28 pairs, 100,000 draws and the same joint Holm correction. All 32 significance classifications at the 0.05 level were unchanged.
+
+\subsection{Validation details}\label{app:validation-details}
+
+The independent validation set contains 400 codes at each of \(n=10,12,14,16,20\) (distinct from the 477-code main pool). Across all 2,000 codes, full-enumeration DML failure lies inside its \(W=4\) interval at tolerance \(10^{-14}\). Figure~\ref{fig:validation}(b) reports \((U_W-L_W)/P_D\) on this validation set, whereas final-menu relative widths report \((U_W-L_W)/L_W\).
+
+
+\section{Search-budget and parameter sensitivity}\label{app:sensitivity}
+
+Five secondary campaigns (180 runs each, 900 runs total) probe sensitivity to search budget, penalty weight \(\lambda\), and physical error rate \(p\), reporting unadjusted raw sign-flip \(p\) values (Monte Carlo floor \(1/100001\simeq0.000010\)).
+
+\begin{table*}[t]
+\caption{Sensitivity of the decoder-aware minus \((d,m)\) final-HV difference. Budgets are 20,000 queries except for the 80,000-query rows. Each variant is a separate 180-run campaign (two cells, three signals, 30 paired seeds).}
+\label{tab:r4}
+\centering
+\begin{tabular}{llrrr}
+\toprule
+Variant & \((n,k)\) & Mean \(\Delta\mathrm{HV}\) & Positive/negative pairs & Raw \(p\) \\
+\midrule
+80,000 queries & (40,2) & \(+0.002253\) & 28/2 & 0.000010 \\
+80,000 queries & (40,4) & \(-0.000927\) & 10/20 & 0.081019 \\
+\(\lambda=0.3\) & (20,2) & \(+0.001465\) & 19/11 & 0.523305 \\
+\(\lambda=0.3\) & (30,2) & \(+0.012042\) & 30/0 & 0.000010 \\
+\(\lambda=3\) & (20,2) & \(+0.001465\) & 19/11 & 0.523305 \\
+\(\lambda=3\) & (30,2) & \(+0.012042\) & 30/0 & 0.000010 \\
+\(p=0.001\) & (20,2) & \(+0.009313\) & 23/7 & 0.026850 \\
+\(p=0.001\) & (30,2) & \(+0.003388\) & 28/2 & 0.000020 \\
+\(p=0.03\) & (20,2) & \(-0.000650\) & 13/17 & 0.512255 \\
+\(p=0.03\) & (30,2) & \(+0.011928\) & 30/0 & 0.000010 \\
+\bottomrule
+\end{tabular}
+
+\end{table*}
+
+\subsection{Search-budget dependence and pooled menus}\label{app:budget-results}
+
+Table~\ref{tab:r4} summarizes the doubled-budget campaigns. Signal ordering varies across checkpoints: at \((14,2)\), final mean HV is 0.3715 for decoder-aware, 0.3668 for distance, and 0.3655 for \((d,m)\); at \((40,2)\), \((d,m)\) leads at the 25\%, 50\%, and 75\% checkpoints before decoder-aware overtakes it at 40,000 queries.
+
+At 80,000 queries, the decoder-aware minus \((d,m)\) mean difference widens to \(+0.002253\) at \((40,2)\) (28/2 pairs, raw \(p\simeq10^{-5}\)), while \((40,4)\) remains slightly negative at \(-0.000927\) (10/20 pairs, raw \(p=0.0810\)). Candidates from the 80,000-query campaign dominate 99 of 117 main-menu entries at \((40,2)\) and 91 of 130 at \((40,4)\). Merging and re-filtering yields union menus of 111 and 137 candidates, respectively, extending the \((40,2)\) frontier from \(B_*=114\) down to a lowest-lower-bound code at \(B_*=301\) with interval \([9.21395,9.24186]\times10^{-5}\).
+
+\subsection{Penalty and physical-error sensitivity}\label{app:parameter-results}
+
+Penalty and error-rate scans cover \((20,2)\) and \((30,2)\) across all three primary signals (Table~\ref{tab:r4}). Varying \(\lambda\in\{0.3,1,3\}\) leaves final HV identical on every paired seed for decoder-aware and \((d,m)\) in both cells, while shifting the distance-arm mean by at most \(7.25\times10^{-4}\). At \(p=0.001\), decoder-aware search outperforms \((d,m)\) in both cells (raw \(p=0.02685\) and \(2\times10^{-5}\)); at \(p=0.03\), \((20,2)\) is slightly negative and nonsignificant while \((30,2)\) retains a clear gain. Against distance, decoder-aware search wins all ten cell--variant comparisons (raw \(p<10^{-3}\)).
+
+\begin{table*}[t]
+\caption{Basis-only measurement noise at \(p=q=0.01\). Nondominance columns evaluate point values \((B_*,\widehat P_{\rm ds})\); Spearman \(\rho\) compares the code-capacity lower endpoint with \(\widehat P_{\rm ds}\) using average ranks for ties.}
+\label{tab:m1}
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+\((n,k)\) & Input codes & \shortstack[r]{Distinct nondominated\\coordinates} & \shortstack[r]{Nondominated\\code records} & Spearman \(\rho\) (\(t=0\)) \\
+\midrule
+(14,2) & 13 & 6 & 8 & 0.906 \\
+(14,4) & 4 & 4 & 4 & 1.000 \\
+(20,2) & 36 & 13 & 13 & 0.951 \\
+(20,4) & 40 & 24 & 24 & 0.969 \\
+(30,2) & 61 & 22 & 22 & 0.970 \\
+(30,4) & 76 & 24 & 24 & 0.960 \\
+(40,2) & 117 & 39 & 39 & 0.971 \\
+(40,4) & 130 & 31 & 31 & 0.975 \\
+\bottomrule
+\end{tabular}
+
+\end{table*}
+
+\section{Additional summaries for noisy syndrome measurements}\label{app:noise-summaries}
+
+The summaries below cover the 477-code main pool under the strict single-round model of Sec.~\ref{a.-model-measured-checks-and-evaluation-bounds} at \(p=0.01\) and \(q\in\{0.01,0.005\}\).
+
+\subsection{Implementation consistency checks}\label{app:noise-checks}
+
+Across the 477 codes, both \(q\) values, and the redundancy grids, we evaluated 5,644 noisy-syndrome cases. An additional 477 consistency checks at \(q=0\) recover the stored code-capacity lower endpoints to a maximum relative difference of \(3.17\times10^{-13}\), with exact agreement on all basis weights. Row-weight ties when adding redundant checks are broken deterministically by integer row label.
+
+\subsection{Code ordering and redundancy summaries}\label{app:noise-ordering}
+
+At \(q=p\), cell medians of basis-only \(\widehat P_{\rm ds}\) range from 0.1068 to 0.1744, representing an \(8.62\times\)--\(491.36\times\) increase over code-capacity lower endpoints. Adding one redundant check per sector reduces \(\widehat P_{\rm ds}\) to a median fraction of 0.688--0.891 of its basis-only value; at \(t_{\max}\), this fraction drops to 0.145--0.361.
+
+Table~\ref{tab:m1} quantifies basis-only \emph{noisy-syndrome front collapse}. Despite high Spearman correlations (\(\rho=0.906\text{--}1.000\)), only 23.8\%--60.0\% of code records remain nondominated across the six \(n\ge20\) cells (all four survive at \((14,4)\)). At maximum tested redundancy \(t_{\max}\), rank correlations are 0.808--0.933 for \(n\ge20\) and fall to 0.623 and 0.400 in the two 14-qubit cells. Interval-certified budget comparisons are reported in Sec.~\ref{d.-what-the-intervals-establish}.
+
+\paragraph*{Matched frontier definitions.}
+Within the 477 retained records, using lower endpoints for both frontiers reduces the ideal-measurement counts from 117 to 109 at \((40,2)\) and from 130 to 129 at \((40,4)\). Of those point-frontier records, 39 and 31, respectively, survive at \(q=0.01\). Counts in the four cells with \(n=20,30\) are unchanged. Using interval dominance on both sides instead retains 32 noisy records at \((40,4)\), with the other five \(n\ge20\) noisy counts unchanged from Table~\ref{tab:m1}.
+
+\paragraph*{Budget weighting.}
+At \(q=0.01\) and \(0.005\), the 1,336 budgets select 281 and 280 distinct joint configurations, respectively. Counting each distinct combination of cell, joint choice and shortlist choice once gives strict separation in 617 of 834 and 609 of 831 comparisons. Giving each integer budget from the minimum to the maximum observed cost within each cell equal weight instead gives 1,671 and 1,655 strict improvements, respectively, out of 2,153 budgets.
+
+
+\section*{Code and data availability}
+The research archive contains the \texttt{qecpareto} source code, search protocols, per-run results, certified code menus, noisy-syndrome evaluations, and analysis and plotting scripts. We used version 0.3.3 for the main search and version 0.3.5 for the sensitivity studies. The shortlist and uniqueness analyses use the archived measurement-noise evaluations. Please direct requests for code and data to any of the three corresponding authors.
+
+\section*{Author contributions}
+Jiapei Zhuang and Yaocheng Chen contributed equally to this work. Jiapei Zhuang proposed the original idea and wrote the first draft. Yaocheng Chen further developed and optimized the method, wrote the software, ran the numerical experiments, and supervised the project. Jiapei Zhuang and Yaocheng Chen analyzed and interpreted the results. Jiapei Zhuang, Xingyao Wu, and Yaocheng Chen reviewed and revised the manuscript.
+
+The authors used OpenAI ChatGPT and Anthropic Claude to assist with software development. They also used ChatGPT for language editing, manuscript formatting, literature searches, and supplementary analyses of the archived results. All authors reviewed and verified the AI-assisted output and take full responsibility for the manuscript and software.
+
+\section*{Acknowledgments}
+This study was financed, in part, by the São Paulo Research Foundation (FAPESP), Brasil. Process Numbers \#2025/25586-5 (postdoctoral fellowship to Y.C.) and \#2021/02120-0.
+
+\input{references.tex}
+\end{document}

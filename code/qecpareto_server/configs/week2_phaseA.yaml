@@ -1,0 +1,20 @@
+# Week-2 phase A: budget / initialisation tuning for the signal ablation.
+# NOT the confirmatory run.  Purpose: pick (budget, init) per n from the HV
+# checkpoint curves, with all three signals present so the choice is not
+# tuned to one arm.  Expected cost ~70 CPU-hours (n=40 runs ~50 min each).
+name: week2_phaseA
+out: results/week2_phaseA
+evidence_class: exploratory_tuning
+truncation_weight: 4        # evaluator P_hat_W during search; fronts are re-certified with W=6
+penalty_weight: 1.0         # same constraint penalty for every arm
+budget: 20000
+cases:
+  - {n: 20, k: 2}
+  - {n: 20, k: 4}
+  - {n: 30, k: 2}
+  - {n: 30, k: 4}
+  - {n: 40, k: 2}
+  - {n: 40, k: 4}
+arms: [truncated, distance, perlin]
+inits: [uniform, "walk:n", "walk:2*n"]
+seeds: [1009, 1046]

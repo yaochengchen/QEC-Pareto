@@ -1,0 +1,30 @@
+name: week2_phaseA
+out: results/week2_phaseA
+evidence_class: exploratory_tuning
+truncation_weight: 4
+penalty_weight: 1.0
+budget: 20000
+cases:
+- n: 20
+  k: 2
+- n: 20
+  k: 4
+- n: 30
+  k: 2
+- n: 30
+  k: 4
+- n: 40
+  k: 2
+- n: 40
+  k: 4
+arms:
+- truncated
+- distance
+- perlin
+inits:
+- uniform
+- walk:n
+- walk:2*n
+seeds:
+- 1009
+- 1046
