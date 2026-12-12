@@ -50,4 +50,4 @@ Use the [v0.3.3 main-search snapshot](03_versions/cpu/v0.3.3/) and [v0.3.5 sensi
 
 The independent v0.3.1 tuning source snapshot was unavailable. All 108 tuning results and their summaries are included. No later snapshot is presented as the exact tuning code. The CPU transfer tar and redundant archive containers are omitted. The individual compressed data files are preserved. The current manuscript uses references.tex directly.
 
-The Quantum class retains its own license notice. No additional software or data license has been selected for this snapshot.
+The Quantum class retains its own license notice. All other files in this repository are released under the [MIT License](LICENSE).
